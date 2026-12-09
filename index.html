@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harvard-ish</title>
+<meta name="claude:search" content="Landing page for Harvard-ish, a free plugin and skill for Claude that turns links, files, photos, screenshots and copied text into Harvard references in Cite Them Right style, 13th edition. A live example switcher shows the source, the reference list entry and the in-text citation. Landing page in deep red, papyrus and rose tones like an old reference book, available in English, Spanish and German, with install commands and support links.">
+<meta property="og:title" content="Paste a source. Get the Harvard reference.">
+<meta name="description" content="Harvard-ish: free Claude plugin for Harvard references in Cite Them Right style, 13th edition (2025).">
+<meta property="og:description" content="Paste a link, PDF, photo or copied text. Get the reference list entry and the in-text citation in Cite Them Right Harvard, 13th edition. Free and MIT-licensed.">
+<meta property="og:image" content="promo/promo-en-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="artifact-thumbnail" href="promo/promo-en-1200x630.png">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+<style>
+/* VOICE everyday study tool, confident and friendly, for students
+   IDEA an archive's reference list on old paper, bound in dark red, marked up in red ink
+   PICTURE live demo: a source (post, video, chat, book photo, PDF) turning into a finished reference card
+   COLOUR the person's palette: Papyrus ground, Meteorite ink, Tibetan Red hero field, Baroque Rose accent, Vintage Violet support, Black Robe band; night on Meteorite
+   TYPE Source Serif 4 700 for headings and references, Archivo for UI
+   LAYOUT laptop: title across the top of the yellow band, demo beneath it full width (source left, card right); phone: title, tabs, source, card */
+:root{color-scheme:light dark;--bg:light-dark(#F1ECD8,#2B2929);--ink:light-dark(#2B2929,#F2F0EB);--soft:light-dark(#634F62,#cfc4c9);--hi:#B35A66;--red:#782A39;--pap:#F1ECD8;--ant:#F2F0EB;--met:#2B2929;--robe:#2D2E30;--vio:#634F62;--pen:light-dark(#782A39,#d4848f);--paper:light-dark(#F2F0EB,#2D2E30);--line:light-dark(#ddd4bc,#45403f);--card:light-dark(#F2F0EB,#2D2E30)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--red);color:var(--pap)}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:clamp(24px,4vw,48px)}
+.brand{font-weight:800;font-stretch:112%;font-size:17px;display:flex;gap:10px;align-items:center}
+.brand i{display:inline-grid;place-items:center;width:30px;height:30px;background:var(--pap);color:var(--red);font-style:normal;font-family:'Source Serif 4',serif;font-size:19px;border-radius:4px}
+.lang{display:flex;border:2px solid var(--pap);border-radius:999px;overflow:hidden}
+.lang button{font:600 14px Archivo,sans-serif;border:0;background:transparent;color:var(--pap);padding:0 16px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--pap);color:var(--red)}
+.lang button:focus-visible,.tab:focus-visible,.btn:focus-visible,.copy:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+h1{font-family:'Source Serif 4',Georgia,serif;font-weight:700;font-size:clamp(36px,5.8vw,64px);line-height:1.02;letter-spacing:-.02em;margin:0;max-width:16ch;text-wrap:balance}
+.lede{font-size:clamp(16px,1.6vw,19px);max-width:62ch;margin:18px 0 0}
+.heroTop{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:end}
+.inputs{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.inputs span{border:2px solid color-mix(in srgb,var(--pap) 60%,transparent);color:var(--pap);border-radius:999px;padding:4px 12px;font-weight:600;font-size:14px;background:var(--vio);white-space:nowrap}
+.inputsLbl{width:100%;text-align:right;font-size:14px;margin-bottom:2px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;margin-top:clamp(24px,3.5vw,40px);scrollbar-width:thin}
+.tab{flex:none;font:600 15px Archivo,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:2px solid color-mix(in srgb,var(--pap) 60%,transparent);background:transparent;color:var(--pap);cursor:pointer}
+.tab[aria-selected=true]{background:var(--pap);color:var(--red);border-color:var(--pap)}
+.demo{display:grid;grid-template-columns:minmax(0,.85fr) 56px minmax(0,1.6fr);align-items:stretch;margin-top:8px}
+.src{background:var(--met);color:var(--ant);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:14px;min-height:300px}
+.srcHead{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:#cfc4c9}
+.srcHead b{background:var(--hi);color:var(--ant);border-radius:6px;padding:1px 8px;font-weight:700}
+.mock{flex:1;display:grid;place-items:center}
+.arrow{display:grid;place-items:center}
+.arrow svg{width:44px;height:44px}
+.out{background:var(--paper);color:var(--ink);border-radius:16px;padding:clamp(18px,2.4vw,28px);box-shadow:8px 8px 0 color-mix(in srgb,var(--met) 45%,transparent);display:grid;gap:14px;align-content:start}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;align-items:baseline;border-top:1px solid var(--line);padding-top:12px}
+.row:first-child{border-top:0;padding-top:0}
+.k{font-weight:700;font-size:14px;color:var(--soft)}
+.ref{font-family:'Source Serif 4',Georgia,serif;font-size:clamp(16px,1.5vw,18px);line-height:1.5;padding-left:1.6em;text-indent:-1.6em;overflow-wrap:anywhere}
+.cite{font-family:'Source Serif 4',Georgia,serif;font-size:17px}
+.cite span{white-space:nowrap}
+.chk{font-size:15px}
+.chk.warn{color:var(--pen);font-weight:600}
+.copy{font:600 14px Archivo,sans-serif;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer;justify-self:start}
+.note{font-size:13px;margin-top:14px;color:color-mix(in srgb,var(--pap) 85%,transparent)}
+/* mocks */
+.tw{background:#fff;color:#111;border-radius:12px;padding:14px;width:100%;max-width:300px;font-size:15px}
+.tw .twh{display:flex;gap:10px;align-items:center;font-weight:700;margin-bottom:8px}
+.av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#9aa7b8,#47566b)}
+.tw small{display:block;color:#666;font-weight:400}
+.vid{width:100%;max-width:300px;aspect-ratio:16/9;border-radius:10px;background:linear-gradient(160deg,#3a2f2a,#0c0b0a);position:relative;display:grid;place-items:center}
+.vid .play{width:54px;height:38px;border-radius:10px;background:#ff0033;display:grid;place-items:center}
+.vid .play::after{content:"";border-left:14px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.vid .bar{position:absolute;left:10px;right:10px;bottom:10px;height:4px;background:#ffffff40;border-radius:2px}
+.vid .bar i{display:block;height:100%;width:62%;background:#ff0033;border-radius:2px}
+.vid .t{position:absolute;left:12px;top:10px;font-size:13px;color:#eee;right:12px}
+.chat{width:100%;max-width:300px;display:grid;gap:8px;font-size:14px}
+.chat p{margin:0;padding:9px 12px;border-radius:12px;max-width:85%}
+.chat .u{background:#2f2f2f;justify-self:end}
+.chat .a{background:#f2f0ea;color:#111}
+.book{width:150px;aspect-ratio:2/3;border-radius:4px 10px 10px 4px;background:linear-gradient(90deg,#243d31 0 8%,#314F40 8% 100%);color:#fff;padding:16px 14px;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(-4deg);box-shadow:8px 10px 0 #00000055;font-family:'Source Serif 4',serif}
+.book b{font-size:19px;line-height:1.1}
+.book small{font-family:Archivo,sans-serif;font-size:12px}
+.pdf{background:#fff;color:#111;width:200px;aspect-ratio:1/1.3;border-radius:4px;padding:14px;font-size:11px;line-height:1.35;box-shadow:6px 8px 0 #00000055}
+.pdf b{display:block;font-family:'Source Serif 4',serif;font-size:15px;margin:6px 0}
+.pdf i{display:block;height:5px;background:#ddd;margin:5px 0;border-radius:2px}
+.phone{width:120px;aspect-ratio:9/17;border-radius:18px;border:4px solid #444;background:linear-gradient(180deg,#25384d,#c98a57);position:relative}
+.phone::after{content:"";position:absolute;left:28%;right:28%;bottom:18%;height:8px;border-radius:4px;background:#111}
+.phone span{position:absolute;left:8px;bottom:8px;right:8px;font-size:10px;color:#fff}
+.wall{width:100%;max-width:300px;aspect-ratio:4/3;border-radius:6px;background:repeating-linear-gradient(0deg,#8d4e3a 0 18px,#6b3a2b 18px 20px);display:grid;place-items:center}
+.wall svg{width:60%;height:80%}
+.film{width:100%;max-width:300px;aspect-ratio:16/9;border-radius:10px;background:radial-gradient(circle at 70% 30%,#e9f1f7,#7b98ae 45%,#22313d);display:flex;align-items:flex-end;padding:12px;color:#fff;font-weight:800;font-stretch:112%;font-size:18px}
+/* sections */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:24px;border-bottom:3px solid var(--ink);padding-bottom:28px}
+.fact b{display:block;white-space:nowrap;font-family:'Source Serif 4',Georgia,serif;font-weight:700;color:var(--pen);font-size:clamp(40px,6vw,64px);line-height:1;letter-spacing:-.03em}
+.fact span{font-size:16px;color:var(--soft)}
+h2{font-family:'Source Serif 4',Georgia,serif;font-weight:700;font-size:clamp(28px,3.6vw,40px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+.sub{color:var(--soft);max-width:62ch;margin:0 0 28px}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(17em,1fr));gap:28px 36px}
+.grp h3{font-size:18px;margin:0 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.grp ul{list-style:none;margin:0;padding:0}
+.grp li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid var(--line);font-size:15px}
+.grp li em{font-style:normal;font-size:13px;color:var(--soft);white-space:nowrap;font-variant-numeric:tabular-nums}
+.grp li.new span{background:linear-gradient(transparent 55%,color-mix(in srgb,var(--hi) 38%,transparent) 55%)}
+.pen{background:var(--card)}
+.penGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.sheet{background:var(--bg);border-radius:12px;padding:22px;box-shadow:0 0 0 1px var(--line)}
+.sheet h3{margin:0 0 12px;font-size:16px;color:var(--soft)}
+.sheet .ref{font-size:18px;margin:0 0 18px}
+del{text-decoration:line-through 2px var(--pen);color:var(--soft)}
+ins{text-decoration:none;color:var(--pen);font-family:Archivo,sans-serif;font-weight:700;font-size:15px}
+.fixes{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.fixes li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:baseline}
+.fixes code{font:15px 'Source Serif 4',serif;color:var(--pen);text-decoration:line-through 2px;white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.step{border-top:3px solid var(--ink);padding-top:14px}
+.step h3{margin:0 0 6px;font-size:18px}
+.step p{margin:0;color:var(--soft);font-size:15px}
+.step code{font-family:'Source Serif 4',serif;background:color-mix(in srgb,var(--hi) 30%,transparent);color:var(--ink);padding:0 4px;border-radius:3px}
+.get{background:var(--robe);color:var(--ant)}
+.getGrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:start}
+.get h2{color:#d4848f}
+.get code{font:14px ui-monospace,Menlo,Consolas,monospace;background:rgba(255,255,255,.08);padding:1px 5px;border-radius:3px;overflow-wrap:anywhere}
+.get ol{margin:0;padding-left:1.3em;display:grid;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--pap);color:var(--red);font-weight:700;text-decoration:none;margin-top:22px}
+.cmd{display:grid;gap:8px;margin:18px 0 0}
+.cmd pre{margin:0;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;background:rgba(255,255,255,.08);padding:10px 12px;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere}
+.cmd button{justify-self:start;font:600 14px Archivo,sans-serif;border:2px solid var(--ant);background:transparent;color:var(--ant);border-radius:8px;min-height:40px;padding:0 14px;cursor:pointer}
+.sup{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:14px;margin-top:22px}
+.sup a{display:grid;gap:4px;border:2px solid var(--ink);border-radius:12px;padding:14px 16px;text-decoration:none}
+.sup a b{font-size:17px}
+.sup a span{font-size:14px;color:var(--soft)}
+.who{border:2px solid var(--vio);border-radius:14px;padding:20px}
+.who p{margin:0 0 10px}
+footer{font-size:14px;color:var(--soft)}
+footer p{max-width:80ch;margin:0 0 8px}
+@media(max-width:900px){.heroTop{grid-template-columns:1fr}.inputs{justify-content:flex-start}.inputsLbl{text-align:left}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.getGrid,.penGrid{grid-template-columns:1fr}}
+@media(max-width:720px){.demo{grid-template-columns:1fr}.arrow{height:44px}.arrow svg{transform:rotate(90deg)}.src{min-height:0}.mock{min-height:180px}.row{grid-template-columns:1fr;gap:4px}}
+@media(max-width:600px){.steps{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.out.flash{animation:hl .6s ease-out}}
+@keyframes hl{from{outline:6px solid var(--hi)}to{outline:6px solid transparent}}
+</style>
+</head>
+<body>
+<header class="band hero">
+ <div class="wrap">
+  <nav>
+   <div class="brand"><i>H</i><span data-t="brand"></span></div>
+   <div class="lang" role="group" aria-label="Language">
+    <button id="l-en" data-l="en" lang="en">EN</button><button id="l-es" data-l="es" lang="es">ES</button><button id="l-de" data-l="de" lang="de">DE</button>
+   </div>
+  </nav>
+  <div class="heroTop">
+   <div>
+    <h1 data-t="h1"></h1>
+    <p class="lede" data-t="lede"></p>
+   </div>
+   <div class="inputs" id="inputs"></div>
+  </div>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="demo">
+   <div class="src" id="src"></div>
+   <div class="arrow" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M6 22h28M24 11l11 11-11 11" fill="none" stroke="#F1ECD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+   <div class="out" id="out" role="tabpanel" aria-live="polite"></div>
+  </div>
+  <p class="note" data-t="note"></p>
+ </div>
+</header>
+
+<main>
+ <section class="band"><div class="wrap">
+  <div class="facts" id="facts"></div>
+ </div></section>
+
+ <section class="band" id="types"><div class="wrap">
+  <h2 data-t="typesH"></h2>
+  <p class="sub" data-t="typesSub"></p>
+  <div class="groups" id="groups"></div>
+ </div></section>
+
+ <section class="band pen"><div class="wrap">
+  <h2 data-t="penH"></h2>
+  <p class="sub" data-t="penSub"></p>
+  <div class="penGrid">
+   <div class="sheet">
+    <h3 data-t="before"></h3>
+    <p class="ref">Cottrell, S. <del>2019.</del><ins>(2019)</ins> <i>The <del>Study Skills Handbook</del><ins>study skills handbook</ins></i>. 5th <del>ed.</del><ins>edn.</ins> <del>London:</del> Red Globe Press.</p>
+    <p class="ref">Ignatiou, N. <del>2023.</del><ins>(2023)</ins> <i>Cost of living crisis: the statistics around the world</i>. <del>[online] Available from: &lt;</del><ins>Available at: </ins>https://www.actionaid.org.uk/blog/2023/11/13/cost-living-crisis-statistics<del>&gt; [Accessed 27 May 2024].</del><ins> (Accessed: 27 May 2024).</ins></p>
+   </div>
+   <ul class="fixes" id="fixes"></ul>
+  </div>
+ </div></section>
+
+ <section class="band"><div class="wrap">
+  <h2 data-t="howH"></h2>
+  <p class="sub" data-t="howSub"></p>
+  <div class="steps" id="steps"></div>
+ </div></section>
+
+ <section class="band get"><div class="wrap getGrid">
+  <div>
+   <h2 data-t="getH"></h2>
+   <ol id="getSteps"></ol>
+   <div class="cmd" id="install"><pre>/plugin marketplace add capitalpast/harvard-ish
+/plugin install harvard-ish@harvard-ish</pre><button type="button" data-copy="/plugin marketplace add capitalpast/harvard-ish&#10;/plugin install harvard-ish@harvard-ish" data-t="copyCmd"></button>
+   <pre>/plugin marketplace update harvard-ish</pre><button type="button" data-copy="/plugin marketplace update harvard-ish" data-t="copyCmd"></button></div>
+   <a class="btn" href="https://github.com/capitalpast/harvard-ish" data-t="getBtn"></a>
+   <a class="btn" href="https://github.com/capitalpast/harvard-ish/archive/refs/heads/main.zip" data-t="zipBtn"></a>
+  </div>
+  <div class="who">
+   <p><b data-t="whoH"></b></p>
+   <p data-t="whoP"></p>
+   <p data-t="whoP2"></p>
+  </div>
+ </div></section>
+
+ <section class="band" id="support"><div class="wrap">
+  <h2 data-t="supH"></h2>
+  <p class="sub" data-t="supP"></p>
+  <div class="sup">
+   <a href="https://www.patreon.com/cw/AlwinRudolf"><b>Patreon</b><span data-t="supPat"></span></a>
+   <a href="https://github.com/sponsors/capitalpast"><b>GitHub Sponsors</b><span data-t="supGh"></span></a>
+   <a href="https://ko-fi.com/yhistory"><b>Ko-fi</b><span data-t="supOne"></span></a>
+   <a href="https://buymeacoffee.com/yhistory"><b>Buy Me a Coffee</b><span data-t="supOne"></span></a>
+  </div>
+  <p style="margin-top:22px"><span data-t="issueQ"></span> <a href="https://github.com/capitalpast/harvard-ish/issues" data-t="issueA"></a></p>
+ </div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+ <p data-t="disc"></p>
+ <p data-t="src"></p>
+ <p><b>Harvard-ish</b> · MIT · <a href="https://github.com/capitalpast/harvard-ish">github.com/capitalpast/harvard-ish</a> · <span data-t="priv"></span> <a href="https://github.com/capitalpast/harvard-ish#privacy" data-t="details"></a></p>
+</div></footer>
+
+<script>
+{
+const EX=[
+ {id:'book',inp:'photo',mock:'book',type:{en:'Book',es:'Libro',de:'Buch'},g:'G1.1',
+  ref:"Cottrell, S. (2019) <i>The study skills handbook</i>. 5th edn. Red Globe Press.",
+  cite:['(Cottrell, 2019, p. 12)','Cottrell (2019)'],chk:0},
+ {id:'x',inp:'link',mock:'tw',type:{en:'Post on X',es:'Publicación en X',de:'Beitrag auf X'},g:'G26.2',
+  ref:"Robinson, N. (2023) 'Is it me or is the news world spinning faster these days?' [X] 25 June. Available at: https://twitter.com/bbcnickrobinson/status/1672870705334034433 (Accessed: 17 May 2024).",
+  cite:['(Robinson, 2023)','Robinson (2023)'],chk:0},
+ {id:'yt',inp:'link',mock:'vid',type:{en:'YouTube video',es:'Vídeo de YouTube',de:'YouTube-Video'},g:'G22.4',
+  ref:"TED (2024) <i>Bari Weiss: courage, the most important virtue</i>. 30 May. Available at: https://www.youtube.com/watch?v=AW3klebbNYY (Accessed: 31 May 2024).",
+  cite:['(TED, 2024, 15:50)','TED (2024)'],chk:0},
+ {id:'ai',inp:'shot',mock:'chat',type:{en:'Generative AI, private chat',es:'IA generativa, chat privado',de:'Generative KI, privater Chat'},g:'G33.1',
+  ref:"OpenAI (2024) ChatGPT response to John Stephens, 2 April.",
+  cite:['(OpenAI, 2024)','ChatGPT (OpenAI, 2024)'],chk:'ai'},
+ {id:'doi',inp:'file',mock:'pdf',type:{en:'Journal article with DOI',es:'Artículo de revista con DOI',de:'Zeitschriftenartikel mit DOI'},g:'G2.1',
+  ref:"Larson, R.B. and Farac, J.M. (2019) 'Profiling green consumers', <i>Social Marketing Quarterly</i>, 25(4), pp. 275–290. Available at: https://doi.org/10.1177/1524500419882391",
+  cite:['(Larson and Farac, 2019)','Larson and Farac (2019)'],chk:0},
+ {id:'tt',inp:'link',mock:'phone',type:{en:'TikTok video',es:'Vídeo de TikTok',de:'TikTok-Video'},g:'G26.2',
+  ref:"420doggface208 (2020) 'Skateboarding to \"Dreams\" by Fleetwood Mac' [TikTok] 25 September. Available at: https://www.tiktok.com/@420doggface208/video/6876424179084709126 (Accessed: 8 December 2026).",
+  cite:['(420doggface208, 2020)','420doggface208 (2020)'],chk:'date'},
+ {id:'art',inp:'photo',mock:'wall',type:{en:'Graffiti',es:'Grafiti',de:'Graffiti'},g:'G19.14',
+  ref:"Banksy (2024) <i>Green tree</i> [Graffiti]. Hornsey Road, Finsbury Park, London, United Kingdom. (Viewed: 20 March 2024).",
+  cite:['(Banksy, 2024)','Banksy (2024)'],chk:0},
+ {id:'film',inp:'text',mock:'film',type:{en:'Film on a streaming service',es:'Película en streaming',de:'Film bei einem Streamingdienst'},g:'G22.3b',
+  ref:"<i>Society of the snow</i> (2024) Directed by J.A.G. Bayona. Available at: Netflix (Accessed: 5 June 2024).",
+  cite:['(<i>Society of the snow</i>, 2024)','<i>Society of the snow</i> (2024)'],chk:0}
+];
+const MOCK={
+ tw:()=>`<div class="tw"><div class="twh"><span class="av"></span><span>Nick Robinson<small>@bbcnickrobinson · 25 Jun 2023</small></span></div>Is it me or is the news world spinning faster these days?</div>`,
+ vid:()=>`<div class="vid"><span class="t">Bari Weiss: courage, the most important virtue</span><span class="play"></span><span class="bar"><i></i></span></div>`,
+ chat:()=>`<div class="chat"><p class="u">Define academic integrity in one paragraph.</p><p class="a">Academic integrity means being honest and fair in your studies…</p></div>`,
+ book:()=>`<div class="book"><b>The Study Skills Handbook</b><small>Stella Cottrell · 5th edition</small></div>`,
+ pdf:()=>`<div class="pdf">Social Marketing Quarterly 25(4)<b>Profiling green consumers</b>R.B. Larson, J.M. Farac<i></i><i></i><i style="width:70%"></i><i></i><i style="width:85%"></i>doi.org/10.1177/1524500419882391</div>`,
+ phone:()=>`<div class="phone"><span>@420doggface208 · Dreams</span></div>`,
+ wall:()=>`<div class="wall"><svg viewBox="0 0 120 120"><g fill="#3fae49"><circle cx="60" cy="38" r="26"/><circle cx="38" cy="54" r="20"/><circle cx="82" cy="54" r="20"/><circle cx="60" cy="62" r="22"/></g><path d="M58 80h4v32h-4z" fill="#222"/></svg></div>`,
+ film:()=>`<div class="film">Society of the snow</div>`
+};
+const T={
+en:{brand:'Harvard-ish',h1:'Paste a source. Get the Harvard reference.',
+ lede:'A Claude skill that turns links, files, photos, screenshots and copied text into Cite Them Right Harvard references, 13th edition (2025): the reference list entry and the in-text citation, ready to paste.',
+ inLbl:'Works from',inp:{link:'Link',file:'PDF or file',photo:'Photo',shot:'Screenshot',text:'Copied text'},
+ kType:'Source type',kRef:'Reference list',kCite:'In-text',kChk:'Check',narr:'narrative',copy:'Copy reference',copied:'Copied',
+ chk:{0:'Nothing missing.',ai:'Keep the prompt and the response in an appendix, and check your module’s AI policy.',date:'[CHECK: date] Confirm the posting date on TikTok before you submit.'},
+ from:'Pasted as',note:'The examples follow the templates in the skill. Access dates come from the book’s examples.',
+ facts:[['47','sources tested against the 13th-edition book'],['~70','source types with a template'],['13th','edition (2025), the current one'],['G1–33','sections of the book the templates cover']],
+ typesH:'From TikTok to the King James Bible',typesSub:'Every template points to its section in Section G (Harvard) of the 13th-edition book, so you can check it yourself. Highlighted rows were added after the last test run.',
+ groups:[
+  ['Social media',[['X, Instagram, Facebook, Threads, Bluesky','G26.2'],['TikTok video','G26.2'],['Reddit and Discord posts','G26.2'],['LinkedIn post','G26.2'],['Whole profile or page','G26.1']]],
+  ['Generative AI',[['ChatGPT, Claude, Copilot: private chat','G33.1'],['AI text from a shared link','G33.3a'],['AI images, code, music, video','G33.3b–e'],['AI content made by others','G33.2']]],
+  ['Video, film and sound',[['YouTube video, with timestamp','G22.4'],['Film: cinema, streaming, DVD','G22.3'],['TV series and episodes','G22.1–2'],['Podcast','G21.2'],['Music on Spotify','G21.3']]],
+  ['Images and art',[['Painting or sculpture seen in person','G19.2'],['Artwork or photo online','G19.3, G19.6'],['Infographic and word cloud','G19.8',1],['Stock image in Canva or Microsoft 365','G19.10',1],['Graffiti and posters','G19.14, G19.21',1]]],
+  ['Books and print',[['Book, ebook, audiobook','G1.1–4'],['Chapter in an edited book','G1.6'],['Sacred texts','G1.12',1],['Manga and graphic novels','G1.13',1],['Leaflets and museum display boards','G25.3, G25.5',1]]],
+  ['Journals and news',[['Journal article with DOI','G2.1'],['Preprint, e.g. arXiv','G8.4'],['Newspaper, print and online','G2.7'],['Conference paper','G3.2'],['Press release','G2.9']]],
+  ['Web, data and maps',[['Webpage and blog post','G24.1–6'],['Wikipedia','G24.7'],['Research dataset','G17.3'],['Google Maps and Digimap','G18.2'],['Software, app, video game','G23']]],
+  ['Archives, teaching, people',[['Manuscript in an archive','G28.1'],['Digital archive collection','G28.3'],['Lecture and VLE material','G7'],['Email or WhatsApp message','G32'],['Interview','G6']]]
+ ],
+ penH:'It also fixes the old style',penSub:'Pasting an entry in the retired “ARU Harvard” style or an older edition? The skill spots it and corrects it to the 13th edition.',
+ before:'What you pasted, and what the skill changes',
+ fixes:[['London:','No place of publication in the 13th edition.'],['[online]','No format label before a web address.'],['<URL>','No angle brackets around links.'],['[Accessed …]','Becomes (Accessed: 3 December 2026).'],['ed.','Editions are edn; ed. means editor.'],['Anon.','No author? Start with the title instead.']],
+ howH:'It doesn’t guess',howSub:'The skill reads what is actually there and tells you what is not.',
+ steps:[['Reads the source','DOIs, page metadata, the title page or copyright page of a photo, the header of a PDF.'],['Picks the source type','A journal article read online with a DOI stays a journal article. You cite what you saw.'],['Fills the template','Sentence-case titles, en dashes in page ranges, today’s access date, italics marked for Word.'],['Flags the gaps','Missing data is marked <code>[MISSING: year]</code> or <code>[CHECK: date]</code>, never invented.']],
+ copyCmd:'Copy',copiedCmd:'Copied',zipBtn:'Download ZIP',supH:'Harvard-ish is free. Keep it that way.',supP:'Every new source type means reading the book, testing odd cases and fixing the details. If the skill saves you time on an essay or a dissertation, you can support the work here.',supPat:'Monthly support and release notes',supGh:'Sponsor the repository',supOne:'One-off thank-you',issueQ:'Found a wrong reference?',issueA:'Open an issue',priv:'Privacy: the skill processes only the sources you give Claude, stores nothing, and its author receives nothing.',details:'Details',
+ getH:'Use it in Claude',
+ get:['In Claude Code, add the marketplace and install the plugin with the two commands below (MIT licence, free). Then use <code>/harvard-ish:cite</code>, or just ask Claude for a Harvard reference.','In the Claude app, download the ZIP and upload the <code>skills/cite</code> folder under your skill settings, or paste the short project instructions into a Claude project.','Write “Harvard reference please” and paste your link, file, photo or text. Several sources at once give you a sorted reference list.'],
+ getBtn:'Get it on GitHub',
+ whoH:'Made for students',whoP:'Built for universities that use Cite Them Right Harvard, for example Anglia Ruskin University (ARU), and tested against the printed 13th edition.',whoP2:'Explanations come in your language. The references stay in English, as your marker expects.',
+ disc:'Independent tool. Not affiliated with or endorsed by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University or any other university. “Harvard” here names the author-date referencing style. Always check your module guide, and treat Cite Them Right Online or the book as the final word.',
+ src:'Source of the style: Pears, R. and Shields, G. (2025) Cite them right: the essential referencing guide. 13th edn. Bloomsbury Academic.'},
+es:{brand:'Harvard-ish',h1:'Pega una fuente. Obtén la referencia Harvard.',
+ lede:'Un skill para Claude que convierte enlaces, archivos, fotos, capturas de pantalla y texto copiado en referencias Harvard según Cite Them Right, 13.ª edición (2025): la entrada de la lista de referencias y la cita en el texto, listas para pegar.',
+ inLbl:'Funciona con',inp:{link:'Enlace',file:'PDF o archivo',photo:'Foto',shot:'Captura',text:'Texto copiado'},
+ kType:'Tipo de fuente',kRef:'Lista de referencias',kCite:'Cita en el texto',kChk:'Revisar',narr:'narrativa',copy:'Copiar referencia',copied:'Copiada',
+ chk:{0:'No falta nada.',ai:'Guarda el prompt y la respuesta en un anexo y revisa la política de IA de tu asignatura.',date:'[CHECK: date] Confirma la fecha de publicación en TikTok antes de entregar.'},
+ from:'Pegado como',note:'Los ejemplos siguen las plantillas del skill. Las fechas de acceso proceden de los ejemplos del libro.',
+ facts:[['47','fuentes probadas con el libro de la 13.ª edición'],['~70','tipos de fuente con plantilla'],['13.ª','edición (2025), la vigente'],['G1–33','secciones del libro que cubren las plantillas']],
+ typesH:'De TikTok a la Biblia del rey Jacobo',typesSub:'Cada plantilla remite a su apartado en la sección G (Harvard) del libro de la 13.ª edición, para que puedas comprobarla. Las filas resaltadas se añadieron tras la última prueba.',
+ groups:[
+  ['Redes sociales',[['X, Instagram, Facebook, Threads, Bluesky','G26.2'],['Vídeo de TikTok','G26.2'],['Publicaciones en Reddit y Discord','G26.2'],['Publicación en LinkedIn','G26.2'],['Perfil o página completa','G26.1']]],
+  ['IA generativa',[['ChatGPT, Claude, Copilot: chat privado','G33.1'],['Texto de IA con enlace compartido','G33.3a'],['Imágenes, código, música y vídeo de IA','G33.3b–e'],['Contenido de IA creado por otros','G33.2']]],
+  ['Vídeo, cine y audio',[['Vídeo de YouTube, con minuto','G22.4'],['Película: cine, streaming, DVD','G22.3'],['Series y episodios de TV','G22.1–2'],['Pódcast','G21.2'],['Música en Spotify','G21.3']]],
+  ['Imágenes y arte',[['Cuadro o escultura vistos en persona','G19.2'],['Obra o foto en línea','G19.3, G19.6'],['Infografía y nube de palabras','G19.8',1],['Imagen de stock en Canva o Microsoft 365','G19.10',1],['Grafitis y carteles','G19.14, G19.21',1]]],
+  ['Libros e impresos',[['Libro, ebook, audiolibro','G1.1–4'],['Capítulo de libro editado','G1.6'],['Textos sagrados','G1.12',1],['Manga y novela gráfica','G1.13',1],['Folletos y paneles de museo','G25.3, G25.5',1]]],
+  ['Revistas y prensa',[['Artículo de revista con DOI','G2.1'],['Preprint, p. ej. arXiv','G8.4'],['Periódico, impreso y en línea','G2.7'],['Ponencia de congreso','G3.2'],['Nota de prensa','G2.9']]],
+  ['Web, datos y mapas',[['Página web y entrada de blog','G24.1–6'],['Wikipedia','G24.7'],['Conjunto de datos de investigación','G17.3'],['Google Maps y Digimap','G18.2'],['Software, app, videojuego','G23']]],
+  ['Archivos, docencia, personas',[['Manuscrito de archivo','G28.1'],['Colección de archivo digital','G28.3'],['Clase y material del campus virtual','G7'],['Correo o mensaje de WhatsApp','G32'],['Entrevista','G6']]]
+ ],
+ penH:'También corrige el estilo antiguo',penSub:'¿Pegas una entrada en el antiguo estilo «ARU Harvard» o de una edición anterior? El skill lo detecta y la corrige a la 13.ª edición.',
+ before:'Lo que pegaste y lo que cambia el skill',
+ fixes:[['London:','Sin lugar de publicación en la 13.ª edición.'],['[online]','Sin etiqueta de formato antes de la dirección web.'],['<URL>','Sin corchetes angulares alrededor de los enlaces.'],['[Accessed …]','Pasa a (Accessed: 3 December 2026).'],['ed.','La edición es edn; ed. significa editor.'],['Anon.','¿Sin autor? Empieza por el título.']],
+ howH:'No adivina',howSub:'El skill lee lo que realmente hay y te dice lo que falta.',
+ steps:[['Lee la fuente','DOI, metadatos de la página, la portada o la página de créditos en una foto, la cabecera de un PDF.'],['Elige el tipo de fuente','Un artículo leído en línea con DOI sigue siendo un artículo de revista. Citas lo que viste.'],['Rellena la plantilla','Títulos en minúscula inicial, guion medio en rangos de páginas, fecha de acceso de hoy, cursivas marcadas para Word.'],['Señala los huecos','Los datos que faltan se marcan como <code>[MISSING: year]</code> o <code>[CHECK: date]</code>, nunca se inventan.']],
+ copyCmd:'Copiar',copiedCmd:'Copiado',zipBtn:'Descargar ZIP',supH:'Harvard-ish es gratis. Ayuda a que siga siéndolo.',supP:'Cada nuevo tipo de fuente significa leer el libro, probar casos raros y corregir los detalles. Si el skill te ahorra tiempo en un trabajo o un TFG, puedes apoyar el trabajo aquí.',supPat:'Apoyo mensual y notas de versión',supGh:'Patrocina el repositorio',supOne:'Un agradecimiento puntual',issueQ:'¿Encontraste una referencia incorrecta?',issueA:'Abre un issue',priv:'Privacidad: el skill procesa solo las fuentes que le das a Claude, no guarda nada y su autor no recibe nada.',details:'Detalles',
+ getH:'Úsalo en Claude',
+ get:['En Claude Code, añade el marketplace e instala el plugin con los dos comandos de abajo (licencia MIT, gratis). Después usa <code>/harvard-ish:cite</code>, o simplemente pide a Claude una referencia Harvard.','En la app de Claude, descarga el ZIP, sube la carpeta <code>skills/cite</code> en los ajustes de skills, o pega las instrucciones breves en un proyecto de Claude.','Escribe «Harvard reference please» y pega tu enlace, archivo, foto o texto. Con varias fuentes obtienes una lista de referencias ordenada.'],
+ getBtn:'Descárgalo en GitHub',
+ whoH:'Pensado para estudiantes',whoP:'Creado para universidades que usan Cite Them Right Harvard, por ejemplo Anglia Ruskin University (ARU), y probado con la 13.ª edición impresa.',whoP2:'Las explicaciones llegan en tu idioma. Las referencias se quedan en inglés, como espera quien corrige.',
+ disc:'Herramienta independiente. Sin relación con Bloomsbury Publishing, los autores de Cite Them Right, la Universidad de Harvard ni ninguna otra universidad, y sin su respaldo. «Harvard» designa aquí el estilo de citas autor-fecha. Consulta siempre la guía de tu asignatura; Cite Them Right Online o el libro tienen la última palabra.',
+ src:'Fuente del estilo: Pears, R. and Shields, G. (2025) Cite them right: the essential referencing guide. 13th edn. Bloomsbury Academic.'},
+de:{brand:'Harvard-ish',h1:'Quelle einfügen. Harvard-Angabe erhalten.',
+ lede:'Ein Skill für Claude, der aus Links, Dateien, Fotos, Screenshots und kopiertem Text Harvard-Angaben nach Cite Them Right, 13. Auflage (2025), macht: den Eintrag fürs Literaturverzeichnis und den Kurzbeleg im Text, fertig zum Einfügen.',
+ inLbl:'Funktioniert mit',inp:{link:'Link',file:'PDF oder Datei',photo:'Foto',shot:'Screenshot',text:'Kopierter Text'},
+ kType:'Quellentyp',kRef:'Literaturverzeichnis',kCite:'Im Text',kChk:'Prüfen',narr:'im Satz',copy:'Angabe kopieren',copied:'Kopiert',
+ chk:{0:'Nichts fehlt.',ai:'Prompt und Antwort in einen Anhang legen und die KI-Regeln des Moduls prüfen.',date:'[CHECK: date] Vor der Abgabe das Datum des Beitrags auf TikTok bestätigen.'},
+ from:'Eingefügt als',note:'Die Beispiele folgen den Vorlagen im Skill. Die Zugriffsdaten stammen aus den Beispielen des Buchs.',
+ facts:[['47','Quellen gegen das Buch der 13. Auflage getestet'],['~70','Quellentypen mit Vorlage'],['13.','Auflage (2025), die aktuelle'],['G1–33','Abschnitte des Buchs, die die Vorlagen abdecken']],
+ typesH:'Von TikTok bis zur King-James-Bibel',typesSub:'Jede Vorlage verweist auf ihren Abschnitt in Teil G (Harvard) des Buchs der 13. Auflage, damit du sie selbst prüfen kannst. Markierte Zeilen kamen nach dem letzten Testlauf dazu.',
+ groups:[
+  ['Social Media',[['X, Instagram, Facebook, Threads, Bluesky','G26.2'],['TikTok-Video','G26.2'],['Beiträge auf Reddit und Discord','G26.2'],['LinkedIn-Beitrag','G26.2'],['Ganzes Profil oder ganze Seite','G26.1']]],
+  ['Generative KI',[['ChatGPT, Claude, Copilot: privater Chat','G33.1'],['KI-Text per geteiltem Link','G33.3a'],['KI-Bilder, -Code, -Musik, -Video','G33.3b–e'],['KI-Inhalte anderer','G33.2']]],
+  ['Video, Film und Ton',[['YouTube-Video mit Zeitstempel','G22.4'],['Film: Kino, Streaming, DVD','G22.3'],['Serien und Folgen','G22.1–2'],['Podcast','G21.2'],['Musik auf Spotify','G21.3']]],
+  ['Bilder und Kunst',[['Gemälde oder Skulptur vor Ort','G19.2'],['Kunstwerk oder Foto online','G19.3, G19.6'],['Infografik und Wortwolke','G19.8',1],['Stockbild in Canva oder Microsoft 365','G19.10',1],['Graffiti und Plakate','G19.14, G19.21',1]]],
+  ['Bücher und Gedrucktes',[['Buch, E-Book, Hörbuch','G1.1–4'],['Kapitel im Sammelband','G1.6'],['Heilige Schriften','G1.12',1],['Manga und Graphic Novels','G1.13',1],['Flyer und Museumstafeln','G25.3, G25.5',1]]],
+  ['Zeitschriften und Presse',[['Zeitschriftenartikel mit DOI','G2.1'],['Preprint, z. B. arXiv','G8.4'],['Zeitung, gedruckt und online','G2.7'],['Konferenzbeitrag','G3.2'],['Pressemitteilung','G2.9']]],
+  ['Web, Daten und Karten',[['Webseite und Blogbeitrag','G24.1–6'],['Wikipedia','G24.7'],['Forschungsdatensatz','G17.3'],['Google Maps und Digimap','G18.2'],['Software, App, Videospiel','G23']]],
+  ['Archive, Lehre, Personen',[['Handschrift im Archiv','G28.1'],['Digitale Archivsammlung','G28.3'],['Vorlesung und Lernplattform','G7'],['E-Mail oder WhatsApp-Nachricht','G32'],['Interview','G6']]]
+ ],
+ penH:'Korrigiert auch den alten Stil',penSub:'Du fügst einen Eintrag im abgeschafften „ARU Harvard“-Stil oder aus einer älteren Auflage ein? Der Skill erkennt das und bringt ihn auf die 13. Auflage.',
+ before:'Was du einfügst und was der Skill ändert',
+ fixes:[['London:','Kein Verlagsort mehr in der 13. Auflage.'],['[online]','Keine Formatangabe vor der Webadresse.'],['<URL>','Keine spitzen Klammern um Links.'],['[Accessed …]','Wird zu (Accessed: 3 December 2026).'],['ed.','Auflagen heißen edn; ed. steht für Herausgeber.'],['Anon.','Kein Autor? Dann steht der Titel vorn.']],
+ howH:'Er rät nicht',howSub:'Der Skill liest, was wirklich da ist, und sagt dir, was fehlt.',
+ steps:[['Liest die Quelle','DOIs, Metadaten der Seite, Titelseite oder Impressum auf einem Foto, den Kopf eines PDFs.'],['Wählt den Quellentyp','Ein online gelesener Artikel mit DOI bleibt ein Zeitschriftenartikel. Zitiert wird, was du gesehen hast.'],['Füllt die Vorlage','Titel in Satzschreibung, Halbgeviertstrich bei Seitenbereichen, heutiges Zugriffsdatum, Kursives für Word markiert.'],['Markiert Lücken','Fehlendes wird als <code>[MISSING: year]</code> oder <code>[CHECK: date]</code> markiert, nie erfunden.']],
+ copyCmd:'Kopieren',copiedCmd:'Kopiert',zipBtn:'ZIP herunterladen',supH:'Harvard-ish ist kostenlos. Hilf mit, dass es so bleibt.',supP:'Jeder neue Quellentyp heißt: im Buch nachlesen, Sonderfälle testen, Details korrigieren. Wenn dir der Skill bei einer Hausarbeit oder Abschlussarbeit Zeit spart, kannst du die Arbeit hier unterstützen.',supPat:'Monatlich unterstützen, Release-Notes',supGh:'Das Repository sponsern',supOne:'Einmaliges Dankeschön',issueQ:'Falsche Angabe gefunden?',issueA:'Issue eröffnen',priv:'Datenschutz: Der Skill verarbeitet nur die Quellen, die du Claude gibst, speichert nichts, und der Autor erhält nichts.',details:'Details',
+ getH:'In Claude nutzen',
+ get:['In Claude Code den Marketplace hinzufügen und das Plugin mit den zwei Befehlen unten installieren (MIT-Lizenz, kostenlos). Danach <code>/harvard-ish:cite</code> aufrufen oder Claude einfach um eine Harvard-Angabe bitten.','In der Claude-App das ZIP herunterladen und den Ordner <code>skills/cite</code> in den Skill-Einstellungen hochladen, oder die kurzen Projektanweisungen in ein Claude-Projekt kopieren.','„Harvard reference please“ schreiben und Link, Datei, Foto oder Text einfügen. Mehrere Quellen auf einmal ergeben ein sortiertes Literaturverzeichnis.'],
+ getBtn:'Auf GitHub holen',
+ whoH:'Für Studierende gemacht',whoP:'Gebaut für Hochschulen, die Cite Them Right Harvard verwenden, etwa die Anglia Ruskin University (ARU), und an der gedruckten 13. Auflage getestet.',whoP2:'Erklärungen kommen in deiner Sprache. Die Angaben selbst bleiben englisch, wie es die Korrektur erwartet.',
+ disc:'Unabhängiges Werkzeug. Keine Verbindung zu und keine Empfehlung durch Bloomsbury Publishing, die Autoren von Cite Them Right, die Harvard University oder eine andere Hochschule. „Harvard“ bezeichnet hier den Autor-Jahr-Zitierstil. Prüfe immer den Leitfaden deines Moduls; maßgeblich sind Cite Them Right Online oder das Buch.',
+ src:'Quelle des Stils: Pears, R. and Shields, G. (2025) Cite them right: the essential referencing guide. 13th edn. Bloomsbury Academic.'}
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L='en',cur=0;
+const $=id=>document.getElementById(id);
+function renderDemo(){
+ const t=T[L],e=EX[cur];
+ $('tabs').innerHTML=EX.map((x,i)=>`<button class="tab" role="tab" id="tab-${x.id}" aria-selected="${i===cur}" data-i="${i}">${esc(x.type[L])}</button>`).join('');
+ $('src').innerHTML=`<div class="srcHead"><span>${esc(t.from)}</span><b>${esc(t.inp[e.inp])}</b></div><div class="mock">${MOCK[e.mock]()}</div>`;
+ const warn=e.chk!==0;
+ $('out').innerHTML=`<div class="row"><span class="k">${esc(t.kType)}</span><span>${esc(e.type[L])} (${e.g})</span></div>
+ <div class="row"><span class="k">${esc(t.kRef)}</span><p class="ref" style="margin:0" id="refText">${e.ref}</p></div>
+ <div class="row"><span class="k">${esc(t.kCite)}</span><span class="cite"><span>${e.cite[0]}</span> · ${esc(t.narr)}: <span>${e.cite[1]}</span></span></div>
+ <div class="row"><span class="k">${esc(t.kChk)}</span><span class="chk${warn?' warn':''}">${esc(t.chk[e.chk])}</span></div>
+ <button class="copy" id="copyBtn">${esc(t.copy)}</button>`;
+}
+function render(){
+ const t=T[L];
+ document.documentElement.lang=L;
+ document.querySelectorAll('[data-t]').forEach(n=>{n.innerHTML=esc(t[n.dataset.t])});
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+ $('inputs').innerHTML=`<div class="inputsLbl">${esc(t.inLbl)}</div>`+['link','file','photo','shot','text'].map(k=>`<span>${esc(t.inp[k])}</span>`).join('');
+ $('facts').innerHTML=t.facts.map(f=>`<div class="fact"><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('');
+ $('groups').innerHTML=t.groups.map(g=>`<div class="grp"><h3>${esc(g[0])}</h3><ul>${g[1].map(r=>`<li${r[2]?' class="new"':''}><span>${esc(r[0])}</span><em>${esc(r[1])}</em></li>`).join('')}</ul></div>`).join('');
+ $('fixes').innerHTML=t.fixes.map(f=>`<li><code>${esc(f[0])}</code><span>${esc(f[1])}</span></li>`).join('');
+ $('steps').innerHTML=t.steps.map(s=>`<div class="step"><h3>${esc(s[0])}</h3><p>${s[1]}</p></div>`).join('');
+ $('getSteps').innerHTML=t.get.map(s=>`<li>${s}</li>`).join('');
+ renderDemo();
+}
+function setLang(l){if(!T[l])return;L=l;try{localStorage.setItem('ctrLang',l)}catch(_){}if(location.hash!=='#'+l)history.replaceState(null,'','#'+l);render()}
+document.querySelector('.lang').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;cur=+b.dataset.i;renderDemo();const o=$('out');o.classList.remove('flash');void o.offsetWidth;o.classList.add('flash');$('tab-'+EX[cur].id).focus()});
+$('tabs').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;cur=(cur+(e.key==='ArrowRight'?1:EX.length-1))%EX.length;renderDemo();const b=$('tab-'+EX[cur].id);b.focus();b.scrollIntoView({block:'nearest',inline:'nearest'})});
+$('out').addEventListener('click',async e=>{if(e.target.id!=='copyBtn')return;const txt=$('refText').textContent;try{await navigator.clipboard.writeText(txt);e.target.textContent=T[L].copied}catch(_){const r=document.createRange();r.selectNodeContents($('refText'));const s=getSelection();s.removeAllRanges();s.addRange(r)}});
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent=T[L].copiedCmd;setTimeout(()=>{b.textContent=T[L].copyCmd},1500)}catch(_){}});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(T[h]&&h!==L){L=h;render()}});
+let start=location.hash.slice(1);
+if(!T[start]){try{start=localStorage.getItem('ctrLang')}catch(_){start=null}}
+if(!T[start]){const n=(navigator.language||'en').slice(0,2);start=T[n]?n:'en'}
+L=start;render();
+}
+</script>
+</body>
+</html>

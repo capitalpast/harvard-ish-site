@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Promo image</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:var(--w);height:var(--h);background:#782A39;color:#F1ECD8;font-family:Archivo,sans-serif;overflow:hidden;position:relative}
+.c{position:absolute;inset:var(--pad);display:flex;flex-direction:column;gap:var(--gap)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-stretch:112%;font-size:var(--bs)}
+.brand i{display:inline-grid;place-items:center;width:1.7em;height:1.7em;background:#F1ECD8;color:#782A39;font-style:normal;font-family:'Source Serif 4',serif;border-radius:5px}
+h1{font-family:'Source Serif 4',Georgia,serif;font-weight:700;font-size:var(--h1);line-height:1.02;letter-spacing:-.02em}
+.card{background:#F2F0EB;color:#2B2929;border-radius:18px;box-shadow:10px 10px 0 #2B2929;padding:var(--cp);display:grid;gap:12px}
+.k{font-weight:700;font-size:var(--ks);color:#634F62}
+.ref{font-family:'Source Serif 4',serif;font-size:var(--rs);line-height:1.4;padding-left:1.4em;text-indent:-1.4em;overflow-wrap:anywhere}
+.cite{font-family:'Source Serif 4',serif;font-size:var(--rs)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:2px solid #F1ECD899;border-radius:999px;padding:4px 14px;font-weight:600;font-size:var(--chs);background:#634F62;color:#F1ECD8}
+.foot{margin-top:auto;display:flex;justify-content:space-between;gap:20px;font-size:var(--fs);align-items:end}
+.foot b{font-weight:700}
+.tick{color:#B35A66;font-weight:800}
+.wide .row{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;flex:1}
+</style></head>
+<body>
+<div class="c" id="c"></div>
+<script>
+const q=new URLSearchParams(location.search),L=q.get('l')||'en',F=q.get('f')||'og';
+const T={
+en:{brand:'Harvard-ish',h1:'Paste a source.<br>Get the Harvard reference.',kRef:'Reference list',kCite:'In-text',
+ chips:['X','TikTok','Reddit','YouTube','ChatGPT','AI images','Podcasts','Films','Artworks','Datasets','Archives','Maps','Manga','Sacred texts'],
+ more:'47 sources tested against the 13th edition (2025)',ind:'Independent tool, not affiliated with the publisher.'},
+es:{brand:'Harvard-ish',h1:'Pega una fuente.<br>Obtén la referencia Harvard.',kRef:'Lista de referencias',kCite:'Cita en el texto',
+ chips:['X','TikTok','Reddit','YouTube','ChatGPT','Imágenes de IA','Pódcasts','Películas','Obras de arte','Datos','Archivos','Mapas','Manga','Textos sagrados'],
+ more:'47 fuentes probadas con la 13.ª edición (2025)',ind:'Herramienta independiente, sin relación con la editorial.'},
+de:{brand:'Harvard-ish',h1:'Quelle einfügen.<br>Harvard-Angabe erhalten.',kRef:'Literaturverzeichnis',kCite:'Im Text',
+ chips:['X','TikTok','Reddit','YouTube','ChatGPT','KI-Bilder','Podcasts','Filme','Kunstwerke','Datensätze','Archive','Karten','Manga','Heilige Schriften'],
+ more:'47 Quellen gegen die 13. Auflage (2025) getestet',ind:'Unabhängiges Werkzeug, ohne Verbindung zum Verlag.'}}[L];
+const S={og:{w:1200,h:630,pad:'56px',gap:'26px',bs:'22px',h1:'52px',cp:'24px 28px',ks:'16px',rs:'21px',chs:'17px',fs:'17px',n:9},
+ sq:{w:1080,h:1350,pad:'72px',gap:'32px',bs:'28px',h1:'80px',cp:'34px 38px',ks:'20px',rs:'28px',chs:'24px',fs:'22px',n:14}}[F];
+for(const k in S)document.body.style.setProperty('--'+k,typeof S[k]==='number'?S[k]+'px':S[k]);
+const card=`<div class="card"><span class="k">${T.kRef}</span><p class="ref">Cottrell, S. (2019) <i>The study skills handbook</i>. 5th edn. Red Globe Press.</p><span class="k">${T.kCite}</span><p class="cite">(Cottrell, 2019, p. 12) <span class="tick">✓</span></p></div>`;
+const card2=`<div class="card" style="transform:rotate(-1.2deg);margin-left:40px"><span class="k">${T.kRef}</span><p class="ref">Robinson, N. (2023) 'Is it me or is the news world spinning faster these days?' [X] 25 June. Available at: https://twitter.com/bbcnickrobinson/status/1672870705334034433 (Accessed: 17 May 2024).</p><span class="k">${T.kCite}</span><p class="cite">(Robinson, 2023) <span class="tick">✓</span></p></div>`;
+const chips=`<div class="chips">${T.chips.slice(0,S.n).map(c=>`<span>${c}</span>`).join('')}</div>`;
+const foot=`<div class="foot"><span><b>${T.more}</b><br>${T.ind}</span><span>github.com/capitalpast</span></div>`;
+const brand=`<div class="brand"><i>H</i>${T.brand}</div>`;
+document.getElementById('c').innerHTML = F==='og'
+ ? `${brand}<div class="row" style="display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center;flex:1"><div style="display:grid;gap:24px"><h1>${T.h1}</h1>${chips}</div>${card}</div>${foot}`
+ : `${brand}<h1>${T.h1}</h1>${card}${card2}${chips}${foot}`;
+</script></body></html>
