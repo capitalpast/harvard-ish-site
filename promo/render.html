@@ -26,18 +26,18 @@ const q=new URLSearchParams(location.search),L=q.get('l')||'en',F=q.get('f')||'o
 const T={
 en:{brand:'Harvard-ish',h1:'Paste a source.<br>Get the Harvard reference.',kRef:'Reference list',kCite:'In-text',
  chips:['X','TikTok','Reddit','YouTube','ChatGPT','AI images','Podcasts','Films','Artworks','Datasets','Archives','Maps','Manga','Sacred texts'],
- more:'47 sources tested against the 13th edition (2025)',ind:'Independent tool, not affiliated with the publisher.'},
+ more:'47 sources tested against the 13th edition (2025)',ind:'Independent project, not affiliated with the publisher. Invented examples.'},
 es:{brand:'Harvard-ish',h1:'Pega una fuente.<br>Obtén la referencia Harvard.',kRef:'Lista de referencias',kCite:'Cita en el texto',
  chips:['X','TikTok','Reddit','YouTube','ChatGPT','Imágenes de IA','Pódcasts','Películas','Obras de arte','Datos','Archivos','Mapas','Manga','Textos sagrados'],
- more:'47 fuentes probadas con la 13.ª edición (2025)',ind:'Herramienta independiente, sin relación con la editorial.'},
+ more:'47 fuentes probadas con la 13.ª edición (2025)',ind:'Proyecto independiente, sin relación con la editorial. Ejemplos inventados.'},
 de:{brand:'Harvard-ish',h1:'Quelle einfügen.<br>Harvard-Angabe erhalten.',kRef:'Literaturverzeichnis',kCite:'Im Text',
  chips:['X','TikTok','Reddit','YouTube','ChatGPT','KI-Bilder','Podcasts','Filme','Kunstwerke','Datensätze','Archive','Karten','Manga','Heilige Schriften'],
- more:'47 Quellen gegen die 13. Auflage (2025) getestet',ind:'Unabhängiges Werkzeug, ohne Verbindung zum Verlag.'}}[L];
+ more:'47 Quellen gegen die 13. Auflage (2025) getestet',ind:'Unabhängiges Projekt, ohne Verbindung zum Verlag. Erfundene Beispiele.'}}[L];
 const S={og:{w:1200,h:630,pad:'56px',gap:'26px',bs:'22px',h1:'52px',cp:'24px 28px',ks:'16px',rs:'21px',chs:'17px',fs:'17px',n:9},
  sq:{w:1080,h:1350,pad:'72px',gap:'32px',bs:'28px',h1:'80px',cp:'34px 38px',ks:'20px',rs:'28px',chs:'24px',fs:'22px',n:14}}[F];
 for(const k in S)document.body.style.setProperty('--'+k,typeof S[k]==='number'?S[k]+'px':S[k]);
-const card=`<div class="card"><span class="k">${T.kRef}</span><p class="ref">Cottrell, S. (2019) <i>The study skills handbook</i>. 5th edn. Red Globe Press.</p><span class="k">${T.kCite}</span><p class="cite">(Cottrell, 2019, p. 12) <span class="tick">✓</span></p></div>`;
-const card2=`<div class="card" style="transform:rotate(-1.2deg);margin-left:40px"><span class="k">${T.kRef}</span><p class="ref">Robinson, N. (2023) 'Is it me or is the news world spinning faster these days?' [X] 25 June. Available at: https://twitter.com/bbcnickrobinson/status/1672870705334034433 (Accessed: 17 May 2024).</p><span class="k">${T.kCite}</span><p class="cite">(Robinson, 2023) <span class="tick">✓</span></p></div>`;
+const card=`<div class="card"><span class="k">${T.kRef}</span><p class="ref">Halvorsen, T. (2019) <i>Reading the coastline: a field guide</i>. 5th edn. Brightwater Books.</p><span class="k">${T.kCite}</span><p class="cite">(Halvorsen, 2019, p. 12) <span class="tick">✓</span></p></div>`;
+const card2=`<div class="card" style="transform:rotate(-1.2deg);margin-left:40px"><span class="k">${T.kRef}</span><p class="ref">Brandt, L. (2023) 'Is it me or are the tides getting higher every year?' [X] 25 June. Available at: x.example/lenabrandt/status/1672870 (Accessed: 17 May 2024).</p><span class="k">${T.kCite}</span><p class="cite">(Brandt, 2023) <span class="tick">✓</span></p></div>`;
 const chips=`<div class="chips">${T.chips.slice(0,S.n).map(c=>`<span>${c}</span>`).join('')}</div>`;
 const foot=`<div class="foot"><span><b>${T.more}</b><br>${T.ind}</span><span>github.com/capitalpast</span></div>`;
 const brand=`<div class="brand"><i>H</i>${T.brand}</div>`;
