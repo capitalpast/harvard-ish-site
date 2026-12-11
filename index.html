@@ -241,28 +241,28 @@ footer p{max-width:80ch;margin:0 0 8px}
 <script>
 {
 const EX=[
- {id:'book',inp:'photo',mock:'book',type:{en:'Book',es:'Libro',de:'Buch'},g:'G1.1',
+ {id:'book',inp:'photo',mock:'book',type:{en:'Book',es:'Libro',de:'Buch'},
   ref:"Halvorsen, T. (2019) <i>Reading the coastline: a field guide</i>. 5th edn. Brightwater Books.",
   cite:['(Halvorsen, 2019, p. 12)','Halvorsen (2019)'],chk:0},
- {id:'x',inp:'link',mock:'tw',type:{en:'Post on X',es:'Publicación en X',de:'Beitrag auf X'},g:'G26.2',
+ {id:'x',inp:'link',mock:'tw',type:{en:'Post on X',es:'Publicación en X',de:'Beitrag auf X'},
   ref:"Brandt, L. (2024) 'Three storms in one month – our sea wall has never looked this tired' [X] 9 December. Available at: x.example/lenabrandt/status/88124 (Accessed: 20 November 2025).",
   cite:['(Brandt, 2024)','Brandt (2024)'],chk:0},
- {id:'yt',inp:'link',mock:'vid',type:{en:'YouTube video',es:'Vídeo de YouTube',de:'YouTube-Video'},g:'G22.4',
+ {id:'yt',inp:'link',mock:'vid',type:{en:'YouTube video',es:'Vídeo de YouTube',de:'YouTube-Video'},
   ref:"Harbour Light Museum (2024) <i>How a Fresnel lens works</i>. 16 July. Available at: youtube.example/watch?v=hlm2024 (Accessed: 19 February 2025).",
   cite:['(Harbour Light Museum, 2024, 07:25)','Harbour Light Museum (2024)'],chk:0},
- {id:'ai',inp:'shot',mock:'chat',type:{en:'Generative AI, private chat',es:'IA generativa, chat privado',de:'Generative KI, privater Chat'},g:'G33.1',
+ {id:'ai',inp:'shot',mock:'chat',type:{en:'Generative AI, private chat',es:'IA generativa, chat privado',de:'Generative KI, privater Chat'},
   ref:"Anthropic (2026) Claude response to Ines Marr, 17 February.",
   cite:['(Anthropic, 2026)','Claude (Anthropic, 2026)'],chk:'ai'},
- {id:'doi',inp:'file',mock:'pdf',type:{en:'Journal article with DOI',es:'Artículo de revista con DOI',de:'Zeitschriftenartikel mit DOI'},g:'G2.1',
+ {id:'doi',inp:'file',mock:'pdf',type:{en:'Journal article with DOI',es:'Artículo de revista con DOI',de:'Zeitschriftenartikel mit DOI'},
   ref:"Halvorsen, T.R. and Brandt, L. (2019) 'Profiling coastal visitors', <i>Review of Maritime Economics</i>, 47(4), pp. 297–312. Available at: https://doi.org/10.5555/rme.2019.0254",
   cite:['(Halvorsen and Brandt, 2019)','Halvorsen and Brandt (2019)'],chk:0},
- {id:'tt',inp:'link',mock:'phone',type:{en:'TikTok video',es:'Vídeo de TikTok',de:'TikTok-Video'},g:'G26.2',
+ {id:'tt',inp:'link',mock:'phone',type:{en:'TikTok video',es:'Vídeo de TikTok',de:'TikTok-Video'},
   ref:"harbourstories (2025) 'Feeding the gulls on the north pier – they have opinions' [TikTok] 3 April. Available at: tiktok.example/@harbourstories/video/40917 (Accessed: 8 December 2026).",
   cite:['(harbourstories, 2025)','harbourstories (2025)'],chk:'date'},
- {id:'art',inp:'photo',mock:'wall',type:{en:'Graffiti',es:'Grafiti',de:'Graffiti'},g:'G19.14',
+ {id:'art',inp:'photo',mock:'wall',type:{en:'Graffiti',es:'Grafiti',de:'Graffiti'},
   ref:"Gullwing (2024) <i>Green wave</i> [Graffiti]. Dock Road underpass, Northfield (Viewed: 5 May 2025).",
-  cite:['(Gullwing, 2024)','Gullwing (2024)'],chk:0},
- {id:'film',inp:'text',mock:'film',type:{en:'Film on a streaming service',es:'Película en streaming',de:'Film bei einem Streamingdienst'},g:'G22.3b',
+  cite:['(Gullwing, 2024)',''],chk:0},
+ {id:'film',inp:'text',mock:'film',type:{en:'Film on a streaming service',es:'Película en streaming',de:'Film bei einem Streamingdienst'},
   ref:"<i>Fog over Northfield</i> (2024) Directed by J. Ahlers. Available at: Netflix (Accessed: 3 November 2025).",
   cite:['(<i>Fog over Northfield</i>, 2024)','<i>Fog over Northfield</i> (2024)'],chk:0}
 ];
@@ -283,17 +283,17 @@ en:{brand:'Harvard-ish',h1:'Paste a source. Get the Harvard reference.',
  kType:'Source type',kRef:'Reference list',kCite:'In-text',kChk:'Check',narr:'narrative',copy:'Copy reference',copied:'Copied',
  chk:{0:'Nothing missing.',ai:'Keep the prompt and the response in an appendix, and check your module’s AI policy.',date:'[CHECK: date] Confirm the posting date on TikTok before you submit.'},
  from:'Pasted as',note:'All examples on this page are invented (persons, works, addresses) and follow the templates in the skill.',
- facts:[['111','sources tested against the 13th-edition book'],['~120','source types with a template'],['13th','edition (2025), the current one'],['G1–33','sections of the book the templates cover']],
- typesH:'From TikTok to sacred texts',typesSub:'Every template points to its section in Section G (Harvard) of the 13th-edition book, so you can check it yourself. Highlighted rows were added after the last test run.',
+ facts:[['111','sources tested against the 13th-edition book'],['~120','source types with a template'],['13th','edition (2025), the current one'],['24','pages in the rulebook, English and German']],
+ typesH:'From TikTok to sacred texts',typesSub:'Every template comes with an invented example, so you can see the pattern at a glance. Highlighted rows were added after the last test run.',
  groups:[
-  ['Social media',[['X, Instagram, Facebook, Threads, Bluesky','G26.2'],['TikTok video','G26.2'],['Reddit and Discord posts','G26.2'],['LinkedIn post','G26.2'],['Whole profile or page','G26.1']]],
-  ['Generative AI',[['ChatGPT, Claude, Copilot: private chat','G33.1'],['AI text from a shared link','G33.3a'],['AI images, code, music, video','G33.3b–e'],['AI content made by others','G33.2']]],
-  ['Video, film and sound',[['YouTube video, with timestamp','G22.4'],['Film: cinema, streaming, DVD','G22.3'],['TV series and episodes','G22.1–2'],['Podcast','G21.2'],['Music on Spotify','G21.3']]],
-  ['Images and art',[['Painting or sculpture seen in person','G19.2'],['Artwork or photo online','G19.3, G19.6'],['Infographic and word cloud','G19.8',1],['Stock image in Canva or Microsoft 365','G19.10',1],['Graffiti and posters','G19.14, G19.21',1]]],
-  ['Books and print',[['Book, ebook, audiobook','G1.1–4'],['Chapter in an edited book','G1.6'],['Sacred texts','G1.12',1],['Manga and graphic novels','G1.13',1],['Leaflets and museum display boards','G25.3, G25.5',1]]],
-  ['Journals and news',[['Journal article with DOI','G2.1'],['Preprint, e.g. arXiv','G8.4'],['Newspaper, print and online','G2.7'],['Conference paper','G3.2'],['Press release','G2.9']]],
-  ['Web, data and maps',[['Webpage and blog post','G24.1–6'],['Wikipedia','G24.7'],['Research dataset','G17.3'],['Google Maps and Digimap','G18.2'],['Software, app, video game','G23']]],
-  ['Archives, teaching, people',[['Manuscript in an archive','G28.1'],['Digital archive collection','G28.3'],['Lecture and VLE material','G7'],['Email or WhatsApp message','G32'],['Interview','G6']]]
+  ['Social media',[['X, Instagram, Facebook, Threads, Bluesky',''],['TikTok video',''],['Reddit and Discord posts',''],['LinkedIn post',''],['Whole profile or page','']]],
+  ['Generative AI',[['ChatGPT, Claude, Copilot: private chat',''],['AI text from a shared link',''],['AI images, code, music, video',''],['AI content made by others','']]],
+  ['Video, film and sound',[['YouTube video, with timestamp',''],['Film: cinema, streaming, DVD',''],['TV series and episodes',''],['Podcast',''],['Music on Spotify','']]],
+  ['Images and art',[['Painting or sculpture seen in person',''],['Artwork or photo online',''],['Infographic and word cloud','',1],['Stock image in Canva or Microsoft 365','',1],['Graffiti and posters','',1]]],
+  ['Books and print',[['Book, ebook, audiobook',''],['Chapter in an edited book',''],['Sacred texts','',1],['Manga and graphic novels','',1],['Leaflets and museum display boards','',1]]],
+  ['Journals and news',[['Journal article with DOI',''],['Preprint, e.g. arXiv',''],['Newspaper, print and online',''],['Conference paper',''],['Press release','']]],
+  ['Web, data and maps',[['Webpage and blog post',''],['Wikipedia',''],['Research dataset',''],['Google Maps and Digimap',''],['Software, app, video game','']]],
+  ['Archives, teaching, people',[['Manuscript in an archive',''],['Digital archive collection',''],['Lecture and VLE material',''],['Email or WhatsApp message',''],['Interview','']]]
  ],
  penH:'It also fixes the old style',penSub:'Pasting an entry in the retired “ARU Harvard” style or an older edition? The skill spots it and corrects it to the 13th edition.',
  before:'What you pasted, and what the skill changes',
@@ -314,17 +314,17 @@ es:{brand:'Harvard-ish',h1:'Pega una fuente. Obtén la referencia Harvard.',
  kType:'Tipo de fuente',kRef:'Lista de referencias',kCite:'Cita en el texto',kChk:'Revisar',narr:'narrativa',copy:'Copiar referencia',copied:'Copiada',
  chk:{0:'No falta nada.',ai:'Guarda el prompt y la respuesta en un anexo y revisa la política de IA de tu asignatura.',date:'[CHECK: date] Confirma la fecha de publicación en TikTok antes de entregar.'},
  from:'Pegado como',note:'Todos los ejemplos de esta página son inventados (personas, obras, direcciones) y siguen las plantillas del skill.',
- facts:[['111','fuentes probadas con el libro de la 13.ª edición'],['~120','tipos de fuente con plantilla'],['13.ª','edición (2025), la vigente'],['G1–33','secciones del libro que cubren las plantillas']],
- typesH:'De TikTok a los textos sagrados',typesSub:'Cada plantilla remite a su apartado en la sección G (Harvard) del libro de la 13.ª edición, para que puedas comprobarla. Las filas resaltadas se añadieron tras la última prueba.',
+ facts:[['111','fuentes probadas con el libro de la 13.ª edición'],['~120','tipos de fuente con plantilla'],['13.ª','edición (2025), la vigente'],['24','páginas del reglamento, en inglés y alemán']],
+ typesH:'De TikTok a los textos sagrados',typesSub:'Cada plantilla trae un ejemplo inventado para ver el patrón de un vistazo. Las filas resaltadas se añadieron tras la última prueba.',
  groups:[
-  ['Redes sociales',[['X, Instagram, Facebook, Threads, Bluesky','G26.2'],['Vídeo de TikTok','G26.2'],['Publicaciones en Reddit y Discord','G26.2'],['Publicación en LinkedIn','G26.2'],['Perfil o página completa','G26.1']]],
-  ['IA generativa',[['ChatGPT, Claude, Copilot: chat privado','G33.1'],['Texto de IA con enlace compartido','G33.3a'],['Imágenes, código, música y vídeo de IA','G33.3b–e'],['Contenido de IA creado por otros','G33.2']]],
-  ['Vídeo, cine y audio',[['Vídeo de YouTube, con minuto','G22.4'],['Película: cine, streaming, DVD','G22.3'],['Series y episodios de TV','G22.1–2'],['Pódcast','G21.2'],['Música en Spotify','G21.3']]],
-  ['Imágenes y arte',[['Cuadro o escultura vistos en persona','G19.2'],['Obra o foto en línea','G19.3, G19.6'],['Infografía y nube de palabras','G19.8',1],['Imagen de stock en Canva o Microsoft 365','G19.10',1],['Grafitis y carteles','G19.14, G19.21',1]]],
-  ['Libros e impresos',[['Libro, ebook, audiolibro','G1.1–4'],['Capítulo de libro editado','G1.6'],['Textos sagrados','G1.12',1],['Manga y novela gráfica','G1.13',1],['Folletos y paneles de museo','G25.3, G25.5',1]]],
-  ['Revistas y prensa',[['Artículo de revista con DOI','G2.1'],['Preprint, p. ej. arXiv','G8.4'],['Periódico, impreso y en línea','G2.7'],['Ponencia de congreso','G3.2'],['Nota de prensa','G2.9']]],
-  ['Web, datos y mapas',[['Página web y entrada de blog','G24.1–6'],['Wikipedia','G24.7'],['Conjunto de datos de investigación','G17.3'],['Google Maps y Digimap','G18.2'],['Software, app, videojuego','G23']]],
-  ['Archivos, docencia, personas',[['Manuscrito de archivo','G28.1'],['Colección de archivo digital','G28.3'],['Clase y material del campus virtual','G7'],['Correo o mensaje de WhatsApp','G32'],['Entrevista','G6']]]
+  ['Redes sociales',[['X, Instagram, Facebook, Threads, Bluesky',''],['Vídeo de TikTok',''],['Publicaciones en Reddit y Discord',''],['Publicación en LinkedIn',''],['Perfil o página completa','']]],
+  ['IA generativa',[['ChatGPT, Claude, Copilot: chat privado',''],['Texto de IA con enlace compartido',''],['Imágenes, código, música y vídeo de IA',''],['Contenido de IA creado por otros','']]],
+  ['Vídeo, cine y audio',[['Vídeo de YouTube, con minuto',''],['Película: cine, streaming, DVD',''],['Series y episodios de TV',''],['Pódcast',''],['Música en Spotify','']]],
+  ['Imágenes y arte',[['Cuadro o escultura vistos en persona',''],['Obra o foto en línea',''],['Infografía y nube de palabras','',1],['Imagen de stock en Canva o Microsoft 365','',1],['Grafitis y carteles','',1]]],
+  ['Libros e impresos',[['Libro, ebook, audiolibro',''],['Capítulo de libro editado',''],['Textos sagrados','',1],['Manga y novela gráfica','',1],['Folletos y paneles de museo','',1]]],
+  ['Revistas y prensa',[['Artículo de revista con DOI',''],['Preprint, p. ej. arXiv',''],['Periódico, impreso y en línea',''],['Ponencia de congreso',''],['Nota de prensa','']]],
+  ['Web, datos y mapas',[['Página web y entrada de blog',''],['Wikipedia',''],['Conjunto de datos de investigación',''],['Google Maps y Digimap',''],['Software, app, videojuego','']]],
+  ['Archivos, docencia, personas',[['Manuscrito de archivo',''],['Colección de archivo digital',''],['Clase y material del campus virtual',''],['Correo o mensaje de WhatsApp',''],['Entrevista','']]]
  ],
  penH:'También corrige el estilo antiguo',penSub:'¿Pegas una entrada en el antiguo estilo «ARU Harvard» o de una edición anterior? El skill lo detecta y la corrige a la 13.ª edición.',
  before:'Lo que pegaste y lo que cambia el skill',
@@ -345,17 +345,17 @@ de:{brand:'Harvard-ish',h1:'Quelle einfügen. Harvard-Angabe erhalten.',
  kType:'Quellentyp',kRef:'Literaturverzeichnis',kCite:'Im Text',kChk:'Prüfen',narr:'im Satz',copy:'Angabe kopieren',copied:'Kopiert',
  chk:{0:'Nichts fehlt.',ai:'Prompt und Antwort in einen Anhang legen und die KI-Regeln des Moduls prüfen.',date:'[CHECK: date] Vor der Abgabe das Datum des Beitrags auf TikTok bestätigen.'},
  from:'Eingefügt als',note:'Alle Beispiele auf dieser Seite sind erfunden (Personen, Werke, Adressen) und folgen den Vorlagen im Skill.',
- facts:[['111','Quellen gegen das Buch der 13. Auflage getestet'],['~120','Quellentypen mit Vorlage'],['13.','Auflage (2025), die aktuelle'],['G1–33','Abschnitte des Buchs, die die Vorlagen abdecken']],
- typesH:'Von TikTok bis zu heiligen Schriften',typesSub:'Jede Vorlage verweist auf ihren Abschnitt in Teil G (Harvard) des Buchs der 13. Auflage, damit du sie selbst prüfen kannst. Markierte Zeilen kamen nach dem letzten Testlauf dazu.',
+ facts:[['111','Quellen gegen das Buch der 13. Auflage getestet'],['~120','Quellentypen mit Vorlage'],['13.','Auflage (2025), die aktuelle'],['24','Seiten Regelwerk, auf Englisch und Deutsch']],
+ typesH:'Von TikTok bis zu heiligen Schriften',typesSub:'Jede Vorlage hat ein erfundenes Beispiel, damit du das Muster auf einen Blick siehst. Markierte Zeilen kamen nach dem letzten Testlauf dazu.',
  groups:[
-  ['Social Media',[['X, Instagram, Facebook, Threads, Bluesky','G26.2'],['TikTok-Video','G26.2'],['Beiträge auf Reddit und Discord','G26.2'],['LinkedIn-Beitrag','G26.2'],['Ganzes Profil oder ganze Seite','G26.1']]],
-  ['Generative KI',[['ChatGPT, Claude, Copilot: privater Chat','G33.1'],['KI-Text per geteiltem Link','G33.3a'],['KI-Bilder, -Code, -Musik, -Video','G33.3b–e'],['KI-Inhalte anderer','G33.2']]],
-  ['Video, Film und Ton',[['YouTube-Video mit Zeitstempel','G22.4'],['Film: Kino, Streaming, DVD','G22.3'],['Serien und Folgen','G22.1–2'],['Podcast','G21.2'],['Musik auf Spotify','G21.3']]],
-  ['Bilder und Kunst',[['Gemälde oder Skulptur vor Ort','G19.2'],['Kunstwerk oder Foto online','G19.3, G19.6'],['Infografik und Wortwolke','G19.8',1],['Stockbild in Canva oder Microsoft 365','G19.10',1],['Graffiti und Plakate','G19.14, G19.21',1]]],
-  ['Bücher und Gedrucktes',[['Buch, E-Book, Hörbuch','G1.1–4'],['Kapitel im Sammelband','G1.6'],['Heilige Schriften','G1.12',1],['Manga und Graphic Novels','G1.13',1],['Flyer und Museumstafeln','G25.3, G25.5',1]]],
-  ['Zeitschriften und Presse',[['Zeitschriftenartikel mit DOI','G2.1'],['Preprint, z. B. arXiv','G8.4'],['Zeitung, gedruckt und online','G2.7'],['Konferenzbeitrag','G3.2'],['Pressemitteilung','G2.9']]],
-  ['Web, Daten und Karten',[['Webseite und Blogbeitrag','G24.1–6'],['Wikipedia','G24.7'],['Forschungsdatensatz','G17.3'],['Google Maps und Digimap','G18.2'],['Software, App, Videospiel','G23']]],
-  ['Archive, Lehre, Personen',[['Handschrift im Archiv','G28.1'],['Digitale Archivsammlung','G28.3'],['Vorlesung und Lernplattform','G7'],['E-Mail oder WhatsApp-Nachricht','G32'],['Interview','G6']]]
+  ['Social Media',[['X, Instagram, Facebook, Threads, Bluesky',''],['TikTok-Video',''],['Beiträge auf Reddit und Discord',''],['LinkedIn-Beitrag',''],['Ganzes Profil oder ganze Seite','']]],
+  ['Generative KI',[['ChatGPT, Claude, Copilot: privater Chat',''],['KI-Text per geteiltem Link',''],['KI-Bilder, -Code, -Musik, -Video',''],['KI-Inhalte anderer','']]],
+  ['Video, Film und Ton',[['YouTube-Video mit Zeitstempel',''],['Film: Kino, Streaming, DVD',''],['Serien und Folgen',''],['Podcast',''],['Musik auf Spotify','']]],
+  ['Bilder und Kunst',[['Gemälde oder Skulptur vor Ort',''],['Kunstwerk oder Foto online',''],['Infografik und Wortwolke','',1],['Stockbild in Canva oder Microsoft 365','',1],['Graffiti und Plakate','',1]]],
+  ['Bücher und Gedrucktes',[['Buch, E-Book, Hörbuch',''],['Kapitel im Sammelband',''],['Heilige Schriften','',1],['Manga und Graphic Novels','',1],['Flyer und Museumstafeln','',1]]],
+  ['Zeitschriften und Presse',[['Zeitschriftenartikel mit DOI',''],['Preprint, z. B. arXiv',''],['Zeitung, gedruckt und online',''],['Konferenzbeitrag',''],['Pressemitteilung','']]],
+  ['Web, Daten und Karten',[['Webseite und Blogbeitrag',''],['Wikipedia',''],['Forschungsdatensatz',''],['Google Maps und Digimap',''],['Software, App, Videospiel','']]],
+  ['Archive, Lehre, Personen',[['Handschrift im Archiv',''],['Digitale Archivsammlung',''],['Vorlesung und Lernplattform',''],['E-Mail oder WhatsApp-Nachricht',''],['Interview','']]]
  ],
  penH:'Korrigiert auch den alten Stil',penSub:'Du fügst einen Eintrag im abgeschafften „ARU Harvard“-Stil oder aus einer älteren Auflage ein? Der Skill erkennt das und bringt ihn auf die 13. Auflage.',
  before:'Was du einfügst und was der Skill ändert',
@@ -379,7 +379,7 @@ function renderDemo(){
  $('tabs').innerHTML=EX.map((x,i)=>`<button class="tab" role="tab" id="tab-${x.id}" aria-selected="${i===cur}" data-i="${i}">${esc(x.type[L])}</button>`).join('');
  $('src').innerHTML=`<div class="srcHead"><span>${esc(t.from)}</span><b>${esc(t.inp[e.inp])}</b></div><div class="mock">${MOCK[e.mock]()}</div>`;
  const warn=e.chk!==0;
- $('out').innerHTML=`<div class="row"><span class="k">${esc(t.kType)}</span><span>${esc(e.type[L])} (${e.g})</span></div>
+ $('out').innerHTML=`<div class="row"><span class="k">${esc(t.kType)}</span><span>${esc(e.type[L])}</span></div>
  <div class="row"><span class="k">${esc(t.kRef)}</span><p class="ref" style="margin:0" id="refText">${e.ref}</p></div>
  <div class="row"><span class="k">${esc(t.kCite)}</span><span class="cite"><span>${e.cite[0]}</span> · ${esc(t.narr)}: <span>${e.cite[1]}</span></span></div>
  <div class="row"><span class="k">${esc(t.kChk)}</span><span class="chk${warn?' warn':''}">${esc(t.chk[e.chk])}</span></div>
@@ -392,7 +392,7 @@ function render(){
  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
  $('inputs').innerHTML=`<div class="inputsLbl">${esc(t.inLbl)}</div>`+['link','file','photo','shot','text'].map(k=>`<span>${esc(t.inp[k])}</span>`).join('');
  $('facts').innerHTML=t.facts.map(f=>`<div class="fact"><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('');
- $('groups').innerHTML=t.groups.map(g=>`<div class="grp"><h3>${esc(g[0])}</h3><ul>${g[1].map(r=>`<li${r[2]?' class="new"':''}><span>${esc(r[0])}</span><em>${esc(r[1])}</em></li>`).join('')}</ul></div>`).join('');
+ $('groups').innerHTML=t.groups.map(g=>`<div class="grp"><h3>${esc(g[0])}</h3><ul>${g[1].map(r=>`<li${r[2]?' class="new"':''}><span>${esc(r[0])}</span></li>`).join('')}</ul></div>`).join('');
  $('fixes').innerHTML=t.fixes.map(f=>`<li><code>${esc(f[0])}</code><span>${esc(f[1])}</span></li>`).join('');
  $('steps').innerHTML=t.steps.map(s=>`<div class="step"><h3>${esc(s[0])}</h3><p>${s[1]}</p></div>`).join('');
  $('getSteps').innerHTML=t.get.map(s=>`<li>${s}</li>`).join('');
