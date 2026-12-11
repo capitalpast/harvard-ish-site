@@ -188,8 +188,8 @@ footer p{max-width:80ch;margin:0 0 8px}
   <div class="penGrid">
    <div class="sheet">
     <h3 data-t="before"></h3>
-    <p class="ref">Cottrell, S. <del>2019.</del><ins>(2019)</ins> <i>The <del>Study Skills Handbook</del><ins>study skills handbook</ins></i>. 5th <del>ed.</del><ins>edn.</ins> <del>London:</del> Red Globe Press.</p>
-    <p class="ref">Ignatiou, N. <del>2023.</del><ins>(2023)</ins> <i>Cost of living crisis: the statistics around the world</i>. <del>[online] Available from: &lt;</del><ins>Available at: </ins>https://www.actionaid.org.uk/blog/2023/11/13/cost-living-crisis-statistics<del>&gt; [Accessed 27 May 2024].</del><ins> (Accessed: 27 May 2024).</ins></p>
+    <p class="ref">Halvorsen, T. <del>2019.</del><ins>(2019)</ins> <i>Reading the <del>Coastline: A Field Guide</del><ins>coastline: a field guide</ins></i>. 5th <del>ed.</del><ins>edn.</ins> <del>London:</del> Brightwater Books.</p>
+    <p class="ref">Haddad, S. <del>2023.</del><ins>(2023)</ins> <i>Cost of living on the coast: the numbers</i>. <del>[online] Available from: &lt;</del><ins>Available at: </ins>harbournotes.example/cost-of-living<del>&gt; [Accessed 27 May 2024].</del><ins> (Accessed: 27 May 2024).</ins></p>
    </div>
    <ul class="fixes" id="fixes"></ul>
   </div>
@@ -215,6 +215,7 @@ footer p{max-width:80ch;margin:0 0 8px}
    <p><b data-t="whoH"></b></p>
    <p data-t="whoP"></p>
    <p data-t="whoP2"></p>
+   <p><b data-t="rbH"></b><br><span data-t="rbP"></span><br><a href="rulebook/harvard-ish-rulebook-1.0-en.pdf">Rulebook 1.0 (English, PDF)</a> · <a href="rulebook/harvard-ish-regelwerk-1.0.pdf">Regelwerk 1.0 (Deutsch, PDF)</a></p>
   </div>
  </div></section>
 
@@ -241,39 +242,39 @@ footer p{max-width:80ch;margin:0 0 8px}
 {
 const EX=[
  {id:'book',inp:'photo',mock:'book',type:{en:'Book',es:'Libro',de:'Buch'},g:'G1.1',
-  ref:"Cottrell, S. (2019) <i>The study skills handbook</i>. 5th edn. Red Globe Press.",
-  cite:['(Cottrell, 2019, p. 12)','Cottrell (2019)'],chk:0},
+  ref:"Halvorsen, T. (2019) <i>Reading the coastline: a field guide</i>. 5th edn. Brightwater Books.",
+  cite:['(Halvorsen, 2019, p. 12)','Halvorsen (2019)'],chk:0},
  {id:'x',inp:'link',mock:'tw',type:{en:'Post on X',es:'Publicación en X',de:'Beitrag auf X'},g:'G26.2',
-  ref:"Robinson, N. (2023) 'Is it me or is the news world spinning faster these days?' [X] 25 June. Available at: https://twitter.com/bbcnickrobinson/status/1672870705334034433 (Accessed: 17 May 2024).",
-  cite:['(Robinson, 2023)','Robinson (2023)'],chk:0},
+  ref:"Brandt, L. (2023) 'Is it me or are the tides getting higher every year?' [X] 25 June. Available at: x.example/lenabrandt/status/1672870 (Accessed: 17 May 2024).",
+  cite:['(Brandt, 2023)','Brandt (2023)'],chk:0},
  {id:'yt',inp:'link',mock:'vid',type:{en:'YouTube video',es:'Vídeo de YouTube',de:'YouTube-Video'},g:'G22.4',
-  ref:"TED (2024) <i>Bari Weiss: courage, the most important virtue</i>. 30 May. Available at: https://www.youtube.com/watch?v=AW3klebbNYY (Accessed: 31 May 2024).",
-  cite:['(TED, 2024, 15:50)','TED (2024)'],chk:0},
+  ref:"Harbor Light Museum (2024) <i>How a Fresnel lens works</i>. 30 May. Available at: youtube.example/watch?v=hlm2024 (Accessed: 31 May 2024).",
+  cite:['(Harbor Light Museum, 2024, 15:50)','Harbor Light Museum (2024)'],chk:0},
  {id:'ai',inp:'shot',mock:'chat',type:{en:'Generative AI, private chat',es:'IA generativa, chat privado',de:'Generative KI, privater Chat'},g:'G33.1',
-  ref:"OpenAI (2024) ChatGPT response to John Stephens, 2 April.",
+  ref:"OpenAI (2024) ChatGPT response to Ines Marr, 2 April.",
   cite:['(OpenAI, 2024)','ChatGPT (OpenAI, 2024)'],chk:'ai'},
  {id:'doi',inp:'file',mock:'pdf',type:{en:'Journal article with DOI',es:'Artículo de revista con DOI',de:'Zeitschriftenartikel mit DOI'},g:'G2.1',
-  ref:"Larson, R.B. and Farac, J.M. (2019) 'Profiling green consumers', <i>Social Marketing Quarterly</i>, 25(4), pp. 275–290. Available at: https://doi.org/10.1177/1524500419882391",
-  cite:['(Larson and Farac, 2019)','Larson and Farac (2019)'],chk:0},
+  ref:"Halvorsen, T.R. and Brandt, L. (2019) 'Profiling coastal visitors', <i>Review of Maritime Economics</i>, 25(4), pp. 275–290. Available at: https://doi.org/10.5555/rme.2019.0254",
+  cite:['(Halvorsen and Brandt, 2019)','Halvorsen and Brandt (2019)'],chk:0},
  {id:'tt',inp:'link',mock:'phone',type:{en:'TikTok video',es:'Vídeo de TikTok',de:'TikTok-Video'},g:'G26.2',
-  ref:"420doggface208 (2020) 'Skateboarding to \"Dreams\" by Fleetwood Mac' [TikTok] 25 September. Available at: https://www.tiktok.com/@420doggface208/video/6876424179084709126 (Accessed: 8 December 2026).",
-  cite:['(420doggface208, 2020)','420doggface208 (2020)'],chk:'date'},
+  ref:"harbourstories (2020) 'Skateboarding down the old pier at sunrise' [TikTok] 25 September. Available at: tiktok.example/@harbourstories/video/68764 (Accessed: 8 December 2026).",
+  cite:['(harbourstories, 2020)','harbourstories (2020)'],chk:'date'},
  {id:'art',inp:'photo',mock:'wall',type:{en:'Graffiti',es:'Grafiti',de:'Graffiti'},g:'G19.14',
-  ref:"Banksy (2024) <i>Green tree</i> [Graffiti]. Hornsey Road, Finsbury Park, London, United Kingdom. (Viewed: 20 March 2024).",
-  cite:['(Banksy, 2024)','Banksy (2024)'],chk:0},
+  ref:"Gullwing (2024) <i>Green wave</i> [Graffiti]. Dock Road, Northfield, United Kingdom. (Viewed: 20 March 2024).",
+  cite:['(Gullwing, 2024)','Gullwing (2024)'],chk:0},
  {id:'film',inp:'text',mock:'film',type:{en:'Film on a streaming service',es:'Película en streaming',de:'Film bei einem Streamingdienst'},g:'G22.3b',
-  ref:"<i>Society of the snow</i> (2024) Directed by J.A.G. Bayona. Available at: Netflix (Accessed: 5 June 2024).",
-  cite:['(<i>Society of the snow</i>, 2024)','<i>Society of the snow</i> (2024)'],chk:0}
+  ref:"<i>Fog over Northfield</i> (2024) Directed by J. Ahlers. Available at: Netflix (Accessed: 5 June 2024).",
+  cite:['(<i>Fog over Northfield</i>, 2024)','<i>Fog over Northfield</i> (2024)'],chk:0}
 ];
 const MOCK={
- tw:()=>`<div class="tw"><div class="twh"><span class="av"></span><span>Nick Robinson<small>@bbcnickrobinson · 25 Jun 2023</small></span></div>Is it me or is the news world spinning faster these days?</div>`,
- vid:()=>`<div class="vid"><span class="t">Bari Weiss: courage, the most important virtue</span><span class="play"></span><span class="bar"><i></i></span></div>`,
+ tw:()=>`<div class="tw"><div class="twh"><span class="av"></span><span>Lena Brandt<small>@lenabrandt · 25 Jun 2023</small></span></div>Is it me or are the tides getting higher every year?</div>`,
+ vid:()=>`<div class="vid"><span class="t">How a Fresnel lens works</span><span class="play"></span><span class="bar"><i></i></span></div>`,
  chat:()=>`<div class="chat"><p class="u">Define academic integrity in one paragraph.</p><p class="a">Academic integrity means being honest and fair in your studies…</p></div>`,
- book:()=>`<div class="book"><b>The Study Skills Handbook</b><small>Stella Cottrell · 5th edition</small></div>`,
- pdf:()=>`<div class="pdf">Social Marketing Quarterly 25(4)<b>Profiling green consumers</b>R.B. Larson, J.M. Farac<i></i><i></i><i style="width:70%"></i><i></i><i style="width:85%"></i>doi.org/10.1177/1524500419882391</div>`,
- phone:()=>`<div class="phone"><span>@420doggface208 · Dreams</span></div>`,
+ book:()=>`<div class="book"><b>Reading the Coastline</b><small>Teodor Halvorsen · 5th edition</small></div>`,
+ pdf:()=>`<div class="pdf">Review of Maritime Economics 25(4)<b>Profiling coastal visitors</b>T.R. Halvorsen, L. Brandt<i></i><i></i><i style="width:70%"></i><i></i><i style="width:85%"></i>doi.org/10.5555/rme.2019.0254</div>`,
+ phone:()=>`<div class="phone"><span>@harbourstories · old pier</span></div>`,
  wall:()=>`<div class="wall"><svg viewBox="0 0 120 120"><g fill="#3fae49"><circle cx="60" cy="38" r="26"/><circle cx="38" cy="54" r="20"/><circle cx="82" cy="54" r="20"/><circle cx="60" cy="62" r="22"/></g><path d="M58 80h4v32h-4z" fill="#222"/></svg></div>`,
- film:()=>`<div class="film">Society of the snow</div>`
+ film:()=>`<div class="film">Fog over Northfield</div>`
 };
 const T={
 en:{brand:'Harvard-ish',h1:'Paste a source. Get the Harvard reference.',
@@ -281,9 +282,9 @@ en:{brand:'Harvard-ish',h1:'Paste a source. Get the Harvard reference.',
  inLbl:'Works from',inp:{link:'Link',file:'PDF or file',photo:'Photo',shot:'Screenshot',text:'Copied text'},
  kType:'Source type',kRef:'Reference list',kCite:'In-text',kChk:'Check',narr:'narrative',copy:'Copy reference',copied:'Copied',
  chk:{0:'Nothing missing.',ai:'Keep the prompt and the response in an appendix, and check your module’s AI policy.',date:'[CHECK: date] Confirm the posting date on TikTok before you submit.'},
- from:'Pasted as',note:'The examples follow the templates in the skill. Access dates come from the book’s examples.',
+ from:'Pasted as',note:'All examples on this page are invented (persons, works, addresses) and follow the templates in the skill.',
  facts:[['47','sources tested against the 13th-edition book'],['~70','source types with a template'],['13th','edition (2025), the current one'],['G1–33','sections of the book the templates cover']],
- typesH:'From TikTok to the King James Bible',typesSub:'Every template points to its section in Section G (Harvard) of the 13th-edition book, so you can check it yourself. Highlighted rows were added after the last test run.',
+ typesH:'From TikTok to sacred texts',typesSub:'Every template points to its section in Section G (Harvard) of the 13th-edition book, so you can check it yourself. Highlighted rows were added after the last test run.',
  groups:[
   ['Social media',[['X, Instagram, Facebook, Threads, Bluesky','G26.2'],['TikTok video','G26.2'],['Reddit and Discord posts','G26.2'],['LinkedIn post','G26.2'],['Whole profile or page','G26.1']]],
   ['Generative AI',[['ChatGPT, Claude, Copilot: private chat','G33.1'],['AI text from a shared link','G33.3a'],['AI images, code, music, video','G33.3b–e'],['AI content made by others','G33.2']]],
@@ -300,20 +301,21 @@ en:{brand:'Harvard-ish',h1:'Paste a source. Get the Harvard reference.',
  howH:'It doesn’t guess',howSub:'The skill reads what is actually there and tells you what is not.',
  steps:[['Reads the source','DOIs, page metadata, the title page or copyright page of a photo, the header of a PDF.'],['Picks the source type','A journal article read online with a DOI stays a journal article. You cite what you saw.'],['Fills the template','Sentence-case titles, en dashes in page ranges, today’s access date, italics marked for Word.'],['Flags the gaps','Missing data is marked <code>[MISSING: year]</code> or <code>[CHECK: date]</code>, never invented.']],
  copyCmd:'Copy',copiedCmd:'Copied',zipBtn:'Download ZIP',supH:'Harvard-ish is free. Keep it that way.',supP:'Every new source type means reading the book, testing odd cases and fixing the details. If the skill saves you time on an essay or a dissertation, you can support the work here.',supPat:'Monthly support and release notes',supGh:'Sponsor the repository',supOne:'One-off thank-you',issueQ:'Found a wrong reference?',issueA:'Open an issue',priv:'Privacy: the skill processes only the sources you give Claude, stores nothing, and its author receives nothing.',details:'Details',
+ rbH:'New in 1.1: the rulebook',rbP:'All rules in our own words with invented examples, about 100 source types on 20 pages.',
  getH:'Use it in Claude',
- get:['In Claude Code, add the marketplace and install the plugin with the two commands below (MIT licence, free). Then use <code>/harvard-ish:cite</code>, or just ask Claude for a Harvard reference.','In the Claude app, download the ZIP and upload the <code>skills/cite</code> folder under your skill settings, or paste the short project instructions into a Claude project.','Write “Harvard reference please” and paste your link, file, photo or text. Several sources at once give you a sorted reference list.'],
+ get:['In Claude Code, add the marketplace and install the plugin with the two commands below (MIT licence, free). Then use <code>/harvard-ish:cite</code>, or just ask Claude for a Harvard reference.','In the Claude app, download the ZIP and upload the <code>skills/cite</code> folder under your skill settings, or paste the contents of SKILL.md into the instructions of a Claude project.','Write “Harvard reference please” and paste your link, file, photo or text. Several sources at once give you a sorted reference list.'],
  getBtn:'Get it on GitHub',
  whoH:'Made for students',whoP:'Built for universities that use Cite Them Right Harvard, for example Anglia Ruskin University (ARU), and tested against the printed 13th edition.',whoP2:'Explanations come in your language. The references stay in English, as your marker expects.',
- disc:'Independent tool. Not affiliated with or endorsed by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University or any other university. “Harvard” here names the author-date referencing style. Always check your module guide, and treat Cite Them Right Online or the book as the final word.',
+ disc:'Independent tool. Not affiliated with or endorsed by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University or any other university. “Harvard” here names the author-date referencing style. Neither the skill nor this page contains text from the book: the rules are summarised in our own words, and all examples are invented. Always check your module guide, and treat Cite Them Right Online or the book as the final word.',
  src:'Source of the style: Pears, R. and Shields, G. (2025) Cite them right: the essential referencing guide. 13th edn. Bloomsbury Academic.'},
 es:{brand:'Harvard-ish',h1:'Pega una fuente. Obtén la referencia Harvard.',
  lede:'Un skill para Claude que convierte enlaces, archivos, fotos, capturas de pantalla y texto copiado en referencias Harvard según Cite Them Right, 13.ª edición (2025): la entrada de la lista de referencias y la cita en el texto, listas para pegar.',
  inLbl:'Funciona con',inp:{link:'Enlace',file:'PDF o archivo',photo:'Foto',shot:'Captura',text:'Texto copiado'},
  kType:'Tipo de fuente',kRef:'Lista de referencias',kCite:'Cita en el texto',kChk:'Revisar',narr:'narrativa',copy:'Copiar referencia',copied:'Copiada',
  chk:{0:'No falta nada.',ai:'Guarda el prompt y la respuesta en un anexo y revisa la política de IA de tu asignatura.',date:'[CHECK: date] Confirma la fecha de publicación en TikTok antes de entregar.'},
- from:'Pegado como',note:'Los ejemplos siguen las plantillas del skill. Las fechas de acceso proceden de los ejemplos del libro.',
+ from:'Pegado como',note:'Todos los ejemplos de esta página son inventados (personas, obras, direcciones) y siguen las plantillas del skill.',
  facts:[['47','fuentes probadas con el libro de la 13.ª edición'],['~70','tipos de fuente con plantilla'],['13.ª','edición (2025), la vigente'],['G1–33','secciones del libro que cubren las plantillas']],
- typesH:'De TikTok a la Biblia del rey Jacobo',typesSub:'Cada plantilla remite a su apartado en la sección G (Harvard) del libro de la 13.ª edición, para que puedas comprobarla. Las filas resaltadas se añadieron tras la última prueba.',
+ typesH:'De TikTok a los textos sagrados',typesSub:'Cada plantilla remite a su apartado en la sección G (Harvard) del libro de la 13.ª edición, para que puedas comprobarla. Las filas resaltadas se añadieron tras la última prueba.',
  groups:[
   ['Redes sociales',[['X, Instagram, Facebook, Threads, Bluesky','G26.2'],['Vídeo de TikTok','G26.2'],['Publicaciones en Reddit y Discord','G26.2'],['Publicación en LinkedIn','G26.2'],['Perfil o página completa','G26.1']]],
   ['IA generativa',[['ChatGPT, Claude, Copilot: chat privado','G33.1'],['Texto de IA con enlace compartido','G33.3a'],['Imágenes, código, música y vídeo de IA','G33.3b–e'],['Contenido de IA creado por otros','G33.2']]],
@@ -330,20 +332,21 @@ es:{brand:'Harvard-ish',h1:'Pega una fuente. Obtén la referencia Harvard.',
  howH:'No adivina',howSub:'El skill lee lo que realmente hay y te dice lo que falta.',
  steps:[['Lee la fuente','DOI, metadatos de la página, la portada o la página de créditos en una foto, la cabecera de un PDF.'],['Elige el tipo de fuente','Un artículo leído en línea con DOI sigue siendo un artículo de revista. Citas lo que viste.'],['Rellena la plantilla','Títulos en minúscula inicial, guion medio en rangos de páginas, fecha de acceso de hoy, cursivas marcadas para Word.'],['Señala los huecos','Los datos que faltan se marcan como <code>[MISSING: year]</code> o <code>[CHECK: date]</code>, nunca se inventan.']],
  copyCmd:'Copiar',copiedCmd:'Copiado',zipBtn:'Descargar ZIP',supH:'Harvard-ish es gratis. Ayuda a que siga siéndolo.',supP:'Cada nuevo tipo de fuente significa leer el libro, probar casos raros y corregir los detalles. Si el skill te ahorra tiempo en un trabajo o un TFG, puedes apoyar el trabajo aquí.',supPat:'Apoyo mensual y notas de versión',supGh:'Patrocina el repositorio',supOne:'Un agradecimiento puntual',issueQ:'¿Encontraste una referencia incorrecta?',issueA:'Abre un issue',priv:'Privacidad: el skill procesa solo las fuentes que le das a Claude, no guarda nada y su autor no recibe nada.',details:'Detalles',
+ rbH:'Novedad en 1.1: el reglamento',rbP:'Todas las reglas con nuestras propias palabras y ejemplos inventados, unos 100 tipos de fuente en 20 páginas (en inglés y alemán).',
  getH:'Úsalo en Claude',
- get:['En Claude Code, añade el marketplace e instala el plugin con los dos comandos de abajo (licencia MIT, gratis). Después usa <code>/harvard-ish:cite</code>, o simplemente pide a Claude una referencia Harvard.','En la app de Claude, descarga el ZIP, sube la carpeta <code>skills/cite</code> en los ajustes de skills, o pega las instrucciones breves en un proyecto de Claude.','Escribe «Harvard reference please» y pega tu enlace, archivo, foto o texto. Con varias fuentes obtienes una lista de referencias ordenada.'],
+ get:['En Claude Code, añade el marketplace e instala el plugin con los dos comandos de abajo (licencia MIT, gratis). Después usa <code>/harvard-ish:cite</code>, o simplemente pide a Claude una referencia Harvard.','En la app de Claude, descarga el ZIP, sube la carpeta <code>skills/cite</code> en los ajustes de skills, o pega el contenido de SKILL.md en las instrucciones de un proyecto de Claude.','Escribe «Harvard reference please» y pega tu enlace, archivo, foto o texto. Con varias fuentes obtienes una lista de referencias ordenada.'],
  getBtn:'Descárgalo en GitHub',
  whoH:'Pensado para estudiantes',whoP:'Creado para universidades que usan Cite Them Right Harvard, por ejemplo Anglia Ruskin University (ARU), y probado con la 13.ª edición impresa.',whoP2:'Las explicaciones llegan en tu idioma. Las referencias se quedan en inglés, como espera quien corrige.',
- disc:'Herramienta independiente. Sin relación con Bloomsbury Publishing, los autores de Cite Them Right, la Universidad de Harvard ni ninguna otra universidad, y sin su respaldo. «Harvard» designa aquí el estilo de citas autor-fecha. Consulta siempre la guía de tu asignatura; Cite Them Right Online o el libro tienen la última palabra.',
+ disc:'Herramienta independiente. Sin relación con Bloomsbury Publishing, los autores de Cite Them Right, la Universidad de Harvard ni ninguna otra universidad, y sin su respaldo. «Harvard» designa aquí el estilo de citas autor-fecha. Ni el skill ni esta página contienen texto del libro: las reglas están resumidas con nuestras propias palabras y todos los ejemplos son inventados. Consulta siempre la guía de tu asignatura; Cite Them Right Online o el libro tienen la última palabra.',
  src:'Fuente del estilo: Pears, R. and Shields, G. (2025) Cite them right: the essential referencing guide. 13th edn. Bloomsbury Academic.'},
 de:{brand:'Harvard-ish',h1:'Quelle einfügen. Harvard-Angabe erhalten.',
  lede:'Ein Skill für Claude, der aus Links, Dateien, Fotos, Screenshots und kopiertem Text Harvard-Angaben nach Cite Them Right, 13. Auflage (2025), macht: den Eintrag fürs Literaturverzeichnis und den Kurzbeleg im Text, fertig zum Einfügen.',
  inLbl:'Funktioniert mit',inp:{link:'Link',file:'PDF oder Datei',photo:'Foto',shot:'Screenshot',text:'Kopierter Text'},
  kType:'Quellentyp',kRef:'Literaturverzeichnis',kCite:'Im Text',kChk:'Prüfen',narr:'im Satz',copy:'Angabe kopieren',copied:'Kopiert',
  chk:{0:'Nichts fehlt.',ai:'Prompt und Antwort in einen Anhang legen und die KI-Regeln des Moduls prüfen.',date:'[CHECK: date] Vor der Abgabe das Datum des Beitrags auf TikTok bestätigen.'},
- from:'Eingefügt als',note:'Die Beispiele folgen den Vorlagen im Skill. Die Zugriffsdaten stammen aus den Beispielen des Buchs.',
+ from:'Eingefügt als',note:'Alle Beispiele auf dieser Seite sind erfunden (Personen, Werke, Adressen) und folgen den Vorlagen im Skill.',
  facts:[['47','Quellen gegen das Buch der 13. Auflage getestet'],['~70','Quellentypen mit Vorlage'],['13.','Auflage (2025), die aktuelle'],['G1–33','Abschnitte des Buchs, die die Vorlagen abdecken']],
- typesH:'Von TikTok bis zur King-James-Bibel',typesSub:'Jede Vorlage verweist auf ihren Abschnitt in Teil G (Harvard) des Buchs der 13. Auflage, damit du sie selbst prüfen kannst. Markierte Zeilen kamen nach dem letzten Testlauf dazu.',
+ typesH:'Von TikTok bis zu heiligen Schriften',typesSub:'Jede Vorlage verweist auf ihren Abschnitt in Teil G (Harvard) des Buchs der 13. Auflage, damit du sie selbst prüfen kannst. Markierte Zeilen kamen nach dem letzten Testlauf dazu.',
  groups:[
   ['Social Media',[['X, Instagram, Facebook, Threads, Bluesky','G26.2'],['TikTok-Video','G26.2'],['Beiträge auf Reddit und Discord','G26.2'],['LinkedIn-Beitrag','G26.2'],['Ganzes Profil oder ganze Seite','G26.1']]],
   ['Generative KI',[['ChatGPT, Claude, Copilot: privater Chat','G33.1'],['KI-Text per geteiltem Link','G33.3a'],['KI-Bilder, -Code, -Musik, -Video','G33.3b–e'],['KI-Inhalte anderer','G33.2']]],
@@ -360,11 +363,12 @@ de:{brand:'Harvard-ish',h1:'Quelle einfügen. Harvard-Angabe erhalten.',
  howH:'Er rät nicht',howSub:'Der Skill liest, was wirklich da ist, und sagt dir, was fehlt.',
  steps:[['Liest die Quelle','DOIs, Metadaten der Seite, Titelseite oder Impressum auf einem Foto, den Kopf eines PDFs.'],['Wählt den Quellentyp','Ein online gelesener Artikel mit DOI bleibt ein Zeitschriftenartikel. Zitiert wird, was du gesehen hast.'],['Füllt die Vorlage','Titel in Satzschreibung, Halbgeviertstrich bei Seitenbereichen, heutiges Zugriffsdatum, Kursives für Word markiert.'],['Markiert Lücken','Fehlendes wird als <code>[MISSING: year]</code> oder <code>[CHECK: date]</code> markiert, nie erfunden.']],
  copyCmd:'Kopieren',copiedCmd:'Kopiert',zipBtn:'ZIP herunterladen',supH:'Harvard-ish ist kostenlos. Hilf mit, dass es so bleibt.',supP:'Jeder neue Quellentyp heißt: im Buch nachlesen, Sonderfälle testen, Details korrigieren. Wenn dir der Skill bei einer Hausarbeit oder Abschlussarbeit Zeit spart, kannst du die Arbeit hier unterstützen.',supPat:'Monatlich unterstützen, Release-Notes',supGh:'Das Repository sponsern',supOne:'Einmaliges Dankeschön',issueQ:'Falsche Angabe gefunden?',issueA:'Issue eröffnen',priv:'Datenschutz: Der Skill verarbeitet nur die Quellen, die du Claude gibst, speichert nichts, und der Autor erhält nichts.',details:'Details',
+ rbH:'Neu in 1.1: das Regelwerk',rbP:'Alle Regeln in eigenen Worten mit erfundenen Beispielen, rund 100 Quellentypen auf 20 Seiten.',
  getH:'In Claude nutzen',
- get:['In Claude Code den Marketplace hinzufügen und das Plugin mit den zwei Befehlen unten installieren (MIT-Lizenz, kostenlos). Danach <code>/harvard-ish:cite</code> aufrufen oder Claude einfach um eine Harvard-Angabe bitten.','In der Claude-App das ZIP herunterladen und den Ordner <code>skills/cite</code> in den Skill-Einstellungen hochladen, oder die kurzen Projektanweisungen in ein Claude-Projekt kopieren.','„Harvard reference please“ schreiben und Link, Datei, Foto oder Text einfügen. Mehrere Quellen auf einmal ergeben ein sortiertes Literaturverzeichnis.'],
+ get:['In Claude Code den Marketplace hinzufügen und das Plugin mit den zwei Befehlen unten installieren (MIT-Lizenz, kostenlos). Danach <code>/harvard-ish:cite</code> aufrufen oder Claude einfach um eine Harvard-Angabe bitten.','In der Claude-App das ZIP herunterladen und den Ordner <code>skills/cite</code> in den Skill-Einstellungen hochladen, oder den Inhalt von SKILL.md in die Anweisungen eines Claude-Projekts kopieren.','„Harvard reference please“ schreiben und Link, Datei, Foto oder Text einfügen. Mehrere Quellen auf einmal ergeben ein sortiertes Literaturverzeichnis.'],
  getBtn:'Auf GitHub holen',
  whoH:'Für Studierende gemacht',whoP:'Gebaut für Hochschulen, die Cite Them Right Harvard verwenden, etwa die Anglia Ruskin University (ARU), und an der gedruckten 13. Auflage getestet.',whoP2:'Erklärungen kommen in deiner Sprache. Die Angaben selbst bleiben englisch, wie es die Korrektur erwartet.',
- disc:'Unabhängiges Werkzeug. Keine Verbindung zu und keine Empfehlung durch Bloomsbury Publishing, die Autoren von Cite Them Right, die Harvard University oder eine andere Hochschule. „Harvard“ bezeichnet hier den Autor-Jahr-Zitierstil. Prüfe immer den Leitfaden deines Moduls; maßgeblich sind Cite Them Right Online oder das Buch.',
+ disc:'Unabhängiges Werkzeug. Keine Verbindung zu und keine Empfehlung durch Bloomsbury Publishing, die Autoren von Cite Them Right, die Harvard University oder eine andere Hochschule. „Harvard“ bezeichnet hier den Autor-Jahr-Zitierstil. Weder der Skill noch diese Seite enthalten Text aus dem Buch: Die Regeln sind in eigenen Worten zusammengefasst, alle Beispiele sind erfunden. Prüfe immer den Leitfaden deines Moduls; maßgeblich sind Cite Them Right Online oder das Buch.',
  src:'Quelle des Stils: Pears, R. and Shields, G. (2025) Cite them right: the essential referencing guide. 13th edn. Bloomsbury Academic.'}
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
