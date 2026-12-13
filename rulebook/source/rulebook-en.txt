@@ -1,0 +1,715 @@
+
+## Part I · Foundations
+
+### § 1 Purpose and scope
+P: This rulebook describes how the Harvard-ish skill builds Harvard references in Cite Them Right style, 13th edition (2025), as required at Anglia Ruskin University (ARU) and other universities that follow Cite Them Right.
+P: Every reference has two parts: an entry in the reference list and a short citation in the text.
+P: The former “ARU Harvard” style was withdrawn in September 2022 and is never produced.
+
+### § 2 Workflow
+P: 1. Read the source: an online page (DOI first, then the page’s metadata, then its visible text), a file (title page, imprint, header, footer, metadata), a photo (title page or imprint; a cover alone is rarely enough) or copied text.
+P: 2. Choose the source type. Reference the version you actually used, in the form you used it: an ebook laid out like a printed book counts as a book; a journal article read online with a DOI stays a journal article with DOI.
+P: 3. Fill in the template using only details that were really found.
+P: 4. Give the source type, the reference list entry, the citation and a list of anything missing or uncertain.
+
+### § 3 The reference list
+P: Heading “Reference list”. A single alphabetical list for all formats, sorted by the first author’s surname, or by title when there is no author.
+P: Same author: works by that author alone come first, then joint works sorted by the second author; within one author, oldest first; same author and year: <code>2021a</code>, <code>2021b</code> in the order of first citation, in the citation too.
+P: Every entry ends with a full stop, except after a DOI.
+
+### § 4 Authors and names
+P: Surname, then initials with full stops and no spaces: <code>Halvorsen, T.R.</code>. Two or three authors are linked with <code>and</code>, never <code>&amp;</code>: <code>Okafor, R. and Marr, I.J.</code>
+P: Four or more authors: <code>Moriyama, A. <i>et al.</i></code> by default; give all names only if your institution asks for it, and keep to one choice.
+P: Leave out academic and noble titles. Use the name an author currently goes by. For names from other languages, family name first; when unsure, follow the author’s own form. French <i>de</i> moves behind the initials (<code>Rochefort, Y. de</code>); a particle with a capital stays in front (<code>Van Brink, H.</code>). Spanish double surnames stay together (<code>Ortega Llamas, P.</code>); Portuguese names go under the last family name (<code>Almeida, R.C.</code>), with <i>de</i> behind the initials (<code>Lima Barreto, C.A. de</code>); Indian and Thai names are inverted to the family name (<code>Mehta, R.</code>); Chinese, Japanese and Vietnamese names already put the family name first (<code>Trần, V.B.</code>). Malay names and other unsure cases: follow a library catalogue.
+P: An organisation can be the author (<code>Northfield Borough Council (2023)</code>). Without an author the entry begins with the title in italics; never “Anon.”
+
+### § 5 Year, edition and place
+P: The year follows the author in round brackets, with no full stop after it: <code>Halvorsen, T. (2019) <i>Reading the</i> <i>coastline</i>.</code> Undated: <code>(no date)</code>; <code>(n.d.)</code> is accepted too, but stay consistent.
+P: Give the edition only from the second onwards: <code>5th edn.</code> Editors: <code>(ed.)</code>, <code>(eds)</code>. The one exception for <code>ed.</code> is an online edition of a reference work: <code>(Online ed.)</code>.
+P: The 13th edition drops the place of publication: <code>Brightwater Books.</code> It stays only where it matters, such as old books printed without a publisher.
+
+### § 6 Titles: italics, quotation marks, capitals
+P: Italics for a whole work: book, journal, newspaper, website, film, report, podcast series, artwork, map, wiki name. Single quotation marks for a part: article, chapter, blog post, episode, text of a social media post, wiki article, dataset title, track.
+P: Reference list titles are in sentence case: a capital only for the first word and proper nouns; lower case after a colon (<i>Reading the coastline: a field guide</i>). Journals, magazines and newspapers keep title case (<i>Journal of Coastal Histories</i>). Software and standards keep their own capitals.
+P: Books in other languages keep their title as printed; German nouns stay capitalised (<i>Die Sprache der Leuchttürme</i>). Titles in a non-Roman script or transliterated get an English translation in square brackets: <i>Hai deng ji</i> [Records of the sea lamps].
+P: In your own text, a title is in title case, for example in a citation without an author: reference list <i>The Northfield atlas of the north coast</i>, citation <code>(<i>The Northfield Atlas of the North Coast</i>, 2023, p. 64)</code>. Titles of parts in quotation marks stay as in the list.
+
+### § 7 Pages, volumes and issues
+P: <code>p. 5</code>, <code>pp. 233–251</code>: a space after p. or pp., an en dash in ranges, numbers in full (<code>pp. 90–99</code>, not <code>90–9</code>). Article numbers: <code>article 3068</code>.
+P: Volume and issue: <code>68(4)</code>, with no space. Without volume or issue, give part, month or season instead.
+
+### § 8 Sources read online and DOIs
+P: Online: <code>Available at: [online address] (Accessed: 3 December 2026).</code> Day without a leading zero, month in full, colon after “Accessed”. No <code>[online]</code>, no angle brackets, no <code>[Accessed …]</code>.
+P: DOI: <code>Available at: [full DOI]</code> as a full address on the DOI resolver: <code>https://doi.org/</code> in lower case, the DOI itself in its own spelling (<code>…/JCH.2024.CR004417</code>), with no access date and no final full stop. Articles in press or pre-proof are the exception: they keep the access date, because the version can still change.
+P: Streaming: the name of the service can replace the address: <code>Available at: Netflix (Accessed: 3 November 2025).</code>
+
+### § 9 Medium in square brackets
+P: Where a template asks for it, the medium follows the title in square brackets, for example <code>[Podcast]</code>, <code>[Photograph]</code>, <code>[Oil on canvas]</code>, <code>[X]</code>, <code>[TikTok]</code>, <code>[Feature film]</code>, <code>[DVD]</code>, <code>[Mobile app]</code>, <code>[Press release]</code>, <code>[Presentation slides]</code>, <code>[Graffiti]</code>, <code>[Leaflet]</code>, <code>[Lecture]</code>.
+
+### § 10 In-text citations
+P: In brackets <code>(Halvorsen, 2015)</code> or in the sentence <code>Halvorsen (2015) shows …</code>.
+P: Two authors <code>(Okafor and Marr, 2015)</code>; three <code>(Moriyama, Brandt and Okafor, 2015)</code>; four or more <code>(Moriyama <i>et al.</i>, 2015)</code>.
+P: No author: the title in italics and in title case, <code>(<i>Lighthouses of the North Coast</i>, 2025)</code>. Newspaper article without an author: the newspaper, <code>(<i>The Northfield Courier</i>, 2024a, p. 7)</code>. No date: <code>(Marr and Okafor, no date)</code>. Several sources: semicolons, in date order.
+P: Same year: alphabetical by author. Inferred, no rule in the book: undated works by one author<code> (Marr, no date a)</code>; two teams that both shorten to<code> (Li<i> et al.</i>, 2022)</code>: 2022a, 2022b, or name more authors.
+P: A long organisation name is spelt out once with its short form, then shortened: <code>the Northern Coastal Heritage Trust (NCHT, 2019)</code>. Legislation: <code>(Coastal Protection Act 2022)</code>. Cases: <code>('Marr v. Northfield Harbour Board', 2019)</code>.
+
+### § 11 Locators
+P: The locator follows the year: page <code>(Halvorsen, 2015, p. 12)</code>, paragraph <code>(Brandt, 2018, para. 4)</code>, figure <code>(Ehrenberg, 1988, p. 47, Fig. 3)</code>, unpaginated ebook <code>(Marr, 2023, 41%)</code>, timestamp as minutes:seconds <code>(Harbour Light Museum, 2024, 07:25)</code>, play <code>(Ord, 2017, 3.4: 52)</code>, slides <code>(Okafor, 2024, slides 12–15)</code>.
+P: Every direct quotation gets a locator when one exists.
+P: Unpaginated ebook: give what the device shows, such as a percentage, a Kindle location<code> (Marr, 2023, loc 612)</code>, or a chapter or paragraph.
+
+### § 12 Quotations and secondary referencing
+P: Short quotations go in quotation marks within the sentence (single or double, but consistently); longer ones (more than about three lines) as an indented block without quotation marks, with the citation after it. No <i>ibid.</i>
+P: Secondary referencing: <code>Ahlers <i>et al.</i> (2004, quoted in Okafor, 2021, p. 88)</code> or <code>(Ahlers, 2012, cited in Okafor, 2021)</code>. Only the source you actually read (Okafor) goes in the reference list.
+
+### § 13 Missing and uncertain details
+P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHECK: …]</code> and listed under the result. Templates marked ⚠ have no model in the book and should be checked in Cite Them Right Online.
+
+## Part II · Books and print-type sources
+
+### § 14 Book / print-like ebook
+@Template: <code>Surname, I. (Year) <i>Title: subtitle</i>. Edn. Publisher.</code>
+@Note: Book in a series: series and number after the publisher, <code>Publisher (Series, n).</code>
+@Example: Halvorsen, T. (2019) <i>Reading the coastline: a field guide</i>. 5th edn. Brightwater Books.
+
+### § 15 Book 4+ authors
+@Template: <code>Surname, I. et al. (Year) <i>Title</i>. Publisher.</code>
+@Example: Moriyama, A. <i>et al.</i> (2020) <i>Tides and trade in the North Sea</i>. Northfield University Press.
+
+### § 16 Ebook, unpaginated
+@Template: <code>Surname, I. (Year) <i>Title</i>. Available at: DOI or online address (Accessed: date).</code>
+@Example: Marr, I. (2021) <i>The keeper's daughter</i>. Available at: [online address] (Accessed: 19 December 2025).
+
+### § 17 Audiobook
+@Note: as unpaginated ebook; timestamp in the citation
+@Example: Okafor, R. (2017) <i>Salt in the wind: a memoir</i>. Available at: [online address] (Accessed: 5 December 2025).
+
+### § 18 Edited book
+@Template: <code>Surname, I. (ed.)/(eds) (Year) <i>Title</i>. Publisher.</code>
+@Example: Brandt, L. and Marr, I. (eds) (2024) <i>The handbook of maritime heritage</i>. Pell &amp; Sons.
+
+### § 19 Multi-volume work
+@Template: <code>Surname, I. (Year or Years) <i>Title</i>. Edn. (n vols). Publisher.</code>
+@Note: One volume: add its title after the work's title; in-text <code>(…, vol. 2, p. n)</code>
+@Example: Ahlers, F. (2021) <i>Encyclopedia of lighthouse engineering</i>. 2nd edn. (3 vols). Pell &amp; Sons.
+
+### § 20 Reprint or facsimile
+@Template: <code>Surname, I. (Original year) <i>Title</i>. Reprint, Publisher, Year.</code>
+@Note: / <code>… <i>Title</i>. Facsimile of the [n] edn. Publisher, Year.</code> – in-text gives the original year
+@Example: Marr, I. (1978) <i>A storm at Gull Point</i>. Reprint, Pell &amp; Sons, 2019.
+
+### § 21 Play, modern edition
+@Template: <code>Surname, I. (Year) <i>Title</i>. Edited by I. Surname. Publisher.</code>
+@Note: in-text act.scene: line <code>(Ord, 2017, 3.4: 52)</code>. A performance you watched: see Live performance.
+@Example: Ord, W. (2017) <i>The keeper's wife</i>. Edited by L. Brandt. Pell &amp; Sons.
+
+### § 22 Exhibition catalogue
+@Template: <code>Author (Year) <i>Title</i>. Location and dates of exhibition [Exhibition catalogue]. Publisher.</code>
+@Example: Sato, K. <i>et al.</i> (eds) (2024) <i>Lights of the north</i>. Exhibition at the Harbour Light Museum, Northfield, 2 April–28 July 2024 [Exhibition catalogue]. Northfield University Press.
+
+### § 23 Event programme: concert, theatre, sport
+@Template: <code>Author or performers (Year) <i>Title of event</i>. Venue, city, Day Month [Event programme].</code>
+@Example: Northfield Harbour Choir (2019) <i>Songs of the sea</i>. Harbour Hall, Northfield, 30 May [Event programme].
+
+### § 24 Chapter in edited book
+@Template: <code>Surname, I. (Year) 'Chapter', in I. Surname (ed.), <i>Book</i>. Edn. Publisher, pp. x–y.</code>
+@Note: Anthology with a compiler: <code>in I. Surname (compiler) <i>Title</i>. Publisher, pp. x–y.</code>
+@Example: Okafor, R. (2023) 'Lights and lives: keepers' families', in L. Brandt and I. Marr (eds), <i>The handbook of maritime heritage</i>. Pell &amp; Sons, pp. 51–64.
+
+### § 25 Book in another language
+@Template: <code>Surname, I. (Year) <i>Title exactly as shown</i>. Publisher.</code>
+@Example: Rochefort, Y. de (1971) <i>Les phares oubliés</i>. Éditions du Large.
+
+### § 26 Translated book
+@Template: <code>Surname, I. (Year) <i>Title</i>. Translated from the [Language] by I. Surname. Publisher.</code>
+@Note: Ancient texts: the translation note goes in round brackets: <code><i>Title</i> (Translated from the [Language] by I. Surname.) Publisher.</code>
+@Example: Ahlers, F. (2018) <i>The silent harbour</i>. Translated from the German by C. Ehrenberg and J. Ehrenberg. Dolphin Lane Books.
+
+### § 27 Early printed book, no publisher
+@Template: <code>Author (Year) <i>Title</i>. Place: printing statement.</code>
+@Example: Ord, W. (1752) <i>An account of the harbour lights of the north coast</i>. Northfield: Printed for the author.
+
+### § 28 Sacred text
+@Template: <code>Title (Year) (Translator/edition). Publisher OR Available at: online address (Accessed: date).</code>
+@Note: title <b>not</b> in italics; locator book/chapter:verse
+@Example: Harbour Psalter (1976) Northfield Bible Society. – in-text (Harbour Psalter, 1976, Psalm 12: 4–9)
+
+### § 29 Graphic novel / manga
+@Template: <code>Surname, I. (artist) and Surname, I. (author) (Year) <i>Title</i>. Translated by … (n vols). Publisher.</code>
+@Note: roles in the order the source gives them
+@Example: Sato, K. (artist) and Mori, H. (author) (2021) <i>The lamp at the end of the pier</i> (4 vols). Harbourline Comics.
+
+### § 30 Dictionary / encyclopedia entry
+@Template: <code>Author (Year) 'Entry', in <i>Work</i>. Edn. Publisher. [Available at …]</code>
+@Note: no author: start with <code>'Entry' (Year)</code>. An online edition is shown as in the book: <code><i>Work</i> (Online ed.)</code> – the only place where <code>ed.</code> stands for edition
+@Example: Marr, I. (2017) 'Ahlers, Friedrich (1802–1871)', in <i>Dictionary of northern biography</i> (Online ed.). Northfield University Press. Available at: [full DOI]
+
+### § 31 Report / grey literature
+@Template: <code>Author/Org (Year) <i>Title</i>. Report no. Publisher. OR Available at: DOI or online address (Accessed: date).</code>
+@Example: Brandt, L. <i>et al.</i> (2022) <i>Harbour towns after the storm</i>. Coastal Policy Papers, No. 67. Northern Coastal Heritage Trust. Available at: [full DOI]
+
+### § 32 Guideline, protocol, product information, e.g. NICE
+@Template: <code>Organisation (Year) <i>Title</i>. Series or publication number. Publisher OR Available at: …</code>
+@Example: Northern Institute for Coastal Health [NICH] (2024) <i>Caring for older harbour workers</i>. NH42. Available at: [online address] (Accessed: 20 March 2025).
+
+### § 33 Report from a terminal-based database, e.g. Bloomberg, LSEG Workspace
+@Template: <code>Organisation (Year) <i>Title of extract</i>. Available at: <i>Database</i>. (Accessed: date).</code>
+@Note: database name in italics, no online address
+@Example: Tidewater Data (2024) <i>Harbour shipping shares 2015–2024</i>. Available at: <i>Tidewater Terminal</i>. (Accessed: 23 February 2025).
+
+### § 34 Government publication
+@Template: <code>Department (Year) <i>Title</i>. (Command/series number). Publisher OR Available at: …</code>
+@Note: Publications from several countries: put the country in brackets right after the department's name, e.g. <code>Department for Coastal Affairs (UK) (2018)</code>.
+@Example: Department for Coastal Affairs (2018) <i>Securing coastal heritage: a framework for local councils</i>. Department for Coastal Affairs.
+
+### § 35 Thesis
+@Template: <code>Surname, I. (Year) <i>Title</i>. Degree. Awarding institution. [Available at: online address (Accessed: date).]</code>
+@Example: Ehrenberg, J. (1972) <i>Lighthouse keepers in northern England, 1800–1900: a social study</i>. PhD thesis. Northfield University. Available at: [online address] (Accessed: 9 March 2025).
+
+### § 36 Standard
+@Template: <code>Organisation (Year) <i>Number: title</i>. Publisher OR Available at: online address (Accessed: date).</code>
+@Example: Northern Standards Board (2021) <i>NSB 4410:2021: Marine lanterns. Tests for weather resistance</i>. Available at: [online address] (Accessed: 28 March 2025).
+
+### § 37 Patent or registered design
+@Template: <code>Inventor (Year) <i>Title</i>. Authorising organisation patent/design number. Available at: online address (Accessed: date).</code>
+@Example: Sato, K. <i>et al.</i> (2024) <i>Rotating lens holder for lighthouses</i>. UK patent GB2591846B. Available at: [online address] (Accessed: 14 August 2025).
+
+## Part III · Journals, newspapers, magazines, conferences, repositories
+
+### § 38 Journal article (print)
+@Template: <code>Surname, I. (Year) 'Title', <i>Journal Title</i>, vol(issue), pp. x–y.</code>
+@Example: Okafor, R. and Marr, I.J. (2020) 'Keeping the light: wellbeing among lighthouse volunteers', <i>Journal of Coastal Histories</i>, 68(4), pp. 414–432.
+
+### § 39 Journal article with DOI
+@Template: … <code>pp. x–y. Available at: [full DOI]</code>
+@Example: Halvorsen, T.R. and Brandt, L. (2019) 'Profiling coastal visitors', <i>Review of Maritime Economics</i>, 47(4), pp. 297–312. Available at: [full DOI]
+
+### § 40 Journal article, online address only
+@Template: … <code>Available at: online address (Accessed: date).</code>
+@Example: Haddad, S. and Moriyama, A. (2016) 'Harbour fees and local trade', <i>Northern Economic Review</i>, 46(2/3), new series, pp. 249–267. Available at: [online address] (Accessed: 22 June 2025).
+
+### § 41 Article number
+@Template: <code><i>Journal</i>, vol, article n. Available at: …</code>
+@Example: Marr, I. (2020) 'Learning from lighthouse logs in the classroom', <i>Frontiers in Coastal Education</i>, 7, article 2397. Available at: [online address] (Accessed: 16 October 2025).
+
+### § 42 Article in press or pre-proof
+@Template: <code>… <i>Journal</i> (in press) or (pre-proof). Available at: DOI or online address (Accessed: date).</code>
+@Note: <b>access date also after a DOI</b>
+@Example: Brandt, L. and Ahlers, K. (2024) 'Family firms in harbour towns', <i>Journal of Coastal Business</i> (in press). Available at: [full DOI] (Accessed: 16 October 2025).
+
+### § 43 Preprint / article in a repository, e.g. arXiv
+@Template: <code>Surname, I. (Year) 'Title' [Version]. Available at: DOI or online address (Accessed: date if no DOI).</code>
+@Note: Accepted, not yet published: <code>'Title'. To be published in <i>Journal</i> [Version]. Available at: …</code> (the version follows the journal). Published: <code>'Title' [Version]. Published in <i>Journal</i>, vol(issue), pp. x–y. Available at: …</code> If published later, try to cite the published version.
+@Example: Moriyama, A. and Sato, K. (2024) 'Modelling tidal records with neural networks' [Version 13 February 2024]. Available at: [full DOI]
+
+### § 44 Newspaper (print)
+@Template: <code>Surname, I. (Year) 'Title', <i>Newspaper</i>, Day Month, p. x.</code>
+@Example: Brandt, L. and Haddad, S. (2013) 'Town finds funds to save the old harbour wall', <i>The Northfield Courier</i>, 3 July, p. 5.
+
+### § 45 Newspaper (online)
+@Template: <code>Surname, I. (Year) 'Title', <i>Newspaper</i>, Day Month. Available at: online address (Accessed: date).</code>
+@Note: Section, if given, after the date: <code>…, 6 January. Culture section. Available at: …</code>; edition in brackets after the newspaper: <code><i>The Northfield Courier</i> (Weekend section)</code>; foreign-language title: translation optional in square brackets <code>'Les phares du Nord' ['The lighthouses of the north']</code>.
+@Example: Brandt, L. (2021) 'City council approves new harbour wall', <i>The Northfield Courier</i>, 31 March. Available at: [online address] (Accessed: 9 March 2025).
+
+### § 46 Newspaper article, no author; editorial
+@Template: <code><i>Newspaper</i> (Year) 'Title', Day Month, p. x.</code>
+@Note: the newspaper replaces the author; several in one year: <code>2024a</code>, <code>2024b</code>
+@Example: <i>The Northfield Courier</i> (2024a) 'Harbour fees rise again', 2 March, p. 7.
+
+### § 47 Whole newspaper issue
+@Template: <code><i>Newspaper</i> (Year) Day Month.</code>
+@Example: <i>The Northfield Courier</i> (2024) 23 April.
+
+### § 48 Whole journal issue
+@Template: <code>Issue editor or <i>Journal</i> (Year) vol(issue), Title of issue, Day Month. [Available at …]</code>
+@Example: <i>Journal of Coastal Histories</i> (2023) 62(3), Fiftieth anniversary issue, 24 May. Available at: [online address] (Accessed: 16 October 2025).
+
+### § 49 Systematic review, e.g. Cochrane
+@Template: <code>Surname, I. (Year) 'Title', <i>Database</i>, issue, review number. Available at: DOI</code>
+@Example: Okafor, R. <i>et al.</i> (2024) 'Light therapy for night-shift harbour workers', <i>Database of Coastal Health Reviews</i>, 3, CR004417. Available at: [full DOI]
+
+### § 50 Comic, whole issue or strip
+@Template: <code><i>Comic</i> (Year) Day Month, no. n.</code>
+@Note: / <code>Author (Year) 'Strip title', <i>Publication</i>, Day Month, p. x.</code>
+@Example: <i>The Gull</i> (2024) 15 July, no. 5462.
+
+### § 51 Review of a book, film, play or concert
+@Template: <code>Reviewer (Year) 'Title of review'. Review of <i>Work</i>, by/directed by I. Surname. Publication details.</code>
+@Example: Marr, I. (2023) 'Where the light goes'. Review of <i>The keeper's daughter</i>, by R. Okafor. <i>Coastal Review of Books</i>, 65(3), p. 61.
+
+### § 52 Magazine
+@Template: <code>Surname, I. (Year) 'Title', <i>Magazine</i>, vol (Day Month or season), pp. x–y. [Available at …]</code>
+@Note: issue details in round brackets; without a volume: <code><i>Harbour Weekly</i> (20 December)</code>; issue number and dates: <code><i>Harbour Weekly</i> (412; 3–16 March), p. 9</code>
+@Example: Marr, I. (2018) 'Consider the fog bell', <i>Coastal Review of Books</i>, 51 (February).
+
+### § 53 Conference paper in proceedings
+@Template: <code>Surname, I. (Year) 'Title', <i>Conference title</i>. Location, dates. Publisher, pp. x–y. [Available at …]</code>
+@Example: Okafor, R., Sato, K. and Brandt, L. (2023) 'Digitising a harbour archive', <i>Proceedings of the 4th Northfield symposium on maritime heritage</i>. Northfield, 8–10 September. Northfield University Press, pp. 128–141. Available at: [online address] (Accessed: 16 October 2025).
+@Note: Whole proceedings: <code>Editor (ed.)/(eds) (Year) <i>Proceedings title</i>. Location, dates. Publisher. [Available at …]</code>
+
+### § 54 Conference paper in journal
+@Template: <code>Surname, I. (Year) 'Title' (from the Conference, Place, dates), <i>Journal</i>, vol(issue), pp. x–y. Available at: DOI</code>
+@Example: Sato, K. <i>et al.</i> (2020) 'Lens angle …' (from the Second International Conference on Marine Optics, Northfield, 3–5 December), <i>Journal of Marine Optics: Conference Series</i>, 1672(1), pp. 1–9. Available at: [full DOI]
+
+### § 55 Conference poster
+@Template: <code>Surname, I. (Year) 'Title' [Poster presentation]. <i>Event</i>, Place, Day Month. [Available at …]</code>
+@Note: event name in italics
+@Example: Sato, K. (2019) 'Gull Point in old photographs' [Poster presentation]. <i>Maritime Heritage Conference</i>, Northfield, 25 August.
+
+### § 56 Talk or keynote heard live, outside your course
+@Template: <code>Speaker (Year) 'Title' [Lecture]. <i>Event</i>, Location, Day Month.</code>
+@Note: event name in italics
+@Example: Haddad, S. (2024) 'Imagine the harbour of the future' [Lecture]. <i>Coastal Futures Conference</i>, Northfield, 11 April.
+
+## Part IV · Law (UK and EU)
+
+### § 57 Act of Parliament
+@Template: <code><i>Title of Act Year</i>, c. number. [Available at: online address (Accessed: date).]</code>
+@Note: Scotland: <code>(asp n)</code>; Wales: <code>(anaw n)</code> or <code>(asc n)</code>; Northern Ireland: no number. Laws from more than one country: the country follows the chapter number, in roman type: <code>c. 14 (United Kingdom)</code>. Welsh Assembly Measures 2007–2011:<code> (nawm n)</code>.
+@Example: <i>Coastal Protection Act 2022</i>, c. 32. Available at: [online address] (Accessed: 20 November 2025). – in-text (Coastal Protection Act 2022)
+
+### § 58 Statutory instrument
+@Template: <code><i>Title Year</i> (SI number/year). Available at: online address (Accessed: date).</code>
+@Note: Scotland:<code> (SSI year/number)</code>; Northern Ireland (Statutory Rules):<code> (SR year/number)</code>; Wales: the Welsh number follows:<code> (SI year/number, W. number)</code>.
+@Example: <i>Harbour Dues (Amendment) Order 2023</i> (SI 441/2023). Available at: [online address] (Accessed: 20 November 2025).
+
+### § 59 Inquiry / Command paper
+@Template: <code>Author (Year) <i>Title</i> (HC/Cm number). Publisher.</code>
+@Example: Halvorsen, T. (2003) <i>The Northfield harbour inquiry</i> (HC 5739). Northfield Stationery Office.
+
+### § 60 Bill
+@Template: <code><i>Title of Bill</i> (Year). Parliament: House of Commons/Lords. Bill no. n. Available at: online address (Accessed: date).</code>
+@Example: <i>Lighthouse Heritage Bill</i> (2023). Parliament: House of Commons. Bill no. 88. Available at: [online address] (Accessed: 3 November 2025).
+
+### § 61 Hansard debate
+@Template: <code>Speaker (Year) 'Subject', <i>Hansard: House of Commons debates</i>, Day Month, volume, c.column. Available at: online address (Accessed: date).</code>
+@Note: Written statements since 2014: <code><i>UK Parliament: written questions, answers and statements</i>, Day Month, Statement UIN n.</code> Before September 2014:<code><i> Hansard: House of Commons written ministerial statements</i>, Day Month, nWS.</code>
+@Example: Okafor, R. (2017) 'Harbour fees', <i>Hansard: House of Commons debates</i>, 27 June, 712, c.388. Available at: [online address] (Accessed: 20 November 2025).
+
+### § 62 Case with neutral citation, from 2002
+@Template: <code>'Case name' (Year) Court, case no. <i>Database</i>. Available at: online address (Accessed: date).</code>
+@Example: 'Marr v. Northfield Harbour Board' (2019) United Kingdom Supreme Court, case 65. <i>BAILII</i>. Available at: [online address] (Accessed: 20 November 2025).
+
+### § 63 Case in a law report, before 2002
+@Template: <code>'Case name' (Year) <i>Law report</i>, volume, pp. x–y.</code>
+@Example: 'R v. Halvorsen' (1987) <i>Northfield Law Reports</i>, 3, pp. 64–71.
+
+### § 64 EU directive or regulation
+@Template: <code>'Type number and title' (Year) <i>Official Journal</i> series and issue, p. x.</code>
+@Note: EU treaties and other EU legislation, title in italics:<code><i> Title</i> (Year)<i> Official Journal</i> series issue, Day Month, pp. x–y.</code>
+@Example: 'Council directive 2011/37/EU on harbour safety' (2011) <i>Official Journal</i> L214, p. 34.
+
+### § 65 UN resolution / treaty
+@Template: <code>Organisation (Year) <i>Title</i>. Resolution no. Available at: …</code>
+@Note: / <code><i>Treaty title</i> (Year) Treaty no. <i>United Nations Treaty Series</i>, vol, pp. x–y.</code>
+@Example: United Nations General Assembly (2001) <i>Protection of coastal heritage</i>. Resolution A/RES/56/231. Available at: [online address] (Accessed: 28 July 2025).
+
+## Part V · Online pages, data and digital
+
+### § 66 Online page with author
+@Template: <code>Surname, I. (Year) <i>Title of page</i>. Available at: online address (Accessed: date).</code>
+@Example: Haddad, S. (2023) <i>Rents in harbour towns since 2015</i>. Available at: [online address] (Accessed: 22 June 2025).
+
+### § 67 Online page, organisation
+@Template: <code>Organisation (Year) <i>Title</i>. Available at: …</code>
+@Example: Northern Coastal Heritage Trust (2024) <i>Volunteering at a lighthouse</i>. Available at: [online address] (Accessed: 2 December 2025).
+
+### § 68 Online page, no author
+@Template: <code><i>Title</i> (Year) Available at: …</code>
+@Example: <i>From the lamp room to the fog signal: a tour of the tower</i> (2021) Available at: [online address] (Accessed: 9 March 2025).
+
+### § 69 Online page, no author and no title
+@Template: <code>online address (Year) (Accessed: date).</code>
+@Note: warn that such a page is rarely suitable for academic work
+
+### § 70 Advertisement
+@Note: by medium: <code>Company (Year) [Advertisement on Channel television]. Day Month.</code> / <code>Company (Year) <i>Title</i> [Advertisement]. Available at: … (Accessed: date).</code> / <code>Company (Year) <i>Title</i> [Billboard at Place]. Day Month.</code> / in a newspaper: <code><i>Newspaper</i> (Year) 'Title' [Advertisement]. Day Month, p. x.</code>
+@Example: Northfield Electric (2024) <i>Green power for the harbour</i> [Billboard at Dock Road, Northfield]. 30 May.
+
+### § 71 Online PDF / document
+@Note: as report or online page
+@Example: Northfield Nursing Council (2018) <i>The code: standards of practice for coastal community nurses</i>. Available at: [online address] (Accessed: 22 January 2025).
+
+### § 72 Blog post
+@Template: <code>Surname, I. (Year) 'Post title', <i>Blog title</i>, Day Month. Available at: online address (Accessed: date).</code>
+@Note: Use the name or alias the blogger uses.
+@Example: Marr, I. (2024) 'Why foghorns sound so low', <i>Harbour notes blog</i>, 22 November. Available at: [online address] (Accessed: 20 March 2025).
+
+### § 73 Wiki, e.g. Wikipedia
+@Template: <code>'Article title' (Year last updated) <i>Wiki name</i>. Available at: online address (Accessed: date).</code>
+@Note: Warn that many tutors do not accept wikis.
+@Example: 'Northfield Lighthouse' (2024) <i>Wikipedia</i>. Available at: [online address] (Accessed: 14 October 2025). – in-text ('Northfield Lighthouse', 2024, para. 1)
+
+### § 74 Press release
+@Template: <code>Org (Year) 'Title', Day Month [Press release]. Available at: online address (Accessed: date).</code>
+@Example: Northfield Borough Council (2024) 'New winter timetable for the island ferry', 12 December [Press release]. Available at: [online address] (Accessed: 19 December 2025).
+
+### § 75 Leaflet
+@Template: <code>Author (Year) <i>Title</i> [Leaflet]. Date obtained.</code>
+@Example: Harbour Savings Cooperative (no date) <i>Saving a little every week</i> [Leaflet]. 23 November 2025.
+
+### § 76 Display board, e.g. in a museum
+@Template: <code><i>Title</i> (Year) Display board at Venue, city, date observed.</code>
+@Example: <i>Lamps of the north coast</i> (2021) Display board at Harbour Light Museum, Northfield, 19 December 2025.
+
+### § 77 Research dataset
+@Template: <code>Author/Org (Year) 'Title of data'. Available at: DOI or online address (Accessed: date if no DOI).</code>
+@Note: The title stays in single quotation marks (a map dataset is italic, with<code> [Dataset]</code>). No author (inferred): <code>'Title of data' (Year) Available at: …</code>
+@Example: Northern Coastal Heritage Trust (2021) 'Lighthouse visitor numbers 1985–2020'. Available at: [online address] (Accessed: 10 October 2025).
+
+### § 78 Map dataset, incl. LIDAR
+@Template: <code>Org (Year) <i>Datafile title</i> [Dataset]. Available at: online address (Accessed: date).</code>
+@Example: Northern Survey Office (2024) <i>Northfield harbour</i> [Dataset]. Available at: [online address] (Accessed: 27 December 2025).
+
+### § 79 Printed map
+@Template: <code>Corporate author (Year) <i>Title</i>, sheet n, scale. Publisher (Series).</code>
+@Example: Northern Survey Office (1993) <i>Northfield and the north coast</i>, sheet 27, 1:25,000. Northern Survey Office (Coastline series).
+
+### § 80 Online map, incl. Google Maps and Digimap
+@Template: <code>Publisher (Year) <i>Map section</i>, sheet or tile, scale. Available at: online address (Accessed: date).</code>
+@Example: Google (2024) <i>Northfield harbour</i>. Available at: Google Maps (Accessed: 27 December 2025). / Northern Survey Office (2024) <i>Gull Point</i>, Tile nf14ne, 1:5,000. Available at: [online address] (Accessed: 27 December 2025).
+
+### § 81 Software
+@Template: <code>Developer (Year) <i>Title</i> (Version x) [Computer program]. Available at: online address (Accessed: date).</code>
+@Example: Tidewater Labs (2025) <i>TideTrack 2025</i> (Version 25.2.1) [Computer program]. Available at: [online address] (Accessed: 18 March 2025).
+
+### § 82 Mobile app
+@Template: <code>Developer (Year) <i>Title</i> (Version x) [Mobile app]. Available at: online address (Accessed: date).</code>
+@Example: Sato, K. and Haddad, S. (2025) <i>Harbourwords</i> (Version 3.8, 2 March 2025) [Mobile app]. Available at: [online address] (Accessed: 18 March 2025).
+
+### § 83 Video game
+@Template: <code>Developer (Year) <i>Title</i> [Video game]. Publisher. Available at: online address (Accessed: date).</code>
+@Example: Gullwing Studios (2024) <i>Lamplighter</i> [Video game]. Northlight Interactive. Available at: [online address] (Accessed: 18 March 2025).
+
+## Part VI · Social media
+
+### § 84 Post: X, Threads, Facebook, Instagram, TikTok, Weibo, Tumblr, Bluesky
+@Template: <code>Author (Year) 'Text or description of post' [Platform] Day Month. Available at: online address (Accessed: date).</code>
+@Note: <b>no full stop after the platform</b>
+@Note: LinkedIn, Mastodon and other platforms not in the book: same pattern (inferred), e.g.<code> [LinkedIn]</code>.
+@Example: Brandt, L. (2024) 'Three storms in one month – our sea wall has never looked this tired' [X] 9 December. Available at: [online address] (Accessed: 20 November 2025).
+
+### § 85 Post in a community: Reddit, Discord
+@Template: <code>Author (Year) 'Post', <i>Community or channel</i> [Platform] Day Month[, time]. Available at: online address (Accessed: date).</code>
+@Example: Ines from Northfield (2024) 'Lanterns', <i>Lighthouse lovers # history</i> [Discord] 16 October, 17:00. Available at: [online address] (Accessed: 7 September 2025).
+
+### § 86 Whole profile or page
+@Template: <code>Author (Year last updated) <i>Title of page, if it has one</i> [Platform]. Available at: online address (Accessed: date).</code>
+@Example: Northfield University (2024) [Facebook]. Available at: [online address] (Accessed: 19 January 2025).
+
+### § 87 Image or video viewed as a visual, e.g. on Instagram, Pinterest or TikTok
+@Template: <code>Creator (Year) <i>Title or description</i> [Platform]. Available at: online address (Accessed: date).</code>
+@Example: harbourstories (2021) <i>Fishing boats at dawn</i> [Instagram]. Available at: [online address] (Accessed: 24 July 2025).
+
+### § 88 ⚠ Comment on a post or video (YouTube, Instagram)
+@Template: <code>Commenter (Year) 'Comment text' [Platform comment] Day Month. Available at: online address of the comment (Accessed: date).</code>
+
+### § 89 Private group or messaging (WhatsApp, Snapchat, closed Discord)
+@Note: personal communication (see below)
+
+## Part VII · Audio-visual
+
+### § 90 YouTube / online video
+@Template: <code>Uploader (Year) <i>Title</i>. Day Month. Available at: online address (Accessed: date).</code>
+@Example: Harbour Light Museum (2024) <i>How a Fresnel lens works</i>. 16 July. Available at: [online address] (Accessed: 19 February 2025). – in-text (Harbour Light Museum, 2024, 07:25)
+
+### § 91 Film at the cinema
+@Template: <code><i>Title</i> (Year) Directed by I. Surname. [Feature film]. Distributor.</code>
+@Example: <i>The last keeper</i> (2023) Directed by L. Carr. [Feature film]. Northlight Pictures.
+
+### § 92 Film (streaming)
+@Template: <code><i>Title</i> (Year) Directed by I. Surname. Available at: Service (Accessed: date).</code>
+@Example: <i>Fog over Northfield</i> (2024) Directed by J. Ahlers. Available at: Netflix (Accessed: 3 November 2025).
+
+### § 93 Film (DVD/Blu-ray)
+@Template: <code><i>Title</i> (Year) Directed by I. Surname [Medium]. Distributor.</code>
+@Example: <i>The tide clock</i> (2006) Directed by M. Sato [DVD]. Harbourline Films.
+
+### § 94 TV programme, broadcast
+@Template: <code><i>Programme</i> (Year) Channel, Day Month, time.</code>
+@Example: <i>Coast to coast</i> (2024) Northfield One Television, 24 June, 21:00.
+
+### § 95 TV series, whole, broadcast
+@Template: <code><i>Series</i> (Years) [TV series]. Channel.</code>
+@Example: <i>Harbour lives</i> (2018–2022) [TV series]. Channel North.
+
+### § 96 TV episode, broadcast
+@Template: <code>'Episode' (Year) <i>Series</i>, season n, episode n. Channel. Day Month, time.</code>
+@Example: 'The broken lamp' (2024) <i>Harbour lives</i>, season 6, episode 28. Channel North. 16 October, 18:30.
+
+### § 97 TV on DVD/Blu-ray box set
+@Template: <code><i>Series</i> (Year) seasons n. First broadcast Years [DVD]. Distributor.</code>
+@Note: / episode: <code>'Episode' (Year) <i>Series</i> season n [DVD]. Distributor.</code>
+@Example: 'The flooded cellar' (2022) <i>Keepers</i> season 2 [DVD]. Gullwing Films.
+
+### § 98 TV programme, streaming or catch-up
+@Template: <code><i>Programme</i> (Year) series n. Production company. Available at: Service (Accessed: date).</code>
+@Example: <i>Keepers</i> (2024) series 1. Gullwing Films. Available at: Netflix (Accessed: 20 July 2025).
+
+### § 99 TV episode, streaming or catch-up, e.g. Netflix, iPlayer, Box of Broadcasts
+@Template: <code>'Episode' (Year) <i>Series</i>, series n, episode n. Production company. Available at: Service (Accessed: date).</code>
+@Note: No series or episode numbers: channel and date of first broadcast instead, <code>'Episode' (Year) <i>Series</i>, Channel, Day Month. Available at: Service (Accessed: date).</code>
+@Example: 'The night of the storm' (2024) <i>Keepers</i>, series 1, episode 4. Gullwing Films. Available at: Netflix (Accessed: 20 July 2025).
+
+### § 100 Radio
+@Template: <code><i>Programme</i> (Year) Channel, Day Month[, time]. [Available at: online address (Accessed: date).]</code>
+@Example: <i>Morning tide</i> (2023) Northfield Radio, 28 January. Available at: [online address] (Accessed: 23 November 2025).
+
+### § 101 Podcast
+@Template: <code>Presenter (Year) <i>Series: episode</i> [Podcast]. Day Month. Available at: online address (Accessed: date).</code>
+@Example: Okafor, R. (2023) <i>Harbour hour: episode 4: what lighthouses tell us about trade</i> [Podcast]. 8 October. Available at: [online address] (Accessed: 26 June 2025). – in-text (Okafor, 2023, 21:40)
+
+### § 102 Music track, streaming
+@Template: <code>Artist (Year) 'Track', <i>Album</i>. Available at: Service (Accessed: date).</code>
+@Example: The Gulls (2023) 'Salt and stone', <i>North coast songs</i>. Available at: Spotify (Accessed: 20 February 2025).
+
+### § 103 Album, streaming
+@Template: <code>Artist (Year) <i>Album</i>. Available at: Service (Accessed: date).</code>
+@Example: The Gulls (2023) <i>North coast songs</i>. Available at: Spotify (Accessed: 20 February 2025).
+
+### § 104 CD, vinyl, cassette
+@Template: <code>Artist (Year) 'Track', <i>Album</i> [CD]. Distributor.</code>
+@Example: The Gulls (2008) 'Salt and stone', <i>North coast songs</i> [CD]. Harbourline Records.
+
+### § 105 Musical score, libretto
+@Template: <code>Composer (Year) <i>Title</i> [Musical score]. Notes. Publisher.</code>
+@Example: Ehrenberg, C. (2002) <i>The Gull Point overture</i> [Musical score]. Edited by J. Ehrenberg. Pell &amp; Sons.
+
+### § 106 Live performance: concert, play, dance, musical
+@Template: <code>Creator (Year) <i>Title</i>. Performed by …; directed by … [Venue, city. Day Month].</code>
+@Note: role in brackets if needed, e.g. <code>(chor.)</code>
+@Example: Ord, W. (2019) <i>The keeper's wife</i>. Performed by the Northfield Players. Directed by L. Brandt [Harbour Theatre, Northfield. 30 July].
+
+### § 107 Online presentation, vodcast, screencast
+@Template: <code>Author (Year) <i>Title</i> [PowerPoint presentation] or [Vodcast] or [Screencast]. Available at: online address (Accessed: date).</code>
+@Example: Okafor, R. (2024) <i>Ten facts about fog signals</i> [PowerPoint presentation]. Available at: [online address] (Accessed: 6 May 2025).
+
+## Part VIII · Images and art
+
+### § 108 Artwork seen in person: painting, sculpture, monument
+@Template: <code>Artist (Year) <i>Title</i> [Medium]. Location (Viewed: date).</code>
+@Example: Ehrenberg, C. (1829) <i>The storm at Gull Point</i> [Painting]. Harbour Light Museum, Northfield (Viewed: 4 August 2025).
+
+### § 109 Artwork viewed online
+@Template: <code>Artist (Year) <i>Title</i> [Medium]. Available at: online address (Accessed: date).</code>
+@Example: Haddad, S. (1962) <i>Harbour at dusk</i> [Oil on canvas]. Available at: [online address] (Accessed: 10 January 2025).
+
+### § 110 Digital art / NFT
+@Template: <code>Artist (Year) <i>Title</i> [Digital art]. Available at: online address (Accessed: date).</code>
+@Example: Marr, I. (2021) <i>Blue lantern</i> [Digital art]. Available at: [online address] (Accessed: 19 January 2025).
+
+### § 111 Exhibition
+@Template: <code><i>Title</i> (Year) [Exhibition]. Venue, city. Dates.</code>
+@Note: known artist: <code>Artist (Year) <i>Title</i> [Exhibition or Online exhibition]. Venue. Dates. [Available at …]</code>
+@Example: <i>Lights of the north</i> (2024) [Exhibition]. Harbour Light Museum, Northfield. 2 April–28 July 2024.
+
+### § 112 Installation / exhibit
+@Template: <code>Artist (Year) <i>Title</i> [Installation]. Gallery (Viewed: date).</code>
+@Example: Sato, K. (2011) <i>The keeper's room</i> [Installation]. Northfield Gallery, Northfield (Viewed: 28 July 2025).
+
+### § 113 Photograph, print
+@Template: <code>Photographer (Year) <i>Title</i> [Photograph]. Publisher.</code>
+@Example: Ahlers, K. (2024) <i>Redevelopment at the old docks</i> [Photograph]. Then &amp; Now Press.
+
+### § 114 Image online, incl. library databases
+@Template: <code>Creator (Year) <i>Title or description</i> [Medium]. Available at: online address (Accessed: date).</code>
+@Example: Okafor, R. (1983) <i>Harbour festival dancers</i> [Photograph]. Available at: [online address] (Accessed: 24 July 2025).
+
+### § 115 Image with no creator
+@Template: <code><i>Title</i> (Year) [Medium]. Available at: online address (Accessed: date).</code>
+
+### § 116 GIF sent to you
+@Note: personal communication (see Teaching material, people, AI)
+@Example: Ahlers, K. (2024) WhatsApp message to Ines Marr, 4 October.
+
+### § 117 Word cloud / infographic
+@Template: <code>Creator (Year) <i>Title</i> [Infographic] or [Wordcloud]. Available at: online address (Accessed: date).</code>
+@Example: Brandt, L. (2024) <i>Rising seas and harbour towns: an infographic</i> [Infographic]. Available at: [online address] (Accessed: 7 September 2025).
+
+### § 118 Stock image inside software, e.g. Microsoft 365, Canva
+@Template: <code><i>Short description</i> (Year or no date) [Microsoft stock image]. (Accessed: date).</code>
+@Note: no online address needed
+@Example: <i>Fishing boats in a calm bay</i> (no date) [Microsoft stock image]. (Accessed: 23 August 2025).
+
+### § 119 Clip art from a website
+@Template: <code><i>Title</i> (Year or no date) [Clip art]. Available at: online address (Accessed: date).</code>
+@Example: <i>Anchor and rope clip art #48213</i> (no date) [Clip art]. Available at: [online address] (Accessed: 11 March 2025).
+
+### § 120 Medical image
+@Note: from a database: <code><i>Image title</i> (Year) [Medium]. Available at: …</code> / confidential, anonymised: <code>[Patient Y] (Year) <i>Title</i> [X-ray]. Place: Institution.</code> – get permission, anonymise
+@Example: [Patient C] (2025) <i>Right wrist, two views</i> [X-ray]. Northfield: Northfield General Hospital.
+
+### § 121 Adapted image
+@Template: <code>Creator (Year) <i>Title</i> [Image]. Available at: online address (Accessed: date).</code>
+@Note: plus a caption <code>Fig. n Description. Adapted from Creator (Year).</code>
+@Example: Sato, K. (2024) <i>How a lighthouse lens bends light</i> [Image]. Available at: [online address] (Accessed: 28 July 2025). – caption <i>Fig. 1 Lens diagram. Adapted from Sato (2024).</i>
+
+### § 122 Graffiti
+@Template: <code>Artist or title (Year) <i>Description, with tag if any</i> [Graffiti]. Location (Viewed: date).</code>
+@Example: Gullwing (2024) <i>Green wave</i> [Graffiti]. Dock Road underpass, Northfield (Viewed: 5 May 2025).
+
+### § 123 Poster
+@Template: <code>Artist (Year) <i>Title</i> [Poster]. Location and dates of event. Dimensions.</code>
+@Example: Haddad, S. (no date) <i>The harbour fiddler</i> [Poster]. 70cm × 53cm.
+
+### § 124 Figure/table reproduced from a book or article
+@Note: full entry for the book or article; the citation gives page and figure: <code>(Ehrenberg, 1988, p. 47, Fig. 3)</code>
+@Example: Ehrenberg, J. (1988) <i>Lost lights of Britain</i>. Pell &amp; Sons.
+
+## Part IX · Archives
+
+### § 125 Manuscript, author known
+@Template: <code>Author (Year) <i>Title</i>, Date. Collection and reference number. Archive, place.</code>
+@Example: Ord, W. (1779) <i>Letter to Friedrich Ahlers</i>, 30 November. Ord Papers 139 B3/8, Northfield Record Office, Northfield.
+
+### § 126 Manuscript, no author
+@Template: <code><i>Title</i> (Year) Collection, reference number. Archive, place.</code>
+@Example: <i>Gull Point lighthouse log</i> (1790) Ord Papers, 125 B5, Northfield Record Office, Northfield.
+
+### § 127 Whole collection
+@Template: <code>Archive, Collection.</code>
+@Note: (no date)
+@Example: Northfield Record Office, Harbour Board MS. – in-text (Northfield Record Office, Harbour Board MS)
+
+### § 128 Manuscript in a digital collection
+@Template: <code>Author or <i>Title</i> (Year) Date. Collection and reference number. Available at: the digital collection's name (Accessed: date).</code>
+@Example: <i>Report on the harbour lights</i> (1854) 15 July. Harbour Board Papers, vol. 9(2), p. 81. Document Ref.: HB 4/9 f.12. Available at: Northern Archives Online (Accessed: 19 January 2025).
+
+## Part X · Teaching material, people, AI
+
+### § 129 Live lecture, in person or online
+@Template: <code>Lecturer (Year) 'Title' [Lecture]. <i>Module code: Module title</i>. Institution. Day Month.</code>
+@Example: Halvorsen, T. (2024) 'Harbour economics' [Lecture]. <i>ECN207: BSc Economics</i>. Northfield University. 14 November.
+
+### § 130 Recorded lecture, VLE only
+@Template: <code>Lecturer (Year) 'Title' [Recorded lecture]. <i>Module code: Module title</i>. Institution. Day Month. Available at: VLE address (Accessed: date).</code>
+@Note: Public recordings: cite as online video.
+@Example: Sato, K. (2024) 'Building sea walls' [Recorded lecture]. <i>CIV2310: BEng Civil Engineering</i>. Northfield University. 9 October. Available at: [VLE address] (Accessed: 14 October 2025).
+
+### § 131 VLE material / lecture notes
+@Template: <code>Tutor (Year) 'Title of item', <i>Module code: Module title</i>. Institution. Available at: VLE address (Accessed: date).</code>
+@Example: Marr, I. (2024) 'Coastal ecology: reading list for week 3', <i>MB118: Marine biology</i>. Northfield University. Available at: [VLE address] (Accessed: 1 January 2025).
+
+### § 132 Unpublished handout
+@Template: <code>Tutor (Year) 'Title', <i>Module code: Module title</i>. Institution. Unpublished.</code>
+@Example: Brandt, L. (2016) 'Academic writing skills', <i>SE409: Media and communication</i>. Northfield University. Unpublished.
+
+### § 133 Presentation slides in a VLE
+@Template: <code>Tutor (Year) 'Title' [Presentation slides]. <i>Module code: Module title</i>. Institution. Available at: VLE address (Accessed: date).</code>
+@Note: in-text <code>(Okafor, 2024, slides 12–15)</code>
+@Example: Okafor, R. (2024) 'History of lighthouse optics' [Presentation slides]. <i>MAR3150: Maritime heritage</i>. Northfield University. Available at: [VLE address] (Accessed: 1 January 2025).
+
+### § 134 VLE discussion board
+@Template: <code>Author (Year) 'Message title', <i>Board title</i>, in <i>Module code: Module title</i>. Available at: VLE address (Accessed: date).</code>
+@Example: Sato, K. (2024) 'Can we use interviews as evidence?', <i>Assessment questions forum</i>, in <i>SOC2207: Harbour communities</i>. Available at: [VLE address] (Accessed: 4 June 2025).
+
+### § 135 MOOC
+@Template: <code>Producer (Year) <i>Course title</i> [MOOC]. Available at: online address (Accessed: date).</code>
+@Example: Northfield University (2024) <i>Heritage of the north coast</i> [MOOC]. Available at: [online address] (Accessed: 20 October 2025).
+
+### § 136 Unpublished internal document: minutes, intranet, SharePoint, Dropbox
+@Template: <code>Author or organisation (Year) 'Title'. Organisation, place. Unpublished.</code>
+@Example: Haddad, S. (2024) 'Minutes of the harbour safety committee meeting 12 March 2024'. Northfield Harbour Trust, Northfield. Unpublished.
+
+### § 137 Student assignment
+@Template: <code>Student (Year) 'Title'. Assignment for <i>Module code, Degree</i>, Institution. Unpublished.</code>
+@Note: ask whether your module allows this
+@Example: Marr, I. (2024) 'Why harbour towns decline'. Assignment for <i>GEO2216, BSc Geography</i>, Northfield University. Unpublished.
+
+### § 138 Confidential source, anonymised placement
+@Template: <code>[Anonymised institution] (Year) <i>Title with [anonymised part]</i>. Place: [Anonymised producer]. Unpublished.</code>
+@Note: if the city would identify it, give only the county
+@Example: [Placement care home] (2025) <i>[Placement care home] night-time checks for residents</i>. Northshire: [Placement care home]. Unpublished.
+
+### § 139 Personal communication: email, phone, chat, WhatsApp etc. – goes in the reference list
+@Template: <code>Sender (Year) Medium to/with Receiver, Day Month.</code>
+@Example: Ahlers, K. (2024) Email to Ines Marr, 27 December. / Ahlers, K. (2024) WhatsApp message to Ines Marr, 4 October.
+
+### § 140 Published interview
+@Template: <code>Interviewee (Year) Interviewed by Name for <i>Programme/Publication</i>, Channel, Day Month. [Available at …]</code>
+@Note: Interview with its own title: <code>Interviewee (Year) 'Title'. Interview with Name. Interview by I. Surname for <i>Publication</i>, Day Month. [Available at …]</code>
+@Example: Okafor, R. (2019) Interviewed by Lena Brandt for <i>Northfield News</i>, 4 August. Available at: [online address] (Accessed: 12 February 2025).
+
+### § 141 ⚠ Interview you conducted (no template in the CTR 13 book; form used by university library guides)
+@Template: <code>Interviewee (Year) 'Title'. Interviewed by Name, Day Month.</code>
+@Note: Anonymous interviewees: call them Interviewee A, B … in your text; ask your module leader whether a reference-list entry or an appendix with the transcript is expected.
+@Example: Haddad, S. (2024) 'Interview with Samir Haddad'. Interviewed by Ines Marr, 30 September.
+
+### § 142 Generative AI – private output
+@Template: <code>Company (Year) Tool response to Your Name, Day Month.</code>
+@Example: Anthropic (2026) Claude response to Lena Brandt, 9 September. / OpenAI (2025) ChatGPT response to Ines Marr, 8 October.
+
+### § 143 Generative AI – share page: text
+@Template: <code>Company (Year) AI-generated text by Tool with prompt 'prompt', Day Month. Available at: share page address (Accessed: date).</code>
+@Example: Anthropic (2025) AI-generated text by Claude with prompt 'List three risks for small harbours when sea levels rise, with sources', 8 November. Available at: [online address] (Accessed: 21 November 2025).
+
+### § 144 Generative AI – share page: code, music, video, image
+@Template: <code>Company (Year) AI-generated [code/music/video/image] by Tool with the prompt 'prompt', Day Month. Available at: online address (Accessed: date).</code>
+@Note: The book writes<code> with the prompt</code> for code, music and video, but<code> with prompt</code> for images and text.
+@Example: Gullwing AI (2025) AI-generated image by Gullwing image generator with prompt 'A red lighthouse in fog, watercolour style', 8 November. Available at: [online address] (Accessed: 21 November 2025).
+
+### § 145 Generative AI – found online, made by others
+@Note: reference by medium, AI company/tool as author
+@Example: Gullwing AI (2023) <i>Photo of a harbour at night</i> [Digital art]. Available at: [online address] (Accessed: 19 February 2025).
+
+## Part XI · Rare source types
+
+### § 146 Rare source types
+P: The book covers more source types than this rulebook. If a source fits no template: name the closest type below, mark the result ⚠ as inferred, use the usual order (creator or title, year, title, [medium], publisher or location, then online address and access date) and check it in Cite Them Right Online.
+TH: <b>Type</b> | <b>Key element</b>
+TR: Book with cover blurb or reviewers' comments | reference the book; give <code>back cover</code> or <code>flyleaf</code> in the citation
+TR: Product review | reviewer first; the review's own title in italics
+TR: Learning support module | <code>'Item', <i>Skills module</i>. Available at: VLE address</code>
+TR: Book chapter, conference paper in a repository |  version in square brackets, e.g. <code>[Open access version]</code>
+TR: Parliamentary paper (Commons or Lords) | <code>Parliament. House of Commons (Year) <i>Title</i>. (HC session number). Publisher.</code>
+TR: Law Commission publication | <code>(Law Com No n, Cm n)</code>
+TR: Case analysis by chambers or publisher | <code>Author (Year) 'Case name'. <i>Website or database</i>. Available at: …</code>
+TR: European Court of Justice judgement, ICJ case | case name in quotation marks; ECLI number, or the ICJ case list in italics
+TR: Request for Comments (RFC) | <code><i>Title</i>. RFC n.</code>
+TR: Equation, graph | reference the article or book you found it in; for a graph add page and <code>graph</code> after the publisher: <code>… Pell &amp; Sons, p. 47, graph.</code>
+TR: GIS map | <code>Scale …. <i>Datafile</i>. Using: <i>Software</i>. Publisher.</code>
+TR: Atlas | as a book; no author → title first
+TR: Inscription on a monument (gravestone, memorial) | <code>'Name of deceased' (Year) [Monument inscription]. Location (Viewed: date).</code>
+TR: Inscription on a building or structure | <code>Author or <i>Name of structure</i> (Year) <i>Words of inscription</i> [Inscription]. Location (Viewed: date).</code> – up to twenty words, then …
+TR: Silhouette, collage, digital collage, cinemagraph | <code>[Silhouette]</code>, <code>[Collage]</code>, <code>[Digital collage]</code>, <code>[Cinemagraph]</code>
+TR: Tattoo, body art | <code>Artist (Year) <i>Title</i> [Tattoo]. On Name (Viewed: date).</code>
+TR: Packaging | <code>Manufacturer (Year seen) <i>Product</i> [Packaging].</code>
+TR: Cartoon | <code>Artist (Year) 'Title' [Cartoon]. <i>Publication</i>, Day Month.</code>
+TR: Mood board, postcard, logo | <code>[Mood board]</code>, <code>[Postcard]</code>, <code>[Logo]</code>
+TR: Sewing or knitting pattern | <code>Producer (Year) <i>Title</i> (pattern number) [Knitting pattern]. Publisher.</code> or <code>[Sewing pattern]</code>
+TR: Song lyrics | <code>Lyricist (Year) <i>Song title</i>. Distributor.</code>
+TR: CD liner notes | <code>'Title'. In <i>Recording</i> [CD liner notes]. Distributor.</code>
+TR: Director's commentary, interview on DVD; reissued film | <code>[DVD]</code>, <code>Reissued. Distributor, Year.</code>
+TR: Email discussion list | <code>Available email: list address</code>
+TR: Certificate, census, parish register, military record | person's name in quotation marks first
+TR: Will | <code><i>Will of Name of Place</i> (Year) Archive. Catalogue reference: n.</code> – title in italics first
+TR: Microfiche, microfilm | <code>[Microfiche]</code>
+TR: House of Lords paper | number in its own brackets:<code> (HL session (n))</code>
+TR: Parliament research briefing (Commons or Lords Library, POST) | series and number in round brackets:<code> (House of Commons Library briefing paper n)</code>
+TR: Command paper, older series | series as printed, e.g.<code> (Cmnd. n)</code>
+TR: Scottish and Northern Ireland Law Commissions | <code>(Scot Law Com No n)</code>,<code> (NI Law Com No NILC n)</code>
+TR: Commission decision (EU) | <code>'Case number – name' (Year) Commission decision. Eur-Lex. Available at: …</code>
+TR: Legislation from outside the UK | the country's own numbering, country in roman type:<code> no. 27 (Singapore)</code>
+TR: US legal material | Cite Them Right refers to the Bluebook; ask which style the module expects
+
+## Part XII · AI and corrections
+
+### § 147 Generative AI: notes
+LI: The author is the company (OpenAI, Anthropic, Google, Microsoft), not "OpenAI ChatGPT" (a 2023 form, now superseded).
+LI: In the text, describe the prompt: "Asked to explain what a breakwater does, Claude (Anthropic, 2026) answered …" and put the full exchange in an appendix.
+LI: For an AI image used in your work, add a caption: <i>Fig. 4 Lighthouse in fog, image generated with Gullwing AI (2025).</i>
+LI: Recommend keeping prompts and responses in an appendix, and checking the module's AI policy. At ARU, failing to acknowledge AI use may count as academic misconduct.
+LI: References that AI tools produce must be checked: some are hallucinations.
+
+### § 148 Correcting old entries
+P: Entries in the retired “ARU Harvard” style or an older edition are corrected. Typical errors:
+LI: year without brackets (<code>Brandt, L., 2019.</code>)
+LI: <code>ed.</code> for edition
+LI: <code>[online]</code>, angle brackets around the address, <code>[Accessed …]</code>, <code>Available from:</code>, <code>Available through:</code>
+LI: <code>Anon.</code>
+LI: <code>&amp;</code> between authors
+LI: <code>pp.12</code> without a space, or a hyphen in page ranges
+LI: place of publication (<code>London:</code>)
+LI: access date after a DOI (except for articles in press or pre-proof)
+LI: article titles without quotation marks
+LI: title case in book/article titles
