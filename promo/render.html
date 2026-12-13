@@ -40,7 +40,7 @@ const card=`<div class="card"><span class="k">${T.kRef}</span><p class="ref">Hal
 const card2=`<div class="card" style="transform:rotate(-1.2deg);margin-left:40px"><span class="k">${T.kRef}</span><p class="ref">Brandt, L. (2024) 'Three storms in one month – our sea wall has never looked this tired' [X] 9 December. Available at: x.example/lenabrandt/status/88124 (Accessed: 20 November 2025).</p><span class="k">${T.kCite}</span><p class="cite">(Brandt, 2024) <span class="tick">✓</span></p></div>`;
 const chips=`<div class="chips">${T.chips.slice(0,S.n).map(c=>`<span>${c}</span>`).join('')}</div>`;
 const foot=`<div class="foot"><span><b>${T.more}</b><br>${T.ind}</span><span>github.com/capitalpast</span></div>`;
-const brand=`<div class="brand"><i>H</i>${T.brand}</div>`;
+const brand=`<div class="brand"><img src="../logo.png" alt="" style="width:1.7em;height:1.7em;border-radius:6px;display:block">${T.brand}</div>`;
 document.getElementById('c').innerHTML = F==='og'
  ? `${brand}<div class="row" style="display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center;flex:1"><div style="display:grid;gap:24px"><h1>${T.h1}</h1>${chips}</div>${card}</div>${foot}`
  : `${brand}<h1>${T.h1}</h1>${card}${card2}${chips}${foot}`;
