@@ -51,7 +51,7 @@ P: In Klammern <code>(Halvorsen, 2015)</code> oder im Satz <code>Halvorsen (2015
 P: Zwei Personen <code>(Okafor and Marr, 2015)</code>; drei <code>(Moriyama, Brandt and Okafor, 2015)</code>; vier oder mehr <code>(Moriyama <i>et al.</i>, 2015)</code>.
 P: Ohne Autor: der kursive Titel in Title Case, <code>(<i>Lighthouses of the North Coast</i>, 2025)</code>. Zeitungsartikel ohne Autor: die Zeitung, <code>(<i>The Northfield Courier</i>, 2024a, p. 7)</code>. Ohne Datum: <code>(Marr and Okafor, no date)</code>. Mehrere Quellen: Semikolons, nach Jahr geordnet.
 P: Im selben Jahr nach Person. Abgeleitet, im Buch nicht geregelt: undatierte Werke einer Person<code> (Marr, no date a)</code>; zwei Gruppen mit demselben Kurzbeleg<code> (Li<i> et al.</i>, 2022)</code>: 2022a, 2022b oder mehr Namen.
-P: Ein langer Organisationsname wird einmal mit Kurzform ausgeschrieben, danach gekürzt: <code>the Northern Coastal Heritage Trust (NCHT, 2019)</code>. Gesetze: <code>(Coastal Protection Act 2022)</code>. Gerichtsentscheidungen: <code>('Marr v. Northfield Harbour Board', 2019)</code>.
+P: Ein langer Organisationsname wird einmal mit Kurzform ausgeschrieben, danach gekürzt: <code>the Northern Coastal Heritage Trust (NCHT, 2019)</code>. Gesetze: <code>(<i>Coastal Protection Act 2022</i>)</code>. Gerichtsentscheidungen: <code>('Marr v. Northfield Harbour Board', 2019)</code>.
 
 ### § 11 Fundstellen
 P: Die Fundstelle folgt auf das Jahr: Seite <code>(Halvorsen, 2015, p. 12)</code>, Absatz <code>(Brandt, 2018, para. 4)</code>, Abbildung <code>(Ehrenberg, 1988, p. 47, Fig. 3)</code>, E-Book ohne Seiten <code>(Marr, 2023, 41%)</code>, Zeitmarke als Minuten:Sekunden <code>(Harbour Light Museum, 2024, 07:25)</code>, Theaterstück <code>(Ord, 2017, 3.4: 52)</code>, Folien <code>(Okafor, 2024, slides 12–15)</code>.
@@ -264,9 +264,9 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 ## Teil IV · Recht (Vereinigtes Königreich und EU)
 
 ### § 57 Parlamentsgesetz (Act of Parliament)
-@Vorlage: <code><i>Title of Act Year</i>, c. number. [Available at: online address (Accessed: date).]</code>
+@Vorlage: <code><i>Title of Act Year, c. number</i>. [Available at: online address (Accessed: date).]</code>
 @Hinweis: Schottland: <code>(asp n)</code>; Wales: <code>(anaw n)</code> oder <code>(asc n)</code>; Nordirland: keine Nummer. Gesetze aus mehreren Ländern: das Land folgt auf die Kapitelnummer, nicht kursiv: <code>c. 14 (United Kingdom)</code>. Walisische Assembly Measures 2007–2011:<code> (nawm n)</code>.
-@Beispiel: <i>Coastal Protection Act 2022</i>, c. 32. Available at: [online address] (Accessed: 20 November 2025). – in-text (Coastal Protection Act 2022)
+@Beispiel: <i>Coastal Protection Act 2022, c. 32</i>. Available at: [online address] (Accessed: 20 November 2025). – in-text (<i>Coastal Protection Act 2022</i>)
 
 ### § 58 Rechtsverordnung (Statutory Instrument)
 @Vorlage: <code><i>Title Year</i> (SI number/year). Available at: online address (Accessed: date).</code>
@@ -395,7 +395,7 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 
 ### § 86 Ganzes Profil oder ganze Seite
 @Vorlage: <code>Author (Year last updated) <i>Title of page, if it has one</i> [Platform]. Available at: online address (Accessed: date).</code>
-@Beispiel: Northfield University (2024) [Facebook]. Available at: [online address] (Accessed: 19 January 2025).
+@Beispiel: <i>Northfield University</i> (2024) [Facebook]. Available at: [online address] (Accessed: 19 January 2025).
 
 ### § 87 Bild oder Video als visuelles Werk, z. B. auf Instagram, Pinterest oder TikTok
 @Vorlage: <code>Creator (Year) <i>Title or description</i> [Platform]. Available at: online address (Accessed: date).</code>
@@ -578,13 +578,13 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 ## Teil X · Lehrmaterial, Personen, KI
 
 ### § 129 Vorlesung live, vor Ort oder online
-@Vorlage: <code>Lecturer (Year) 'Title' [Lecture]. <i>Module code: Module title</i>. Institution. Day Month.</code>
-@Beispiel: Halvorsen, T. (2024) 'Harbour economics' [Lecture]. <i>ECN207: BSc Economics</i>. Northfield University. 14 November.
+@Vorlage: <code>Lecturer (Year) '<i>Title</i>' [Lecture]. <i>Module code: Module title</i>. Institution. Day Month.</code>
+@Beispiel: Halvorsen, T. (2024) '<i>Harbour economics</i>' [Lecture]. <i>ECN207: BSc Economics</i>. Northfield University. 14 November.
 
 ### § 130 Aufgezeichnete Vorlesung, nur im VLE
-@Vorlage: <code>Lecturer (Year) 'Title' [Recorded lecture]. <i>Module code: Module title</i>. Institution. Day Month. Available at: VLE address (Accessed: date).</code>
+@Vorlage: <code>Lecturer (Year) '<i>Title</i>' [Recorded lecture]. <i>Module code: Module title</i>. Institution. Day Month. Available at: VLE address (Accessed: date).</code>
 @Hinweis: Öffentliche Aufzeichnungen: wie Online-Video angeben.
-@Beispiel: Sato, K. (2024) 'Building sea walls' [Recorded lecture]. <i>CIV2310: BEng Civil Engineering</i>. Northfield University. 9 October. Available at: [VLE address] (Accessed: 14 October 2025).
+@Beispiel: Sato, K. (2024) '<i>Building sea walls</i>' [Recorded lecture]. <i>CIV2310: BEng Civil Engineering</i>. Northfield University. 9 October. Available at: [VLE address] (Accessed: 14 October 2025).
 
 ### § 131 VLE-Material / Vorlesungsnotizen
 @Vorlage: <code>Tutor (Year) 'Title of item', <i>Module code: Module title</i>. Institution. Available at: VLE address (Accessed: date).</code>
