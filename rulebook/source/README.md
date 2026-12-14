@@ -7,9 +7,9 @@ The two PDFs in `rulebook/` are built from these files, so a rule change is a te
 - `pdf.js`: prints the HTML to A4 with headless Chromium (Playwright) and adds the footer.
 
 ```
-python3 build.py en rulebook-en.txt /tmp/en.html 1.1.25
+python3 build.py en rulebook-en.txt /tmp/en.html 1.1.26
 node pdf.js /tmp/en.html ../harvard-ish-rulebook-1.1-en.pdf "Harvard-ish · Rulebook 1.1"
-python3 build.py de regelwerk-de.txt /tmp/de.html 1.1.25
+python3 build.py de regelwerk-de.txt /tmp/de.html 1.1.26
 node pdf.js /tmp/de.html ../harvard-ish-regelwerk-1.1.pdf "Harvard-ish · Regelwerk 1.1"
 ```
 
