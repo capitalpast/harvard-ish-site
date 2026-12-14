@@ -141,7 +141,7 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 
 ### § 30 Wörterbuch- oder Lexikoneintrag
 @Vorlage: <code>Author (Year) 'Entry', in <i>Work</i>. Edn. Publisher. [Available at …]</code>
-@Hinweis: ohne Autor beginnen mit <code>'Entry' (Year)</code>. Eine Online-Ausgabe wird wie im Buch gezeigt: <code><i>Work</i> (Online ed.)</code> – die einzige Stelle, an der <code>ed.</code> für Auflage steht
+@Hinweis: ohne Autor beginnen mit Eintrag und Jahr, das Werk folgt direkt nach dem Jahr, ohne <code>in</code>: <code>'Entry' (Year) <i>Work</i>. Publisher. [Available at …]</code>, z. B. <code>'Lantern' (2024) <i>Northfield dictionary</i>.</code> Im Text <code>('Lantern', 2024)</code>. <code>(Online ed.)</code> nur dann, wenn die Quelle selbst eine eigene Online-Ausgabe eines gedruckten Nachschlagewerks nennt, wie im Beispiel; eine gewöhnliche Wörterbuchseite im Netz bekommt keinen Zusatz. Die einzige Stelle, an der <code>ed.</code> für Auflage steht
 @Beispiel: Marr, I. (2017) 'Ahlers, Friedrich (1802–1871)', in <i>Dictionary of northern biography</i> (Online ed.). Northfield University Press. Available at: [full DOI]
 
 ### § 31 Bericht / graue Literatur
@@ -247,6 +247,7 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 ### § 53 Konferenzbeitrag in einem Tagungsband
 @Vorlage: <code>Surname, I. (Year) 'Title', <i>Conference title</i>. Location, dates. Publisher, pp. x–y. [Available at …]</code>
 @Beispiel: Okafor, R., Sato, K. and Brandt, L. (2023) 'Digitising a harbour archive', <i>Proceedings of the 4th Northfield symposium on maritime heritage</i>. Northfield, 8–10 September. Northfield University Press, pp. 128–141. Available at: [online address] (Accessed: 16 October 2025).
+@Hinweis: Den Titel der Tagung oder des Tagungsbands in Satzschreibung setzen wie einen Buchtitel, auch wenn die Quelle jedes Wort großschreibt; groß bleiben nur Namen, z. B. <i>Proceedings of the Northfield Harbour Trust conference</i>.
 @Hinweis: Ganzer Tagungsband: <code>Editor (ed.)/(eds) (Year) <i>Proceedings title</i>. Location, dates. Publisher. [Available at …]</code>
 
 ### § 54 Konferenzbeitrag in einer Zeitschrift

@@ -141,7 +141,7 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 
 ### § 30 Dictionary / encyclopedia entry
 @Template: <code>Author (Year) 'Entry', in <i>Work</i>. Edn. Publisher. [Available at …]</code>
-@Note: no author: start with <code>'Entry' (Year)</code>. An online edition is shown as in the book: <code><i>Work</i> (Online ed.)</code> – the only place where <code>ed.</code> stands for edition
+@Note: no author: start with the entry and year and put the work straight after the year, with no <code>in</code>: <code>'Entry' (Year) <i>Work</i>. Publisher. [Available at …]</code>, e.g. <code>'Lantern' (2024) <i>Northfield dictionary</i>.</code> In text <code>('Lantern', 2024)</code>. Add <code>(Online ed.)</code> only when the source itself names a separate online edition of a printed reference work, as in the example; an ordinary online dictionary page takes no label. This is the only place where <code>ed.</code> stands for edition
 @Example: Marr, I. (2017) 'Ahlers, Friedrich (1802–1871)', in <i>Dictionary of northern biography</i> (Online ed.). Northfield University Press. Available at: [full DOI]
 
 ### § 31 Report / grey literature
@@ -247,6 +247,7 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 ### § 53 Conference paper in proceedings
 @Template: <code>Surname, I. (Year) 'Title', <i>Conference title</i>. Location, dates. Publisher, pp. x–y. [Available at …]</code>
 @Example: Okafor, R., Sato, K. and Brandt, L. (2023) 'Digitising a harbour archive', <i>Proceedings of the 4th Northfield symposium on maritime heritage</i>. Northfield, 8–10 September. Northfield University Press, pp. 128–141. Available at: [online address] (Accessed: 16 October 2025).
+@Note: Write the conference or proceedings title in sentence case like a book title, even if the source capitalises every word; keep only names capitalised, e.g. <i>Proceedings of the Northfield Harbour Trust conference</i>.
 @Note: Whole proceedings: <code>Editor (ed.)/(eds) (Year) <i>Proceedings title</i>. Location, dates. Publisher. [Available at …]</code>
 
 ### § 54 Conference paper in journal
