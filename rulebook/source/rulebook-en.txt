@@ -213,7 +213,7 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 
 ### § 46 Newspaper article, no author; editorial
 @Template: <code><i>Newspaper</i> (Year) 'Title', Day Month, p. x.</code>
-@Note: the newspaper replaces the author; several in one year: <code>2024a</code>, <code>2024b</code>
+@Note: the newspaper replaces the author; several in one year: always <code>2024a</code>, <code>2024b</code>, also in the citation: <code>(<i>The Northfield Courier</i>, 2024a, p. 7)</code>
 @Example: <i>The Northfield Courier</i> (2024a) 'Harbour fees rise again', 2 March, p. 7.
 
 ### § 47 Whole newspaper issue
@@ -265,7 +265,7 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 
 ### § 57 Act of Parliament
 @Template: <code><i>Title of Act Year, c. number</i>. [Available at: online address (Accessed: date).]</code>
-@Note: Scotland: <code>(asp n)</code>; Wales: <code>(anaw n)</code> or <code>(asc n)</code>; Northern Ireland: no number. Laws from more than one country: the country follows the chapter number, in roman type: <code>c. 14 (United Kingdom)</code>. Welsh Assembly Measures 2007–2011:<code> (nawm n)</code>.
+@Note: Scotland: <code>(asp n)</code>; Wales: <code>(anaw n)</code> or <code>(asc n)</code>; Northern Ireland: no number. Laws from more than one country: the country follows the chapter number, in roman type: <code>c. 14 (United Kingdom)</code>. Welsh Assembly Measures 2007–2011:<code> (nawm n)</code>. A section in the text: <code>(<i>Coastal Protection Act 2022</i>, section 14)</code>, not <code>s. 14</code>.
 @Example: <i>Coastal Protection Act 2022, c. 32</i>. Available at: [online address] (Accessed: 20 November 2025). – in-text (<i>Coastal Protection Act 2022</i>)
 
 ### § 58 Statutory instrument
@@ -296,7 +296,7 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 
 ### § 64 EU directive or regulation
 @Template: <code>'Type number and title' (Year) <i>Official Journal</i> series and issue, p. x.</code>
-@Note: EU treaties and other EU legislation, title in italics:<code><i> Title</i> (Year)<i> Official Journal</i> series issue, Day Month, pp. x–y.</code>
+@Note: EU treaties and other EU legislation, title in italics with its official capitals:<code><i> Title</i> (Year)<i> Official Journal</i> series issue, Day Month, pp. x–y.</code> In the text without italics: <code>(Consolidated Version of the Treaty on European Union, 2008)</code>.
 @Example: 'Council directive 2011/37/EU on harbour safety' (2011) <i>Official Journal</i> L214, p. 34.
 
 ### § 65 UN resolution / treaty
@@ -434,13 +434,13 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 @Example: <i>Harbour lives</i> (2018–2022) [TV series]. Channel North.
 
 ### § 96 TV episode, broadcast
-@Template: <code>'Episode' (Year) <i>Series</i>, season n, episode n. Channel. Day Month, time.</code>
-@Example: 'The broken lamp' (2024) <i>Harbour lives</i>, season 6, episode 28. Channel North. 16 October, 18:30.
+@Template: <code>'Episode' (Year) <i>Series, season n, episode n</i>. Channel. Day Month, time.</code>
+@Example: 'The broken lamp' (2024) <i>Harbour lives, season 6, episode 28</i>. Channel North. 16 October, 18:30.
 
 ### § 97 TV on DVD/Blu-ray box set
-@Template: <code><i>Series</i> (Year) seasons n. First broadcast Years [DVD]. Distributor.</code>
-@Note: / episode: <code>'Episode' (Year) <i>Series</i> season n [DVD]. Distributor.</code>
-@Example: 'The flooded cellar' (2022) <i>Keepers</i> season 2 [DVD]. Gullwing Films.
+@Template: <code><i>Series seasons n</i> (Year). First broadcast Years [DVD]. Distributor.</code>
+@Note: / episode: <code>'Episode' (Year) <i>Series season n</i> [DVD]. Distributor.</code>
+@Example: 'The flooded cellar' (2022) <i>Keepers season 2</i> [DVD]. Gullwing Films.
 
 ### § 98 TV programme, streaming or catch-up
 @Template: <code><i>Programme</i> (Year) series n. Production company. Available at: Service (Accessed: date).</code>
@@ -536,7 +536,7 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 @Example: <i>Anchor and rope clip art #48213</i> (no date) [Clip art]. Available at: [online address] (Accessed: 11 March 2025).
 
 ### § 120 Medical image
-@Note: from a database: <code><i>Image title</i> (Year) [Medium]. Available at: …</code> / confidential, anonymised: <code>[Patient Y] (Year) <i>Title</i> [X-ray]. Place: Institution.</code> – get permission, anonymise
+@Note: from a database: <code><i>Image title</i> (Year) [Medium]. Available at: …</code> / confidential, anonymised: <code>[Patient Y] (Year) <i>Title</i> [X-ray]. Place: Institution.</code> – get permission, anonymise; in the text without square brackets: <code>Patient C's X-ray (2025)</code>
 @Example: [Patient C] (2025) <i>Right wrist, two views</i> [X-ray]. Northfield: Northfield General Hospital.
 
 ### § 121 Adapted image
@@ -618,7 +618,7 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 
 ### § 138 Confidential source, anonymised placement
 @Template: <code>[Anonymised institution] (Year) <i>Title with [anonymised part]</i>. Place: [Anonymised producer]. Unpublished.</code>
-@Note: if the city would identify it, give only the county
+@Note: if the city would identify it, give only the county; in the text without square brackets: <code>(Placement care home, 2025)</code>
 @Example: [Placement care home] (2025) <i>[Placement care home] night-time checks for residents</i>. Northshire: [Placement care home]. Unpublished.
 
 ### § 139 Personal communication: email, phone, chat, WhatsApp etc. – goes in the reference list
@@ -661,8 +661,8 @@ TR: Book with cover blurb or reviewers' comments | reference the book; give <cod
 TR: Product review | reviewer first; the review's own title in italics
 TR: Learning support module | <code>'Item', <i>Skills module</i>. Available at: VLE address</code>
 TR: Book chapter, conference paper in a repository |  version in square brackets, e.g. <code>[Open access version]</code>
-TR: Parliamentary paper (Commons or Lords) | <code>Parliament. House of Commons (Year) <i>Title</i>. (HC session number). Publisher.</code>
-TR: Law Commission publication | <code>(Law Com No n, Cm n)</code>
+TR: Parliamentary paper (Commons or Lords) | <code>Parliament. House of Commons (Year) <i>Title, session 2021–22</i>. (HC 2021–22 92). Publisher.</code>
+TR: Law Commission publication | <code>Law Commission (Year) <i>Title</i>. (Law Com No n, Cm n). Publisher.</code>
 TR: Case analysis by chambers or publisher | <code>Author (Year) 'Case name'. <i>Website or database</i>. Available at: …</code>
 TR: European Court of Justice judgement, ICJ case | case name in quotation marks; ECLI number, or the ICJ case list in italics
 TR: Request for Comments (RFC) | <code><i>Title</i>. RFC n.</code>
@@ -681,7 +681,7 @@ TR: Song lyrics | <code>Lyricist (Year) <i>Song title</i>. Distributor.</code>
 TR: CD liner notes | <code>'Title'. In <i>Recording</i> [CD liner notes]. Distributor.</code>
 TR: Director's commentary, interview on DVD; reissued film | <code>[DVD]</code>, <code>Reissued. Distributor, Year.</code>
 TR: Email discussion list | <code>Available email: list address</code>
-TR: Certificate, census, parish register, military record | person's name in quotation marks first
+TR: Certificate, census, parish register, military record | person's name in quotation marks first; the certificate description in italics: <code>'Full name' (Year) <i>Certified copy of birth certificate for Full Name, Day Month Year</i>. Application number n. Register office.</code>
 TR: Will | <code><i>Will of Name of Place</i> (Year) Archive. Catalogue reference: n.</code> – title in italics first
 TR: Microfiche, microfilm | <code>[Microfiche]</code>
 TR: House of Lords paper | number in its own brackets:<code> (HL session (n))</code>

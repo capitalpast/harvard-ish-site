@@ -213,7 +213,7 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 
 ### § 46 Zeitungsartikel ohne Autor; Leitartikel
 @Vorlage: <code><i>Newspaper</i> (Year) 'Title', Day Month, p. x.</code>
-@Hinweis: die Zeitung ersetzt den Autor; mehrere im selben Jahr: <code>2024a</code>, <code>2024b</code>
+@Hinweis: die Zeitung ersetzt den Autor; mehrere im selben Jahr: immer <code>2024a</code>, <code>2024b</code>, auch im Beleg: <code>(<i>The Northfield Courier</i>, 2024a, p. 7)</code>
 @Beispiel: <i>The Northfield Courier</i> (2024a) 'Harbour fees rise again', 2 March, p. 7.
 
 ### § 47 Ganze Zeitungsausgabe
@@ -265,7 +265,7 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 
 ### § 57 Parlamentsgesetz (Act of Parliament)
 @Vorlage: <code><i>Title of Act Year, c. number</i>. [Available at: online address (Accessed: date).]</code>
-@Hinweis: Schottland: <code>(asp n)</code>; Wales: <code>(anaw n)</code> oder <code>(asc n)</code>; Nordirland: keine Nummer. Gesetze aus mehreren Ländern: das Land folgt auf die Kapitelnummer, nicht kursiv: <code>c. 14 (United Kingdom)</code>. Walisische Assembly Measures 2007–2011:<code> (nawm n)</code>.
+@Hinweis: Schottland: <code>(asp n)</code>; Wales: <code>(anaw n)</code> oder <code>(asc n)</code>; Nordirland: keine Nummer. Gesetze aus mehreren Ländern: das Land folgt auf die Kapitelnummer, nicht kursiv: <code>c. 14 (United Kingdom)</code>. Walisische Assembly Measures 2007–2011:<code> (nawm n)</code>. Ein Paragraf im Text: <code>(<i>Coastal Protection Act 2022</i>, section 14)</code>, nicht <code>s. 14</code>.
 @Beispiel: <i>Coastal Protection Act 2022, c. 32</i>. Available at: [online address] (Accessed: 20 November 2025). – in-text (<i>Coastal Protection Act 2022</i>)
 
 ### § 58 Rechtsverordnung (Statutory Instrument)
@@ -296,7 +296,7 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 
 ### § 64 EU-Richtlinie oder -Verordnung
 @Vorlage: <code>'Type number and title' (Year) <i>Official Journal</i> series and issue, p. x.</code>
-@Hinweis: EU-Verträge und sonstige EU-Rechtsakte, Titel kursiv:<code><i> Title</i> (Year)<i> Official Journal</i> series issue, Day Month, pp. x–y.</code>
+@Hinweis: EU-Verträge und sonstige EU-Rechtsakte, Titel kursiv mit amtlicher Großschreibung:<code><i> Title</i> (Year)<i> Official Journal</i> series issue, Day Month, pp. x–y.</code> Im Text nicht kursiv: <code>(Consolidated Version of the Treaty on European Union, 2008)</code>.
 @Beispiel: 'Council directive 2011/37/EU on harbour safety' (2011) <i>Official Journal</i> L214, p. 34.
 
 ### § 65 UN-Resolution / Vertrag
@@ -434,13 +434,13 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 @Beispiel: <i>Harbour lives</i> (2018–2022) [TV series]. Channel North.
 
 ### § 96 Fernsehfolge, ausgestrahlt
-@Vorlage: <code>'Episode' (Year) <i>Series</i>, season n, episode n. Channel. Day Month, time.</code>
-@Beispiel: 'The broken lamp' (2024) <i>Harbour lives</i>, season 6, episode 28. Channel North. 16 October, 18:30.
+@Vorlage: <code>'Episode' (Year) <i>Series, season n, episode n</i>. Channel. Day Month, time.</code>
+@Beispiel: 'The broken lamp' (2024) <i>Harbour lives, season 6, episode 28</i>. Channel North. 16 October, 18:30.
 
 ### § 97 Fernsehserie auf DVD/Blu-ray
-@Vorlage: <code><i>Series</i> (Year) seasons n. First broadcast Years [DVD]. Distributor.</code>
-@Hinweis: / Folge: <code>'Episode' (Year) <i>Series</i> season n [DVD]. Distributor.</code>
-@Beispiel: 'The flooded cellar' (2022) <i>Keepers</i> season 2 [DVD]. Gullwing Films.
+@Vorlage: <code><i>Series seasons n</i> (Year). First broadcast Years [DVD]. Distributor.</code>
+@Hinweis: / Folge: <code>'Episode' (Year) <i>Series season n</i> [DVD]. Distributor.</code>
+@Beispiel: 'The flooded cellar' (2022) <i>Keepers season 2</i> [DVD]. Gullwing Films.
 
 ### § 98 Fernsehsendung, Streaming oder Mediathek
 @Vorlage: <code><i>Programme</i> (Year) series n. Production company. Available at: Service (Accessed: date).</code>
@@ -536,7 +536,7 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 @Beispiel: <i>Anchor and rope clip art #48213</i> (no date) [Clip art]. Available at: [online address] (Accessed: 11 March 2025).
 
 ### § 120 Medizinisches Bild
-@Hinweis: aus einer Datenbank: <code><i>Image title</i> (Year) [Medium]. Available at: …</code> / vertraulich, anonymisiert: <code>[Patient Y] (Year) <i>Title</i> [X-ray]. Place: Institution.</code> – Erlaubnis einholen, anonymisieren
+@Hinweis: aus einer Datenbank: <code><i>Image title</i> (Year) [Medium]. Available at: …</code> / vertraulich, anonymisiert: <code>[Patient Y] (Year) <i>Title</i> [X-ray]. Place: Institution.</code> – Erlaubnis einholen, anonymisieren; im Text ohne eckige Klammern: <code>Patient C's X-ray (2025)</code>
 @Beispiel: [Patient C] (2025) <i>Right wrist, two views</i> [X-ray]. Northfield: Northfield General Hospital.
 
 ### § 121 Bearbeitetes Bild
@@ -618,7 +618,7 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 
 ### § 138 Vertrauliche Quelle, anonymisierte Praktikumseinrichtung
 @Vorlage: <code>[Anonymised institution] (Year) <i>Title with [anonymised part]</i>. Place: [Anonymised producer]. Unpublished.</code>
-@Hinweis: würde die Stadt die Einrichtung verraten, nur die Grafschaft nennen
+@Hinweis: würde die Stadt die Einrichtung verraten, nur die Grafschaft nennen; im Text ohne eckige Klammern: <code>(Placement care home, 2025)</code>
 @Beispiel: [Placement care home] (2025) <i>[Placement care home] night-time checks for residents</i>. Northshire: [Placement care home]. Unpublished.
 
 ### § 139 Persönliche Mitteilung: E-Mail, Telefon, Chat, WhatsApp usw. – kommt ins Literaturverzeichnis
@@ -661,8 +661,8 @@ TR: Buch mit Klappentext oder Rezensentenstimmen | das Buch angeben; im Kurzbele
 TR: Produkttest | zuerst die testende Person; der Titel des Tests kursiv
 TR: Lernhilfe-Modul | <code>'Item', <i>Skills module</i>. Available at: VLE address</code>
 TR: Buchkapitel, Konferenzbeitrag in einem Repositorium | Fassung in eckigen Klammern, z. B. <code>[Open access version]</code>
-TR: Parlamentspapier (Commons oder Lords) | <code>Parliament. House of Commons (Year) <i>Title</i>. (HC session number). Publisher.</code>
-TR: Veröffentlichung der Law Commission | <code>(Law Com No n, Cm n)</code>
+TR: Parlamentspapier (Commons oder Lords) | <code>Parliament. House of Commons (Year) <i>Title, session 2021–22</i>. (HC 2021–22 92). Publisher.</code>
+TR: Veröffentlichung der Law Commission | <code>Law Commission (Year) <i>Title</i>. (Law Com No n, Cm n). Publisher.</code>
 TR: Fallanalyse einer Kanzlei oder eines Verlags | <code>Author (Year) 'Case name'. <i>Website or database</i>. Available at: …</code>
 TR: Urteil des EuGH, Fall des IGH | Fallname in Anführungszeichen; ECLI-Nummer oder die IGH-Fallliste kursiv
 TR: Request for Comments (RFC) | <code><i>Title</i>. RFC n.</code>
@@ -681,7 +681,7 @@ TR: Liedtext | <code>Lyricist (Year) <i>Song title</i>. Distributor.</code>
 TR: CD-Begleittext | <code>'Title'. In <i>Recording</i> [CD liner notes]. Distributor.</code>
 TR: Regiekommentar, Interview auf DVD; neu aufgelegter Film | <code>[DVD]</code>, <code>Reissued. Distributor, Year.</code>
 TR: E-Mail-Diskussionsliste | <code>Available email: list address</code>
-TR: Urkunde, Zensus, Kirchenbuch, Militärakte | zuerst der Name der Person in Anführungszeichen
+TR: Urkunde, Zensus, Kirchenbuch, Militärakte | zuerst der Name der Person in Anführungszeichen; die Urkundenbezeichnung kursiv: <code>'Full name' (Year) <i>Certified copy of birth certificate for Full Name, Day Month Year</i>. Application number n. Register office.</code>
 TR: Testament | <code><i>Will of Name of Place</i> (Year) Archive. Catalogue reference: n.</code> – zuerst der kursive Titel
 TR: Mikrofiche, Mikrofilm | <code>[Microfiche]</code>
 TR: Papier des House of Lords | Nummer in eigenen Klammern:<code> (HL session (n))</code>
