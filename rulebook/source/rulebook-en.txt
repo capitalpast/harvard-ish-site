@@ -54,7 +54,7 @@ P: Same year: alphabetical by author. Inferred, no rule in the book: undated wor
 P: A long organisation name is spelt out once with its short form, then shortened: <code>the Northern Coastal Heritage Trust (NCHT, 2019)</code>. Legislation: <code>(<i>Coastal Protection Act 2022</i>)</code>. Cases: <code>('Marr v. Northfield Harbour Board', 2019)</code>.
 
 ### § 11 Locators
-P: The locator follows the year: page <code>(Halvorsen, 2015, p. 12)</code>, paragraph <code>(Brandt, 2018, para. 4)</code>, figure <code>(Ehrenberg, 1988, p. 47, Fig. 3)</code>, unpaginated ebook <code>(Marr, 2023, 41%)</code>, timestamp as minutes:seconds <code>(Harbour Light Museum, 2024, 07:25)</code>, play <code>(Ord, 2017, 3.4: 52)</code>, slides <code>(Okafor, 2024, slides 12–15)</code>.
+P: The locator follows the year: page <code>(Halvorsen, 2015, p. 12)</code>, paragraph <code>(Brandt, 2018, para. 4)</code>, figure <code>(Ehrenberg, 1988, p. 47, Fig. 3)</code>, unpaginated ebook <code>(Marr, 2023, 41%)</code>, timestamp as minutes:seconds <code>(Harbour Light Museum, 2024, 07:25)</code>, play <code>(Ord, 2017, 3.4: 52)</code>, poem with stanza <code>(Marr, 2019, p. 44, stanza 2)</code>, slides <code>(Okafor, 2024, slides 12–15)</code>.
 P: Every direct quotation gets a locator when one exists.
 P: Unpaginated ebook: give what the device shows, such as a percentage, a Kindle location<code> (Marr, 2023, loc 612)</code>, or a chapter or paragraph.
 
@@ -130,8 +130,8 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 @Example: Ord, W. (1752) <i>An account of the harbour lights of the north coast</i>. Northfield: Printed for the author.
 
 ### § 28 Sacred text
-@Template: <code>Title (Year) (Translator/edition). Publisher OR Available at: online address (Accessed: date).</code>
-@Note: title <b>not</b> in italics; locator book/chapter:verse
+@Template: <code>Title (Year) (Translated by I. Surname.) Publisher OR Available at: online address (Accessed: date).</code>
+@Note: title <b>not</b> in italics; the full stop sits inside the bracket; locator book/chapter:verse
 @Example: Harbour Psalter (1976) Northfield Bible Society. – in-text (Harbour Psalter, 1976, Psalm 12: 4–9)
 
 ### § 29 Graphic novel / manga
@@ -172,6 +172,7 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 
 ### § 37 Patent or registered design
 @Template: <code>Inventor (Year) <i>Title</i>. Authorising organisation patent/design number. Available at: online address (Accessed: date).</code>
+@Note: name the authority in full as supplied, e.g. <code>UK Intellectual Property Office registered design no. 6214710</code>.
 @Example: Sato, K. <i>et al.</i> (2024) <i>Rotating lens holder for lighthouses</i>. UK patent GB2591846B. Available at: [online address] (Accessed: 14 August 2025).
 
 ## Part III · Journals, newspapers, magazines, conferences, repositories
@@ -235,6 +236,7 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 
 ### § 51 Review of a book, film, play or concert
 @Template: <code>Reviewer (Year) 'Title of review'. Review of <i>Work</i>, by/directed by I. Surname. Publication details.</code>
+@Note: for a performance, venue and city follow after a full stop: <code>Review of <i>Work</i>, directed by I. Surname. Venue, city. <i>Publication</i>, Day Month, p. x.</code> A newspaper section goes in brackets after the paper: <code><i>The Northfield Courier</i> (Review section)</code>. An online user review gets no site name.
 @Example: Marr, I. (2023) 'Where the light goes'. Review of <i>The keeper's daughter</i>, by R. Okafor. <i>Coastal Review of Books</i>, 65(3), p. 61.
 
 ### § 52 Magazine
@@ -265,7 +267,7 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 
 ### § 57 Act of Parliament
 @Template: <code><i>Title of Act Year, c. number</i>. [Available at: online address (Accessed: date).]</code>
-@Note: Scotland: <code>(asp n)</code>; Wales: <code>(anaw n)</code> or <code>(asc n)</code>; Northern Ireland: no number. Laws from more than one country: the country follows the chapter number, in roman type: <code>c. 14 (United Kingdom)</code>. Welsh Assembly Measures 2007–2011:<code> (nawm n)</code>. A section in the text: <code>(<i>Coastal Protection Act 2022</i>, section 14)</code>, not <code>s. 14</code>.
+@Note: Scotland: <code>(asp n)</code>; Wales: <code>(anaw n)</code> or <code>(asc n)</code>; Northern Ireland: no number. Laws from more than one country: the country follows the chapter number, in roman type: <code>c. 14 (United Kingdom)</code>. Welsh Assembly Measures 2007–2011:<code> (nawm n)</code>. A section in the text: <code>(<i>Coastal Protection Act 2022</i>, section 14)</code>, not <code>s. 14</code>. Acts before 1963 also take the short title with its year; a regnal-year citation such as <code>26 Hen 8 c 1</code> is dropped.
 @Example: <i>Coastal Protection Act 2022, c. 32</i>. Available at: [online address] (Accessed: 20 November 2025). – in-text (<i>Coastal Protection Act 2022</i>)
 
 ### § 58 Statutory instrument
@@ -301,7 +303,7 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 
 ### § 65 UN resolution / treaty
 @Template: <code>Organisation (Year) <i>Title</i>. Resolution no. Available at: …</code>
-@Note: / <code><i>Treaty title</i> (Year) Treaty no. <i>United Nations Treaty Series</i>, vol, pp. x–y.</code>
+@Note: / <code><i>Treaty title</i> (Year) Treaty no. n. <i>United Nations Treaty Series</i>, vol, pp. x–y.</code> Treaty title in sentence case in the list, title case in the text; the registration number without a prefix such as <code>I-</code>.
 @Example: United Nations General Assembly (2001) <i>Protection of coastal heritage</i>. Resolution A/RES/56/231. Available at: [online address] (Accessed: 28 July 2025).
 
 ## Part V · Online pages, data and digital
@@ -524,6 +526,7 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 
 ### § 117 Word cloud / infographic
 @Template: <code>Creator (Year) <i>Title</i> [Infographic] or [Wordcloud]. Available at: online address (Accessed: date).</code>
+@Note: a figure number that is part of the caption stays in the title: <code><i>Fig. 2 Values of harbour staff</i> [Wordcloud]</code>.
 @Example: Brandt, L. (2024) <i>Rising seas and harbour towns: an infographic</i> [Infographic]. Available at: [online address] (Accessed: 7 September 2025).
 
 ### § 118 Stock image inside software, e.g. Microsoft 365, Canva
@@ -660,28 +663,34 @@ TH: <b>Type</b> | <b>Key element</b>
 TR: Book with cover blurb or reviewers' comments | reference the book; give <code>back cover</code> or <code>flyleaf</code> in the citation
 TR: Product review | reviewer first; the review's own title in italics
 TR: Learning support module | <code>'Item', <i>Skills module</i>. Available at: VLE address</code>
-TR: Book chapter, conference paper in a repository |  version in square brackets, e.g. <code>[Open access version]</code>
+TR: Book chapter, conference paper in a repository |  version in square brackets, e.g. <code>[Open access version]</code>; a paper: <code>'Title', <i>Conference</i>, Location, dates with year [Version]. Available at: …</code>
+TR: Whole conference proceedings in a journal supplement, no editor | <code>'Conference title, Location, dates' (Year) <i>Journal</i>, vol(issue), pp. x–y.</code> – in the text the conference title without place and dates
 TR: Parliamentary paper (Commons or Lords) | <code>Parliament. House of Commons (Year) <i>Title, session 2021–22</i>. (HC 2021–22 92). Publisher.</code>
 TR: Law Commission publication | <code>Law Commission (Year) <i>Title</i>. (Law Com No n, Cm n). Publisher.</code>
 TR: Case analysis by chambers or publisher | <code>Author (Year) 'Case name'. <i>Website or database</i>. Available at: …</code>
-TR: European Court of Justice judgement, ICJ case | case name in quotation marks; ECLI number, or the ICJ case list in italics
+TR: Judgment of the European Court of Justice | <code>'Case name' (Year) Case no. C-n/yy; ECLI:EU:C:yyyy:n. <i>Report title</i>, section, page.</code> Online without a report: access details instead
+TR: International Court of Justice case | <code>'Case name' (Year) <i>International Court of Justice cases</i>. Judgement of Day Month. Available at: … (Accessed: date).</code>
 TR: Request for Comments (RFC) | <code><i>Title</i>. RFC n.</code>
 TR: Equation, graph | reference the article or book you found it in; for a graph add page and <code>graph</code> after the publisher: <code>… Pell &amp; Sons, p. 47, graph.</code>
-TR: GIS map | <code>Scale …. <i>Datafile</i>. Using: <i>Software</i>. Publisher.</code>
+TR: GIS map | <code>Author (Year) <i>Map title</i>. Scale …. <i>Datafile title</i> datafile. Using: <i>Software</i>. Software publisher.</code>
 TR: Atlas | as a book; no author → title first
 TR: Inscription on a monument (gravestone, memorial) | <code>'Name of deceased' (Year) [Monument inscription]. Location (Viewed: date).</code>
 TR: Inscription on a building or structure | <code>Author or <i>Name of structure</i> (Year) <i>Words of inscription</i> [Inscription]. Location (Viewed: date).</code> – up to twenty words, then …
-TR: Silhouette, collage, digital collage, cinemagraph | <code>[Silhouette]</code>, <code>[Collage]</code>, <code>[Digital collage]</code>, <code>[Cinemagraph]</code>
+TR: Silhouette | <code>Artist (Year) <i>Title</i> [Silhouette]. Gallery, city. Reference number.</code> plus access details if seen online
+TR: Collage | <code>Artist (Year) <i>Title</i> [Collage]. Exhibited at Venue, city, dates.</code>; online: access details
+TR: Digital collage, cinemagraph | <code>[Digital collage]</code>, <code>[Cinemagraph]</code>, then the online details
 TR: Tattoo, body art | <code>Artist (Year) <i>Title</i> [Tattoo]. On Name (Viewed: date).</code>
 TR: Packaging | <code>Manufacturer (Year seen) <i>Product</i> [Packaging].</code>
 TR: Cartoon | <code>Artist (Year) 'Title' [Cartoon]. <i>Publication</i>, Day Month.</code>
-TR: Mood board, postcard, logo | <code>[Mood board]</code>, <code>[Postcard]</code>, <code>[Logo]</code>
+TR: Mood board | <code>Designer (Year) <i>Title</i> [Mood board]. Presented at Event, Venue, city, dates.</code>
+TR: Postcard, logo | <code>[Postcard]</code> with the publisher; <code>[Logo]</code> with access details; a postcard without artist starts with the title
 TR: Sewing or knitting pattern | <code>Producer (Year) <i>Title</i> (pattern number) [Knitting pattern]. Publisher.</code> or <code>[Sewing pattern]</code>
 TR: Song lyrics | <code>Lyricist (Year) <i>Song title</i>. Distributor.</code>
 TR: CD liner notes | <code>'Title'. In <i>Recording</i> [CD liner notes]. Distributor.</code>
 TR: Director's commentary, interview on DVD; reissued film | <code>[DVD]</code>, <code>Reissued. Distributor, Year.</code>
-TR: Email discussion list | <code>Available email: list address</code>
-TR: Certificate, census, parish register, military record | person's name in quotation marks first; the certificate description in italics: <code>'Full name' (Year) <i>Certified copy of birth certificate for Full Name, Day Month Year</i>. Application number n. Register office.</code>
+TR: Message to an email discussion list | <code>Author (Year) 'Subject', <i>List name</i>, Day Month. Available email: list address.</code> – no access date
+TR: Whole email discussion list | <code><i>List name</i> (Year). Available email: list address (Accessed: date).</code>
+TR: Certificate, census, parish register, military record | person's name in quotation marks first; the certificate description in italics: <code>'Full name' (Year) <i>Certified copy of birth certificate for Full Name, Day Month Year</i>. Application number n. Register office.</code> Parish register: everyone in the entry, <code>'Full name and Full name' (Year) Marriage of …, Day Month Year. <i>Register title</i> (Year of update).</code> Military record: keep VC or MC, drop the rank: <code>'Full name MC' (Year) <i>Commonwealth War Graves Commission casualty details</i>.</code>
 TR: Will | <code><i>Will of Name of Place</i> (Year) Archive. Catalogue reference: n.</code> – title in italics first
 TR: Microfiche, microfilm | <code>[Microfiche]</code>
 TR: House of Lords paper | number in its own brackets:<code> (HL session (n))</code>

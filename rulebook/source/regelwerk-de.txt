@@ -54,7 +54,7 @@ P: Im selben Jahr nach Person. Abgeleitet, im Buch nicht geregelt: undatierte We
 P: Ein langer Organisationsname wird einmal mit Kurzform ausgeschrieben, danach gekürzt: <code>the Northern Coastal Heritage Trust (NCHT, 2019)</code>. Gesetze: <code>(<i>Coastal Protection Act 2022</i>)</code>. Gerichtsentscheidungen: <code>('Marr v. Northfield Harbour Board', 2019)</code>.
 
 ### § 11 Fundstellen
-P: Die Fundstelle folgt auf das Jahr: Seite <code>(Halvorsen, 2015, p. 12)</code>, Absatz <code>(Brandt, 2018, para. 4)</code>, Abbildung <code>(Ehrenberg, 1988, p. 47, Fig. 3)</code>, E-Book ohne Seiten <code>(Marr, 2023, 41%)</code>, Zeitmarke als Minuten:Sekunden <code>(Harbour Light Museum, 2024, 07:25)</code>, Theaterstück <code>(Ord, 2017, 3.4: 52)</code>, Folien <code>(Okafor, 2024, slides 12–15)</code>.
+P: Die Fundstelle folgt auf das Jahr: Seite <code>(Halvorsen, 2015, p. 12)</code>, Absatz <code>(Brandt, 2018, para. 4)</code>, Abbildung <code>(Ehrenberg, 1988, p. 47, Fig. 3)</code>, E-Book ohne Seiten <code>(Marr, 2023, 41%)</code>, Zeitmarke als Minuten:Sekunden <code>(Harbour Light Museum, 2024, 07:25)</code>, Theaterstück <code>(Ord, 2017, 3.4: 52)</code>, Gedicht mit Strophe <code>(Marr, 2019, p. 44, stanza 2)</code>, Folien <code>(Okafor, 2024, slides 12–15)</code>.
 P: Jedes wörtliche Zitat bekommt eine Fundstelle, wenn es eine gibt.
 P: E-Book ohne Seiten: angeben, was das Gerät zeigt, etwa Prozent, eine Kindle-Position<code> (Marr, 2023, loc 612)</code>, ein Kapitel oder einen Absatz.
 
@@ -130,8 +130,8 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 @Beispiel: Ord, W. (1752) <i>An account of the harbour lights of the north coast</i>. Northfield: Printed for the author.
 
 ### § 28 Heilige Schrift
-@Vorlage: <code>Title (Year) (Translator/edition). Publisher OR Available at: online address (Accessed: date).</code>
-@Hinweis: Titel <b>nicht</b> kursiv; Fundstelle Buch/Kapitel:Vers
+@Vorlage: <code>Title (Year) (Translated by I. Surname.) Publisher OR Available at: online address (Accessed: date).</code>
+@Hinweis: Titel <b>nicht</b> kursiv; der Punkt steht in der Klammer; Fundstelle Buch/Kapitel:Vers
 @Beispiel: Harbour Psalter (1976) Northfield Bible Society. – in-text (Harbour Psalter, 1976, Psalm 12: 4–9)
 
 ### § 29 Graphic Novel / Manga
@@ -172,6 +172,7 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 
 ### § 37 Patent oder eingetragenes Design
 @Vorlage: <code>Inventor (Year) <i>Title</i>. Authorising organisation patent/design number. Available at: online address (Accessed: date).</code>
+@Hinweis: die Behörde vollständig wie angegeben nennen, z. B. <code>UK Intellectual Property Office registered design no. 6214710</code>.
 @Beispiel: Sato, K. <i>et al.</i> (2024) <i>Rotating lens holder for lighthouses</i>. UK patent GB2591846B. Available at: [online address] (Accessed: 14 August 2025).
 
 ## Teil III · Zeitschriften, Zeitungen, Magazine, Konferenzen, Repositorien
@@ -235,6 +236,7 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 
 ### § 51 Rezension eines Buchs, Films, Stücks oder Konzerts
 @Vorlage: <code>Reviewer (Year) 'Title of review'. Review of <i>Work</i>, by/directed by I. Surname. Publication details.</code>
+@Hinweis: Bei einer Aufführung folgen Spielstätte und Ort nach einem Punkt: <code>Review of <i>Work</i>, directed by I. Surname. Venue, city. <i>Publication</i>, Day Month, p. x.</code> Ein Zeitungsteil steht in Klammern hinter der Zeitung: <code><i>The Northfield Courier</i> (Review section)</code>. Eine Nutzerkritik online bekommt keinen Seitennamen.
 @Beispiel: Marr, I. (2023) 'Where the light goes'. Review of <i>The keeper's daughter</i>, by R. Okafor. <i>Coastal Review of Books</i>, 65(3), p. 61.
 
 ### § 52 Magazinartikel
@@ -265,7 +267,7 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 
 ### § 57 Parlamentsgesetz (Act of Parliament)
 @Vorlage: <code><i>Title of Act Year, c. number</i>. [Available at: online address (Accessed: date).]</code>
-@Hinweis: Schottland: <code>(asp n)</code>; Wales: <code>(anaw n)</code> oder <code>(asc n)</code>; Nordirland: keine Nummer. Gesetze aus mehreren Ländern: das Land folgt auf die Kapitelnummer, nicht kursiv: <code>c. 14 (United Kingdom)</code>. Walisische Assembly Measures 2007–2011:<code> (nawm n)</code>. Ein Paragraf im Text: <code>(<i>Coastal Protection Act 2022</i>, section 14)</code>, nicht <code>s. 14</code>.
+@Hinweis: Schottland: <code>(asp n)</code>; Wales: <code>(anaw n)</code> oder <code>(asc n)</code>; Nordirland: keine Nummer. Gesetze aus mehreren Ländern: das Land folgt auf die Kapitelnummer, nicht kursiv: <code>c. 14 (United Kingdom)</code>. Walisische Assembly Measures 2007–2011:<code> (nawm n)</code>. Ein Paragraf im Text: <code>(<i>Coastal Protection Act 2022</i>, section 14)</code>, nicht <code>s. 14</code>. Gesetze vor 1963 bekommen ebenfalls den Kurztitel mit Jahr; eine Angabe nach Regierungsjahren wie <code>26 Hen 8 c 1</code> entfällt.
 @Beispiel: <i>Coastal Protection Act 2022, c. 32</i>. Available at: [online address] (Accessed: 20 November 2025). – in-text (<i>Coastal Protection Act 2022</i>)
 
 ### § 58 Rechtsverordnung (Statutory Instrument)
@@ -301,7 +303,7 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 
 ### § 65 UN-Resolution / Vertrag
 @Vorlage: <code>Organisation (Year) <i>Title</i>. Resolution no. Available at: …</code>
-@Hinweis: / <code><i>Treaty title</i> (Year) Treaty no. <i>United Nations Treaty Series</i>, vol, pp. x–y.</code>
+@Hinweis: / <code><i>Treaty title</i> (Year) Treaty no. n. <i>United Nations Treaty Series</i>, vol, pp. x–y.</code> Vertragstitel im Verzeichnis in Satzschreibung, im Text in Titelschreibung; die Registriernummer ohne Präfix wie <code>I-</code>.
 @Beispiel: United Nations General Assembly (2001) <i>Protection of coastal heritage</i>. Resolution A/RES/56/231. Available at: [online address] (Accessed: 28 July 2025).
 
 ## Teil V · Online-Seiten, Daten und Digitales
@@ -524,6 +526,7 @@ P: Nichts wird erfunden. Lücken werden mit <code>[MISSING: …]</code> oder <co
 
 ### § 117 Wortwolke / Infografik
 @Vorlage: <code>Creator (Year) <i>Title</i> [Infographic] or [Wordcloud]. Available at: online address (Accessed: date).</code>
+@Hinweis: Eine Abbildungsnummer, die zur Bildunterschrift gehört, bleibt im Titel: <code><i>Fig. 2 Values of harbour staff</i> [Wordcloud]</code>.
 @Beispiel: Brandt, L. (2024) <i>Rising seas and harbour towns: an infographic</i> [Infographic]. Available at: [online address] (Accessed: 7 September 2025).
 
 ### § 118 Stockbild in Software, z. B. Microsoft 365, Canva
@@ -660,28 +663,34 @@ TH: <b>Typ</b> | <b>Kernelement</b>
 TR: Buch mit Klappentext oder Rezensentenstimmen | das Buch angeben; im Kurzbeleg <code>back cover</code> oder <code>flyleaf</code> nennen
 TR: Produkttest | zuerst die testende Person; der Titel des Tests kursiv
 TR: Lernhilfe-Modul | <code>'Item', <i>Skills module</i>. Available at: VLE address</code>
-TR: Buchkapitel, Konferenzbeitrag in einem Repositorium | Fassung in eckigen Klammern, z. B. <code>[Open access version]</code>
+TR: Buchkapitel, Konferenzbeitrag in einem Repositorium | Fassung in eckigen Klammern, z. B. <code>[Open access version]</code>; ein Beitrag: <code>'Title', <i>Conference</i>, Location, dates with year [Version]. Available at: …</code>
+TR: Ganze Tagung als Zeitschriftensupplement, ohne Herausgeber | <code>'Conference title, Location, dates' (Year) <i>Journal</i>, vol(issue), pp. x–y.</code> – im Text der Tagungstitel ohne Ort und Daten
 TR: Parlamentspapier (Commons oder Lords) | <code>Parliament. House of Commons (Year) <i>Title, session 2021–22</i>. (HC 2021–22 92). Publisher.</code>
 TR: Veröffentlichung der Law Commission | <code>Law Commission (Year) <i>Title</i>. (Law Com No n, Cm n). Publisher.</code>
 TR: Fallanalyse einer Kanzlei oder eines Verlags | <code>Author (Year) 'Case name'. <i>Website or database</i>. Available at: …</code>
-TR: Urteil des EuGH, Fall des IGH | Fallname in Anführungszeichen; ECLI-Nummer oder die IGH-Fallliste kursiv
+TR: Urteil des EuGH | <code>'Case name' (Year) Case no. C-n/yy; ECLI:EU:C:yyyy:n. <i>Report title</i>, section, page.</code> Online ohne Fundstelle: Zugriffsangaben statt Fundstelle
+TR: Fall des IGH | <code>'Case name' (Year) <i>International Court of Justice cases</i>. Judgement of Day Month. Available at: … (Accessed: date).</code>
 TR: Request for Comments (RFC) | <code><i>Title</i>. RFC n.</code>
 TR: Formel, Diagramm | den Artikel oder das Buch angeben, in dem sie stehen; bei einem Diagramm Seite und <code>graph</code> nach dem Verlag: <code>… Pell &amp; Sons, p. 47, graph.</code>
-TR: GIS-Karte | <code>Scale …. <i>Datafile</i>. Using: <i>Software</i>. Publisher.</code>
+TR: GIS-Karte | <code>Author (Year) <i>Map title</i>. Scale …. <i>Datafile title</i> datafile. Using: <i>Software</i>. Software publisher.</code>
 TR: Atlas | wie ein Buch; ohne Autor zuerst der Titel
 TR: Inschrift an einem Denkmal (Grabstein, Gedenkstein) | <code>'Name of deceased' (Year) [Monument inscription]. Location (Viewed: date).</code>
 TR: Inschrift an einem Gebäude oder Bauwerk | <code>Author or <i>Name of structure</i> (Year) <i>Words of inscription</i> [Inscription]. Location (Viewed: date).</code> – bis zu zwanzig Wörter, dann …
-TR: Scherenschnitt, Collage, digitale Collage, Cinemagraph | <code>[Silhouette]</code>, <code>[Collage]</code>, <code>[Digital collage]</code>, <code>[Cinemagraph]</code>
+TR: Scherenschnitt | <code>Artist (Year) <i>Title</i> [Silhouette]. Gallery, city. Reference number.</code>, online mit Zugriffsangaben
+TR: Collage | <code>Artist (Year) <i>Title</i> [Collage]. Exhibited at Venue, city, dates.</code>; online: Zugriffsangaben
+TR: Digitale Collage, Cinemagraph | <code>[Digital collage]</code>, <code>[Cinemagraph]</code>, dann die Online-Angaben
 TR: Tattoo, Körperkunst | <code>Artist (Year) <i>Title</i> [Tattoo]. On Name (Viewed: date).</code>
 TR: Verpackung | <code>Manufacturer (Year seen) <i>Product</i> [Packaging].</code>
 TR: Karikatur | <code>Artist (Year) 'Title' [Cartoon]. <i>Publication</i>, Day Month.</code>
-TR: Moodboard, Postkarte, Logo | <code>[Mood board]</code>, <code>[Postcard]</code>, <code>[Logo]</code>
+TR: Moodboard | <code>Designer (Year) <i>Title</i> [Mood board]. Presented at Event, Venue, city, dates.</code>
+TR: Postkarte, Logo | <code>[Postcard]</code> mit Verlag; <code>[Logo]</code> mit Zugriffsangaben; eine Postkarte ohne Urheber beginnt mit dem Titel
 TR: Näh- oder Strickmuster | <code>Producer (Year) <i>Title</i> (pattern number) [Knitting pattern]. Publisher.</code> oder <code>[Sewing pattern]</code>
 TR: Liedtext | <code>Lyricist (Year) <i>Song title</i>. Distributor.</code>
 TR: CD-Begleittext | <code>'Title'. In <i>Recording</i> [CD liner notes]. Distributor.</code>
 TR: Regiekommentar, Interview auf DVD; neu aufgelegter Film | <code>[DVD]</code>, <code>Reissued. Distributor, Year.</code>
-TR: E-Mail-Diskussionsliste | <code>Available email: list address</code>
-TR: Urkunde, Zensus, Kirchenbuch, Militärakte | zuerst der Name der Person in Anführungszeichen; die Urkundenbezeichnung kursiv: <code>'Full name' (Year) <i>Certified copy of birth certificate for Full Name, Day Month Year</i>. Application number n. Register office.</code>
+TR: Beitrag in einer E-Mail-Diskussionsliste | <code>Author (Year) 'Subject', <i>List name</i>, Day Month. Available email: list address.</code> – ohne Zugriffsdatum
+TR: Ganze E-Mail-Diskussionsliste | <code><i>List name</i> (Year). Available email: list address (Accessed: date).</code>
+TR: Urkunde, Zensus, Kirchenbuch, Militärakte | zuerst der Name der Person in Anführungszeichen; die Urkundenbezeichnung kursiv: <code>'Full name' (Year) <i>Certified copy of birth certificate for Full Name, Day Month Year</i>. Application number n. Register office.</code> Kirchenbuch: alle Personen des Eintrags, <code>'Full name and Full name' (Year) Marriage of …, Day Month Year. <i>Register title</i> (Year of update).</code> Militärakte: VC oder MC bleiben, der Dienstgrad entfällt: <code>'Full name MC' (Year) <i>Commonwealth War Graves Commission casualty details</i>.</code>
 TR: Testament | <code><i>Will of Name of Place</i> (Year) Archive. Catalogue reference: n.</code> – zuerst der kursive Titel
 TR: Mikrofiche, Mikrofilm | <code>[Microfiche]</code>
 TR: Papier des House of Lords | Nummer in eigenen Klammern:<code> (HL session (n))</code>
