@@ -51,7 +51,7 @@ P: In brackets <code>(Halvorsen, 2015)</code> or in the sentence <code>Halvorsen
 P: Two authors <code>(Okafor and Marr, 2015)</code>; three <code>(Moriyama, Brandt and Okafor, 2015)</code>; four or more <code>(Moriyama <i>et al.</i>, 2015)</code>.
 P: No author: the title in italics and in title case, <code>(<i>Lighthouses of the North Coast</i>, 2025)</code>. Newspaper article without an author: the newspaper, <code>(<i>The Northfield Courier</i>, 2024a, p. 7)</code>. No date: <code>(Marr and Okafor, no date)</code>. Several sources: semicolons, in date order.
 P: Same year: alphabetical by author. Inferred, no rule in the book: undated works by one author<code> (Marr, no date a)</code>; two teams that both shorten to<code> (Li<i> et al.</i>, 2022)</code>: 2022a, 2022b, or name more authors.
-P: A long organisation name is spelt out once with its short form, then shortened: <code>the Northern Coastal Heritage Trust (NCHT, 2019)</code>. Legislation: <code>(Coastal Protection Act 2022)</code>. Cases: <code>('Marr v. Northfield Harbour Board', 2019)</code>.
+P: A long organisation name is spelt out once with its short form, then shortened: <code>the Northern Coastal Heritage Trust (NCHT, 2019)</code>. Legislation: <code>(<i>Coastal Protection Act 2022</i>)</code>. Cases: <code>('Marr v. Northfield Harbour Board', 2019)</code>.
 
 ### § 11 Locators
 P: The locator follows the year: page <code>(Halvorsen, 2015, p. 12)</code>, paragraph <code>(Brandt, 2018, para. 4)</code>, figure <code>(Ehrenberg, 1988, p. 47, Fig. 3)</code>, unpaginated ebook <code>(Marr, 2023, 41%)</code>, timestamp as minutes:seconds <code>(Harbour Light Museum, 2024, 07:25)</code>, play <code>(Ord, 2017, 3.4: 52)</code>, slides <code>(Okafor, 2024, slides 12–15)</code>.
@@ -264,9 +264,9 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 ## Part IV · Law (UK and EU)
 
 ### § 57 Act of Parliament
-@Template: <code><i>Title of Act Year</i>, c. number. [Available at: online address (Accessed: date).]</code>
+@Template: <code><i>Title of Act Year, c. number</i>. [Available at: online address (Accessed: date).]</code>
 @Note: Scotland: <code>(asp n)</code>; Wales: <code>(anaw n)</code> or <code>(asc n)</code>; Northern Ireland: no number. Laws from more than one country: the country follows the chapter number, in roman type: <code>c. 14 (United Kingdom)</code>. Welsh Assembly Measures 2007–2011:<code> (nawm n)</code>.
-@Example: <i>Coastal Protection Act 2022</i>, c. 32. Available at: [online address] (Accessed: 20 November 2025). – in-text (Coastal Protection Act 2022)
+@Example: <i>Coastal Protection Act 2022, c. 32</i>. Available at: [online address] (Accessed: 20 November 2025). – in-text (<i>Coastal Protection Act 2022</i>)
 
 ### § 58 Statutory instrument
 @Template: <code><i>Title Year</i> (SI number/year). Available at: online address (Accessed: date).</code>
@@ -395,7 +395,7 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 
 ### § 86 Whole profile or page
 @Template: <code>Author (Year last updated) <i>Title of page, if it has one</i> [Platform]. Available at: online address (Accessed: date).</code>
-@Example: Northfield University (2024) [Facebook]. Available at: [online address] (Accessed: 19 January 2025).
+@Example: <i>Northfield University</i> (2024) [Facebook]. Available at: [online address] (Accessed: 19 January 2025).
 
 ### § 87 Image or video viewed as a visual, e.g. on Instagram, Pinterest or TikTok
 @Template: <code>Creator (Year) <i>Title or description</i> [Platform]. Available at: online address (Accessed: date).</code>
@@ -578,13 +578,13 @@ P: Nothing is made up. Gaps are marked <code>[MISSING: …]</code> or <code>[CHE
 ## Part X · Teaching material, people, AI
 
 ### § 129 Live lecture, in person or online
-@Template: <code>Lecturer (Year) 'Title' [Lecture]. <i>Module code: Module title</i>. Institution. Day Month.</code>
-@Example: Halvorsen, T. (2024) 'Harbour economics' [Lecture]. <i>ECN207: BSc Economics</i>. Northfield University. 14 November.
+@Template: <code>Lecturer (Year) '<i>Title</i>' [Lecture]. <i>Module code: Module title</i>. Institution. Day Month.</code>
+@Example: Halvorsen, T. (2024) '<i>Harbour economics</i>' [Lecture]. <i>ECN207: BSc Economics</i>. Northfield University. 14 November.
 
 ### § 130 Recorded lecture, VLE only
-@Template: <code>Lecturer (Year) 'Title' [Recorded lecture]. <i>Module code: Module title</i>. Institution. Day Month. Available at: VLE address (Accessed: date).</code>
+@Template: <code>Lecturer (Year) '<i>Title</i>' [Recorded lecture]. <i>Module code: Module title</i>. Institution. Day Month. Available at: VLE address (Accessed: date).</code>
 @Note: Public recordings: cite as online video.
-@Example: Sato, K. (2024) 'Building sea walls' [Recorded lecture]. <i>CIV2310: BEng Civil Engineering</i>. Northfield University. 9 October. Available at: [VLE address] (Accessed: 14 October 2025).
+@Example: Sato, K. (2024) '<i>Building sea walls</i>' [Recorded lecture]. <i>CIV2310: BEng Civil Engineering</i>. Northfield University. 9 October. Available at: [VLE address] (Accessed: 14 October 2025).
 
 ### § 131 VLE material / lecture notes
 @Template: <code>Tutor (Year) 'Title of item', <i>Module code: Module title</i>. Institution. Available at: VLE address (Accessed: date).</code>
